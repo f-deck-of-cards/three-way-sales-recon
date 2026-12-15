@@ -1,0 +1,21 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.13.9"
+      - name: Install from the lockfile
+        run: uv sync --locked
+      - name: Run tests (parsers, engine, web, end-to-end vs answer key, idempotency)
+        run: uv run pytest
