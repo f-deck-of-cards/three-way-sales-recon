@@ -1,0 +1,92 @@
+{% extends "base.html" %}
+{% from "_macros.html" import status_badge, ex_badge %}
+{% block title %}Exception #{{ ex.id }}{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div>
+    <div class="muted"><a href="/exceptions">Exceptions</a> / #{{ ex.id }}</div>
+    <h1>Order <span class="mono">{{ ex.order_id }}</span> · {{ ex.type | status_label }}</h1>
+    <div>{{ status_badge(ex.type) }} {{ ex_badge(ex.status) }} <span class="badge b-neutral">{{ ex.reason_code }}</span>
+      {% if not ex.active %}<span class="badge b-neutral">No longer detected by the engine</span>{% endif %}
+      <span class="muted">· {{ age }} days old (since {{ ex.since_date | mdy }}) · {{ ex.marketplace or "no marketplace" }}</span></div>
+  </div>
+  <a class="btn" href="/orders/{{ ex.order_id }}">Timeline and story</a>
+</div>
+
+<div class="grid cols-2">
+  <div class="panel">
+    <h2>What's wrong</h2>
+    <p class="story">{{ ex.explanation }}</p>
+    <p><strong>Difference:</strong> {{ ex.difference | money(ex.currency, True) }}</p>
+    {% if result and result.findings | length > 1 %}
+    <h3 style="margin-top:12px">Other findings on this order</h3>
+    <ul>{% for f in result.findings[1:] %}<li>{{ f.type | status_label }}: {{ f.explanation }}</li>{% endfor %}</ul>
+    {% endif %}
+    {% if others %}
+    <h3 style="margin-top:12px">Other exceptions for this order</h3>
+    <ul>{% for o in others %}<li><a href="/exceptions/{{ o.id }}">#{{ o.id }}</a> {{ o.type | status_label }} ({{ o.status | ex_status }})</li>{% endfor %}</ul>
+    {% endif %}
+  </div>
+
+  <div class="panel">
+    <h2>Work this exception</h2>
+    <form method="post" action="/exceptions/{{ ex.id }}">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <div class="grid cols-2" style="gap:10px">
+        <div class="field"><label for="status">Status</label>
+          <select id="status" name="status">{% for k, v in statuses.items() %}<option value="{{ k }}" {% if ex.status == k %}selected{% endif %}>{{ v }}</option>{% endfor %}</select></div>
+        <div class="field"><label for="assignee">Assignee</label>
+          <select id="assignee" name="assignee"><option value="">Unassigned</option>
+            {% for u in users %}<option {% if ex.assignee == u.email %}selected{% endif %}>{{ u.email }}</option>{% endfor %}</select></div>
+      </div>
+      <div class="field"><label for="note">Note (required to resolve or accept a variance)</label>
+        <textarea id="note" name="note">{{ ex.note }}</textarea></div>
+      <button class="primary" type="submit">Save</button>
+    </form>
+  </div>
+</div>
+
+{% if result %}
+<div class="panel tight">
+  <div class="panel-head"><h2>Totals</h2></div>
+  <table>
+    <thead><tr><th></th><th class="num">Marketplace</th><th class="num">Processor</th><th class="num">Tax vendor</th><th class="num">Difference</th></tr></thead>
+    <tbody>
+      <tr><td>Net amount</td><td class="num">{{ result.mkt_net | money(result.currency) }}</td><td class="num">{{ result.proc_net | money(result.currency) }}</td><td></td>
+        <td class="num {{ 'diff-bad' if result.payment_diff != 0 }}">{{ result.payment_diff | money(result.currency, True) }}</td></tr>
+      <tr><td>Sales tax</td><td class="num">{{ result.mkt_tax | money(result.currency) }}</td><td></td><td class="num">{{ result.tax_net | money(result.currency) }}</td>
+        <td class="num {{ 'diff-bad' if result.tax_diff != 0 }}">{{ result.tax_diff | money(result.currency, True) }}</td></tr>
+      <tr><td>Processor fees</td><td></td><td class="num">{{ result.proc_fees | money(result.currency) }}</td><td></td><td></td></tr>
+    </tbody>
+  </table>
+</div>
+{% endif %}
+
+<h2>All three systems, side by side</h2>
+<div class="sources" style="margin-bottom:14px">
+  {% for src, label in [("marketplace", "Marketplace"), ("processor", "Payment processor"), ("tax", "Tax vendor")] %}
+  <div class="source-col src-{{ src }}">
+    <h3>{{ label }} ({{ by_source[src] | length }})</h3>
+    {% for r, matched in by_source[src] %}
+    <div class="rec">
+      <div><strong>{{ r.event_date | mdy }}</strong> · {{ r.raw_event }} · <span class="num">{{ r.amount | money(r.currency) }}</span>
+        {% if r.tax_amount %} · tax {{ r.tax_amount | money(r.currency) }}{% endif %}
+        {% if r.fee_amount %} · fee {{ r.fee_amount | money(r.currency) }}{% endif %}
+        {% if matched %}<span class="badge b-warn">matched by amount and date</span>{% endif %}
+        {% if r.version > 1 %}<span class="badge b-neutral">v{{ r.version }}</span>{% endif %}</div>
+      <dl class="kv">{% for k, v in r.source_fields.items() if not k.startswith('_') %}<dt>{{ k }}</dt><dd>{{ v }}</dd>{% endfor %}</dl>
+    </div>
+    {% else %}
+    <div class="rec faint">No records in this system.</div>
+    {% endfor %}
+  </div>
+  {% endfor %}
+</div>
+
+<div class="panel tight">
+  <div class="panel-head"><h2>History</h2></div>
+  <table><thead><tr><th>When (local)</th><th>User</th><th>Field</th><th>From</th><th>To</th></tr></thead><tbody>
+  {% for h in history %}<tr><td class="nowrap">{{ h.ts | dt }}</td><td>{{ h.user }}</td><td>{{ h.field }}</td><td>{{ h.old_value or "" }}</td><td>{{ h.new_value or "" }}</td></tr>{% endfor %}
+  </tbody></table>
+</div>
+{% endblock %}

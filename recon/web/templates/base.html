@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Recon{% endblock %} · Recon</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+{% if user %}
+{% set path = request.url.path %}
+<header class="topbar">
+  <a class="brand" href="/dashboard">RE<span>CON</span></a>
+  <nav class="nav">
+    <a href="/dashboard" class="{{ 'active' if path.startswith('/dashboard') }}">Dashboard</a>
+    {% if user.role == 'finance' %}<a href="/exceptions" class="{{ 'active' if path.startswith('/exceptions') }}">Exceptions</a>{% endif %}
+    <a href="/lookup" class="{{ 'active' if path.startswith('/lookup') or path.startswith('/orders') }}">Transaction lookup</a>
+    {% if user.role == 'finance' %}
+    <a href="/imports" class="{{ 'active' if path.startswith('/imports') }}">Imports</a>
+    <a href="/close" class="{{ 'active' if path.startswith('/close') }}">Month-end close</a>
+    <a href="/settings" class="{{ 'active' if path.startswith('/settings') }}">Settings</a>
+    <a href="/audit" class="{{ 'active' if path.startswith('/audit') }}">Audit log</a>
+    {% endif %}
+  </nav>
+  <div class="who">
+    <span class="email">{{ user.email }}</span><span class="role">{{ user.role }}</span>
+    <form method="post" action="/logout"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="link" type="submit">Sign out</button></form>
+  </div>
+</header>
+{% endif %}
+<main>
+{% if msg %}<div class="alert ok">{{ msg }}</div>{% endif %}
+{% if err %}<div class="alert err">{{ err }}</div>{% endif %}
+{% block content %}{% endblock %}
+</main>
+{% block scripts %}{% endblock %}
+</body>
+</html>

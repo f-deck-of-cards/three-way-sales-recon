@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field
-from datetime import date
+from datetime import date, timedelta
 from decimal import Decimal
 
 from recon.money import ZERO, fmt
@@ -96,10 +96,12 @@ class Finding:
     difference: Decimal
     since: date
     detail: str = ""
+    pending: bool = False  # the other system has not been imported far enough to be sure yet
 
     def as_dict(self) -> dict:
         return {"type": self.type, "reason_code": self.reason_code, "explanation": self.explanation,
-                "difference": str(self.difference), "since": self.since.isoformat(), "detail": self.detail}
+                "difference": str(self.difference), "since": self.since.isoformat(), "detail": self.detail,
+                "pending": self.pending}
 
 
 @dataclass
@@ -134,6 +136,11 @@ class OrderResult:
     @property
     def primary(self) -> Finding | None:
         return next((f for f in self.findings if f.type == self.status), None)
+
+    @property
+    def pending(self) -> bool:
+        """True while the status depends on data that has not been imported yet."""
+        return bool(self.primary and self.primary.pending)
 
     @property
     def is_reconciled(self) -> bool:
@@ -205,17 +212,24 @@ class MatchOutcome:
     record_id: str
     order_id: str | None
     candidates: tuple[str, ...]
+    waiting: bool = False  # the match window is not yet covered by marketplace data
 
 
-def secondary_match(unref: list[UnrefCharge], candidates: list[SaleCandidate], window_days: int) -> dict[str, MatchOutcome]:
+def secondary_match(unref: list[UnrefCharge], candidates: list[SaleCandidate], window_days: int,
+                    marketplace_through: date | None = None) -> dict[str, MatchOutcome]:
     """Match processor charges with no usable merchant_ref to a marketplace sale.
 
     Same amount, same currency, within `window_days`, and only when exactly one candidate
     order qualifies (and no other unreferenced charge claims the same order).
     `candidates` should be orders that have a marketplace sale and no processor records.
+    If `marketplace_through` is given, a charge is only matched once the marketplace exports
+    cover its whole window, so a second candidate cannot still turn up.
     """
     proposals: dict[str, tuple[str, ...]] = {}
+    waiting: set[str] = set()
     for u in sorted(unref, key=lambda x: x.record_id):
+        if marketplace_through is not None and marketplace_through < u.event_date + timedelta(days=window_days):
+            waiting.add(u.record_id)
         if u.event_type != "charge":
             proposals[u.record_id] = ()
             continue
@@ -225,20 +239,30 @@ def secondary_match(unref: list[UnrefCharge], candidates: list[SaleCandidate], w
         ))
         proposals[u.record_id] = found
     claims: dict[str, int] = {}
-    for found in proposals.values():
-        if len(found) == 1:
+    for rid, found in proposals.items():
+        if len(found) == 1 and rid not in waiting:
             claims[found[0]] = claims.get(found[0], 0) + 1
     out = {}
     for rid, found in proposals.items():
-        ok = len(found) == 1 and claims[found[0]] == 1
-        out[rid] = MatchOutcome(rid, found[0] if ok else None, found)
+        ok = rid not in waiting and len(found) == 1 and claims[found[0]] == 1
+        out[rid] = MatchOutcome(rid, found[0] if ok else None, found, rid in waiting)
     return out
 
 
 # ---------------------------------------------------------------- main entry point
 
 def reconcile_order(order_id: str, events: list[Event], settings: EngineSettings = EngineSettings(),
-                    notes: list[str] | None = None) -> OrderResult:
+                    notes: list[str] | None = None, coverage: dict[str, date] | None = None,
+                    awaiting_match: bool = False) -> OrderResult:
+    """Reconcile one order.
+
+    `coverage` maps each source to the last date its exports have been imported through. A
+    record that is missing from a source whose exports have not yet reached the date it is due
+    (event date + 1 day for sales, + the refund window for refunds and shipping changes) is
+    marked pending instead of being reported as an exception. Without `coverage`, nothing is pending.
+    `awaiting_match` means a processor charge with no merchant_ref may still be matched to this
+    order by amount and date once its window is covered, so "missing in processor" is pending too.
+    """
     tol = settings.tolerance
     window = settings.refund_window_days
     events = sorted(events, key=lambda e: (e.event_date, e.source, e.record_id))
@@ -263,6 +287,9 @@ def reconcile_order(order_id: str, events: list[Event], settings: EngineSettings
     findings: list[Finding] = []
     extra = (" " + " ".join(notes)) if notes else ""
 
+    def not_due(source: str, due: date) -> bool:
+        return coverage is not None and coverage.get(source, date.min) < due
+
     def result(pairs=None, unpaired=None, rounding=None) -> OrderResult:
         findings.sort(key=lambda f: STATUS_PRIORITY.index(f.type))
         status = findings[0].type if findings else "reconciled"
@@ -283,18 +310,22 @@ def reconcile_order(order_id: str, events: list[Event], settings: EngineSettings
             text = (f"The tax vendor has a {t.event_type.replace('tax_', '')} for order {order_id} on {md(t.event_date)} "
                     f"with {fmt(t.tax_amount, cur)} tax, but the marketplace has no such order.")
             diff = -tax_net
-        findings.append(Finding("missing_in_marketplace", "ORPHAN", text + extra, diff, first_date))
+        grace = settings.amount_match_window_days if order_id.startswith("UNREF-") else 1
+        findings.append(Finding("missing_in_marketplace", "ORPHAN", text + extra, diff, first_date,
+                                pending=not_due(MARKETPLACE, first_date + timedelta(days=grace))))
         return result(unpaired=events)
     if not proc:
         findings.append(Finding(
             "missing_in_processor", "MISSING_PROCESSOR",
             f"The marketplace shows a {fmt(sale.amount if sale else mkt_net, cur)} sale on {md(anchor)}; "
-            f"the processor has no transactions for this order." + extra, mkt_net, anchor))
+            f"the processor has no transactions for this order." + extra, mkt_net, anchor,
+            pending=awaiting_match or not_due(PROCESSOR, anchor + timedelta(days=1))))
     if not tax and mkt_tax != ZERO:
         findings.append(Finding(
             "missing_in_tax_vendor", "MISSING_TAX",
             f"The marketplace shows {fmt(mkt_tax, cur)} sales tax on this order (sold {md(anchor)}); "
-            f"the tax vendor has no documents for it." + extra, mkt_tax, anchor))
+            f"the tax vendor has no documents for it." + extra, mkt_tax, anchor,
+            pending=not_due(TAX, anchor + timedelta(days=1))))
     if findings:
         return result(unpaired=proc + tax)
 
@@ -380,6 +411,7 @@ def reconcile_order(order_id: str, events: list[Event], settings: EngineSettings
         if not systems:
             continue
         parts, diff, since = [], ZERO, None
+        pending = all(not_due(s, e.event_date + timedelta(days=window)) for s in systems for e in bucket[s])
         for s in systems:
             for e in bucket[s]:
                 if s == PROCESSOR:
@@ -394,7 +426,7 @@ def reconcile_order(order_id: str, events: list[Event], settings: EngineSettings
                 since = e.event_date if since is None else min(since, e.event_date)
         code_suffix = "_".join("PROCESSOR" if s == PROCESSOR else "TAX" for s in systems)
         findings.append(Finding(kind, f"{code}_NOT_IN_{code_suffix}", " ".join(parts), diff, since,
-                                ", ".join(DETAIL_NAMES[s] for s in systems)))
+                                ", ".join(DETAIL_NAMES[s] for s in systems), pending))
 
     # --- totals ---------------------------------------------------------
     if abs(payment_diff) > tol:

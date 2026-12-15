@@ -5,12 +5,14 @@ from __future__ import annotations
 from collections import defaultdict
 from decimal import Decimal
 
-from sqlalchemy import or_, select
+from datetime import date
+
+from sqlalchemy import func, or_, select
 from sqlalchemy.orm import Session
 
 from recon import engine as eng
 from recon.app_settings import load_settings
-from recon.models import AuditLog, OrderResult, ReconException, Record, utcnow
+from recon.models import AuditLog, ImportLog, OrderResult, ReconException, Record, utcnow
 
 SYSTEM_USER = "system"
 UNREF_PREFIX = "UNREF-"
@@ -72,7 +74,7 @@ def rematch_unreferenced(session: Session, settings: eng.EngineSettings) -> tupl
                   for oid, r in sales.items() if oid not in with_proc]
     outcomes = eng.secondary_match(
         [eng.UnrefCharge(r.source_record_id, r.order_id, r.event_type, r.amount, r.currency, r.event_date) for r in unref],
-        candidates, settings.amount_match_window_days)
+        candidates, settings.amount_match_window_days, coverage(session).get("marketplace", date.min))
     changed: set[str] = set()
     by_pseudo = {}
     for rec in unref:
@@ -85,10 +87,14 @@ def rematch_unreferenced(session: Session, settings: eng.EngineSettings) -> tupl
     return changed, by_pseudo
 
 
+def _awaiting_match(outcomes: dict[str, eng.MatchOutcome]) -> set[str]:
+    return {oid for out in outcomes.values() if out.waiting for oid in out.candidates}
+
+
 def _notes(outcomes: dict[str, eng.MatchOutcome]) -> dict[str, list[str]]:
     notes: dict[str, list[str]] = defaultdict(list)
     for pseudo, out in outcomes.items():
-        if out.order_id is None and len(out.candidates) > 1:
+        if out.order_id is None and len(out.candidates) > 1 and not out.waiting:
             names = ", ".join(out.candidates)
             notes[pseudo].append(f"{len(out.candidates)} orders have the same amount, currency and date ({names}), "
                                  "so it was not matched automatically.")
@@ -101,10 +107,29 @@ def _notes(outcomes: dict[str, eng.MatchOutcome]) -> dict[str, list[str]]:
 
 # ---------------------------------------------------------------- reconciliation
 
+def coverage(session: Session) -> dict[str, date]:
+    """Per source, the latest date its exports have been imported through.
+
+    The export date in the file name counts (an empty daily file still says "nothing happened
+    that day"); for files without a recognised date, the latest record date is used."""
+    out: dict[str, date] = {}
+    for source, d in session.execute(select(ImportLog.source, func.max(ImportLog.file_date))
+                                     .where(ImportLog.status.in_(("loaded", "duplicate")))
+                                     .group_by(ImportLog.source)):
+        if source and d:
+            out[source] = d
+    for source, d in session.execute(select(Record.source, func.max(Record.event_date)).group_by(Record.source)):
+        if d and d > out.get(source, date.min):
+            out[source] = d
+    return out
+
+
 def reconcile_after_import(session: Session, affected: set[str]) -> set[str]:
+    """Re-run the affected orders, plus any whose match changed or that were waiting on data."""
     settings = engine_settings(session)
     changed, outcomes = rematch_unreferenced(session, settings)
-    ids = set(affected) | changed | set(outcomes)
+    waiting = set(session.scalars(select(OrderResult.order_id).where(OrderResult.pending.is_(True))))
+    ids = set(affected) | changed | set(outcomes) | waiting
     reconcile_orders(session, ids, settings, outcomes)
     return ids
 
@@ -124,6 +149,8 @@ def reconcile_orders(session: Session, ids: set[str], settings: eng.EngineSettin
     if outcomes is None:
         _, outcomes = rematch_unreferenced(session, settings)
     notes = _notes(outcomes)
+    awaiting = _awaiting_match(outcomes)
+    cov = coverage(session)
     recs = order_records(session, ids)
     for oid in sorted(ids):
         pairs = recs.get(oid, [])
@@ -134,7 +161,7 @@ def reconcile_orders(session: Session, ids: set[str], settings: eng.EngineSettin
             sync_exceptions(session, oid, None, {})
             continue
         events = [to_event(r, matched) for r, matched in pairs]
-        res = eng.reconcile_order(oid, events, settings, notes.get(oid))
+        res = eng.reconcile_order(oid, events, settings, notes.get(oid), cov, oid in awaiting)
         mkt = [r for r, _ in pairs if r.source == "marketplace"]
         meta = {
             "marketplace": next((r.marketplace for r in mkt if r.marketplace), None),
@@ -145,7 +172,8 @@ def reconcile_orders(session: Session, ids: set[str], settings: eng.EngineSettin
                       currency=res.currency, mkt_net=res.mkt_net, mkt_tax=res.mkt_tax, proc_net=res.proc_net,
                       proc_fees=res.proc_fees, tax_net=res.tax_net, payment_diff=res.payment_diff,
                       tax_diff=res.tax_diff, explanation=res.primary.explanation if res.primary else "",
-                      findings=[f.as_dict() for f in res.findings], computed_at=utcnow(), **meta)
+                      findings=[f.as_dict() for f in res.findings], pending=res.pending, computed_at=utcnow(),
+                      **meta)
         if existing is None:
             session.add(OrderResult(order_id=oid, **values))
         else:
@@ -164,8 +192,11 @@ def audit(session: Session, user: str, entity: str, entity_id, field: str, old, 
 
 def sync_exceptions(session: Session, order_id: str, res: eng.OrderResult | None, meta: dict) -> None:
     desired: dict[str, eng.Finding] = {}
+    waiting: set[str] = set()  # findings that depend on data not imported yet: neither raise nor clear
     if res is not None:
-        if res.status != "reconciled" and res.primary:
+        if res.status != "reconciled" and res.primary and res.primary.pending:
+            waiting.add(res.status)
+        elif res.status != "reconciled" and res.primary:
             desired[res.status] = res.primary
         if res.rounding and res.is_reconciled:
             desired[res.rounding.type] = res.rounding
@@ -190,7 +221,7 @@ def sync_exceptions(session: Session, order_id: str, res: eng.OrderResult | None
                 ex.status, ex.resolved_by = "open", None
             ex.updated_at = utcnow()
     for typ, ex in existing.items():
-        if typ in desired or not ex.active:
+        if typ in desired or typ in waiting or not ex.active:
             continue
         ex.active = False
         ex.updated_at = utcnow()

@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Sign in{% endblock %}
+{% block content %}
+<div class="login-wrap">
+  <div class="panel">
+    <h1>Sign in to Recon</h1>
+    <p class="muted">Three-way reconciliation of marketplace, processor and tax vendor records.</p>
+    {% if error %}<div class="alert err">{{ error }}</div>{% endif %}
+    <form method="post" action="/login">
+      <input type="hidden" name="next" value="{{ next }}">
+      <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required autofocus autocomplete="username"></div>
+      <div class="field"><label for="password">Password</label><input id="password" name="password" type="password" required autocomplete="current-password"></div>
+      <button class="primary" type="submit">Sign in</button>
+    </form>
+  </div>
+</div>
+{% endblock %}

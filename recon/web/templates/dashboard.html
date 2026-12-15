@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+{% from "_macros.html" import status_badge, month_picker %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div><h1>Dashboard</h1><div class="muted">{% if month %}{{ month | month_label }}: orders are counted in the month of their sale.{% endif %}</div></div>
+  {% if months %}{{ month_picker(months, month, "/dashboard") }}{% endif %}
+</div>
+
+{% if dash %}
+{% for s, when, gap, warn in dash.last_imports if warn %}
+<div class="alert warn">{{ s | source_label }}: {% if when %}last imported {{ when | dt }}, {{ gap }} business days ago.{% else %}never imported.{% endif %} Expect a new export every business day.</div>
+{% endfor %}
+{% endif %}
+
+{% if not dash %}
+<div class="panel"><h2>No data yet</h2><p class="muted">Import the daily exports on the Imports page, or run <span class="mono">uv run recon import</span>.</p></div>
+{% else %}
+<div class="cards">
+  <div class="card"><div class="label">Orders</div><div class="value">{{ "{:,}".format(dash.orders) }}</div><div class="sub">{{ dash.reconciled }} reconciled</div></div>
+  <div class="card"><div class="label">Reconciled</div><div class="value">{{ dash.pct_reconciled | pct }}</div>
+    <div class="bar"><span style="width: {{ (dash.pct_reconciled * 100) | round(1) }}%"></span></div></div>
+  <div class="card"><div class="label">Unreconciled amount</div>
+    <div class="value">{% for cur, amt in dash.unreconciled_amount.items() %}{% if loop.first %}{{ amt | money(cur) }}{% endif %}{% else %}{{ 0 | money }}{% endfor %}</div>
+    <div class="sub">{% for cur, amt in dash.unreconciled_amount.items() %}{% if not loop.first %}{{ amt | money(cur) }} {% endif %}{% endfor %}absolute differences, open orders</div></div>
+  <div class="card"><div class="label">Open exceptions</div><div class="value">{{ dash.open_by_type | sum(attribute=2) }}</div><div class="sub">open or investigating</div></div>
+  <div class="card"><div class="label">Oldest open exception</div>
+    {% if dash.oldest_open %}<div class="value">{{ dash.oldest_age }} days</div>
+    <div class="sub">{% if user.role == 'finance' %}<a href="/exceptions/{{ dash.oldest_open.id }}">#{{ dash.oldest_open.id }}</a>{% else %}#{{ dash.oldest_open.id }}{% endif %} · order {{ dash.oldest_open.order_id }}</div>
+    {% else %}<div class="value">None</div>{% endif %}</div>
+</div>
+
+<div class="grid cols-3">
+  <div class="panel tight">
+    <div class="panel-head"><h2>Open exceptions by type</h2>{% if user.role == 'finance' %}<a href="/exceptions?month={{ month }}">Open queue</a>{% endif %}</div>
+    {% if dash.open_by_type %}
+    <table><thead><tr><th>Type</th><th class="num">Count</th></tr></thead><tbody>
+      {% for t, label, n in dash.open_by_type %}
+      <tr><td>{% if user.role == 'finance' %}<a href="/exceptions?type={{ t }}&month={{ month }}">{{ status_badge(t) }}</a>{% else %}{{ status_badge(t) }}{% endif %}</td><td class="num">{{ n }}</td></tr>
+      {% endfor %}
+    </tbody></table>
+    {% else %}<div class="empty">No open exceptions this month.</div>{% endif %}
+  </div>
+
+  <div class="panel tight">
+    <div class="panel-head"><h2>Orders by status</h2></div>
+    <table><thead><tr><th>Status</th><th class="num">Orders</th></tr></thead><tbody>
+      {% for s, label, n in dash.status_counts %}<tr><td>{{ status_badge(s) }}</td><td class="num">{{ n }}</td></tr>{% endfor %}
+    </tbody></table>
+  </div>
+
+  <div>
+    <div class="panel tight">
+      <div class="panel-head"><h2>Last import per source</h2>{% if user.role == 'finance' %}<a href="/imports">Imports</a>{% endif %}</div>
+      <table><thead><tr><th>Source</th><th>Last import</th><th></th></tr></thead><tbody>
+        {% for s, when, gap, warn in dash.last_imports %}
+        <tr><td>{{ s | source_label }}</td><td class="nowrap">{{ when | dt if when else "Never" }}</td>
+          <td>{% if warn %}<span class="badge b-warn">Overdue</span>{% else %}<span class="badge b-ok">Current</span>{% endif %}</td></tr>
+        {% endfor %}
+      </tbody></table>
+    </div>
+    <div class="panel">
+      <h2>Estimated Finance hours saved</h2>
+      <div class="card" style="border:none;padding:0"><div class="value">{{ dash.hours_saved }} h</div></div>
+      <p class="muted" style="margin-top:6px">Estimate only: {{ dash.baseline_hours }} h manual baseline × {{ dash.pct_reconciled | pct }} of orders reconciled automatically. Change the baseline in Settings.</p>
+    </div>
+  </div>
+</div>
+
+<div class="panel tight">
+  <div class="panel-head"><h2>Totals by source, booked in {{ month | month_label }}</h2><span class="faint">By each system's own event date, so timing differences show up here as variances.</span></div>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Currency</th><th class="num">Marketplace net</th><th class="num">Processor net</th><th class="num">Variance</th>
+      <th class="num">Marketplace sales tax</th><th class="num">Tax vendor net tax</th><th class="num">Variance</th><th class="num">Processor fees</th></tr></thead>
+    <tbody>
+    {% for t in dash.totals %}
+      <tr><td>{{ t.currency }}</td><td class="num">{{ t.mkt.net | money(t.currency) }}</td><td class="num">{{ t.proc.net | money(t.currency) }}</td>
+        <td class="num {{ 'diff-bad' if t.payment_variance != 0 }}">{{ t.payment_variance | money(t.currency, True) }}</td>
+        <td class="num">{{ t.mkt.tax | money(t.currency) }}</td><td class="num">{{ t.tax.net | money(t.currency) }}</td>
+        <td class="num {{ 'diff-bad' if t.tax_variance != 0 }}">{{ t.tax_variance | money(t.currency, True) }}</td>
+        <td class="num">{{ t.proc.fees | money(t.currency) }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+</div>
+{% endif %}
+{% endblock %}

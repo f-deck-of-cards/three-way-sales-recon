@@ -115,6 +115,10 @@ def test_matches_answer_key(month, generated, capsys):
 
 def test_exceptions_match_statuses(month):
     env, _ = month
+    # Continuous reconciliation waits for each system's data, so no exception was raised and then
+    # cleared again just because one file of the day arrived before another.
+    assert env.session.query(ReconException).filter_by(resolved_by="system").count() == 0
+    assert env.session.query(OrderResult).filter_by(pending=True).count() == 0
     for res in env.session.query(OrderResult):
         active = {e.type for e in env.session.query(ReconException).filter_by(order_id=res.order_id, active=True)}
         active.discard("rounding_within_tolerance")

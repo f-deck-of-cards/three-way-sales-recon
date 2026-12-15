@@ -108,7 +108,7 @@ def import_bytes(session: Session, data: bytes, file_name: str, user: str, sourc
 
     stored = _store(paths, digest, file_name, parsed.cleaned_csv or data)
     log = ImportLog(file_name=file_name, source=source, sha256=digest, status="loaded", user=user, via=via,
-                    stored_path=stored)
+                    stored_path=stored, file_date=_file_date(file_name, source, sources_cfg))
     session.add(log)
     session.flush()
 
@@ -179,8 +179,14 @@ def import_bytes(session: Session, data: bytes, file_name: str, user: str, sourc
     return res
 
 
+def _file_date(file_name: str, source: str | None, sources_cfg: dict | None = None) -> date | None:
+    det = detect_source(file_name, sources_cfg or load_sources())
+    return det[1] if det and det[0] == source else None
+
+
 def _log(session: Session, res: ImportResult, digest: str, user: str, via: str, stored: str | None) -> ImportResult:
     log = ImportLog(file_name=res.file_name, source=res.source, sha256=digest, status=res.status, user=user, via=via,
+                    file_date=_file_date(res.file_name, res.source) if res.status == "duplicate" else None,
                     message=res.message, duration_ms=res.duration_ms, stored_path=stored,
                     errors=res.errors, error_count=res.error_count, notes=res.notes)
     session.add(log)

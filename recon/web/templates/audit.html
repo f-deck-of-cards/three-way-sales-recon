@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Audit log{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>Audit log</h1><div class="muted">Changes made by people (latest 300). {{ system_count }} automatic changes by the reconciliation engine are shown on each exception's history.</div></div></div>
+<div class="panel tight">
+  <div class="table-wrap">
+  <table><thead><tr><th>When (local)</th><th>User</th><th>What</th><th>Field</th><th>From</th><th>To</th></tr></thead><tbody>
+  {% for a in rows %}
+    <tr><td class="nowrap">{{ a.ts | dt }}</td><td>{{ a.user }}</td>
+      <td>{% if a.entity == 'exception' %}<a href="/exceptions/{{ a.entity_id }}">Exception #{{ a.entity_id }}</a>{% else %}{{ a.entity }} {{ a.entity_id }}{% endif %}</td>
+      <td>{{ a.field }}</td><td>{{ a.old_value or "" }}</td><td>{{ a.new_value or "" }}</td></tr>
+  {% else %}<tr><td colspan="6" class="empty">No changes yet.</td></tr>{% endfor %}
+  </tbody></table>
+  </div>
+</div>
+{% endblock %}

@@ -113,6 +113,7 @@ class Generator:
         self.orders: list[Order] = []
         self.orphans: list[dict] = []
         self.paren_style_count = 0
+        self.cards: dict[str, str] = {}  # one card per order
 
     # ---------- helpers ----------
     def txn_id(self) -> str:
@@ -167,7 +168,8 @@ class Generator:
             "created_at": local_dt.astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "settled_on": settle.isoformat(), "amount_cents": cents(amount), "fee_cents": cents(fee),
             "net_cents": cents(amount - fee), "currency": o_currency,
-            "card_last4": f"{self.rng.randint(0, 9999):04d}", "payout_id": f"po_{settle:%Y%m%d}",
+            "card_last4": self.cards.setdefault(o_id, f"{self.rng.randint(0, 9999):04d}"),
+            "payout_id": f"po_{settle:%Y%m%d}",
         }
         if pending_first is None:
             pending_first = self.rng.random() < 0.10

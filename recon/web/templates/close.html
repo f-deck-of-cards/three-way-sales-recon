@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+{% from "_macros.html" import status_badge, ex_badge, month_picker %}
+{% block title %}Month-end close{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div><h1>Month-end close{% if month %}: {{ month | month_label }}{% endif %}</h1>
+    <div class="muted">{{ n_orders }} orders this month (by sale date; orphans by first record) · {{ open_ex | length }} open exceptions</div></div>
+  <div style="display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap">
+    {% if months %}{{ month_picker(months, month, "/close") }}{% endif %}
+    {% if month %}
+    <a class="btn primary" href="/close/export.xlsx?month={{ month }}">Export XLSX</a>
+    <a class="btn" href="/close/export.csv?month={{ month }}&part=summary">CSV: summary</a>
+    <a class="btn" href="/close/export.csv?month={{ month }}&part=orders">CSV: orders</a>
+    <a class="btn" href="/close/export.csv?month={{ month }}&part=exceptions">CSV: exceptions</a>
+    {% endif %}
+  </div>
+</div>
+
+{% for t in totals %}
+<div class="panel tight">
+  <div class="panel-head"><h2>Totals per source, {{ t.currency }}</h2><span class="faint">Booked in the month by each system's own date</span></div>
+  <div class="grid cols-3" style="padding:0 16px 14px">
+    <table>
+      <thead><tr><th>Marketplace</th><th class="num">{{ t.currency }}</th></tr></thead>
+      <tbody>
+        <tr><td>Sales</td><td class="num">{{ t.mkt.sales | money(t.currency) }}</td></tr>
+        <tr><td>Refunds and cancellations</td><td class="num">{{ t.mkt.refunds | money(t.currency) }}</td></tr>
+        <tr><td>Shipping changes</td><td class="num">{{ t.mkt.shipping | money(t.currency) }}</td></tr>
+        <tr class="total"><td>Net owed by buyers</td><td class="num">{{ t.mkt.net | money(t.currency) }}</td></tr>
+        <tr><td>of which sales tax</td><td class="num">{{ t.mkt.tax | money(t.currency) }}</td></tr>
+      </tbody>
+    </table>
+    <table>
+      <thead><tr><th>Payment processor</th><th class="num">{{ t.currency }}</th></tr></thead>
+      <tbody>
+        <tr><td>Charges</td><td class="num">{{ t.proc.charges | money(t.currency) }}</td></tr>
+        <tr><td>Refunds</td><td class="num">{{ t.proc.refunds | money(t.currency) }}</td></tr>
+        <tr><td>Chargebacks (net of reversals)</td><td class="num">{{ t.proc.chargebacks | money(t.currency) }}</td></tr>
+        <tr><td>Adjustments</td><td class="num">{{ t.proc.adjustments | money(t.currency) }}</td></tr>
+        <tr class="total"><td>Net collected</td><td class="num">{{ t.proc.net | money(t.currency) }}</td></tr>
+        <tr><td>Fees (separate)</td><td class="num">{{ t.proc.fees | money(t.currency) }}</td></tr>
+      </tbody>
+    </table>
+    <table>
+      <thead><tr><th>Tax vendor</th><th class="num">{{ t.currency }}</th></tr></thead>
+      <tbody>
+        <tr><td>Sales invoices</td><td class="num">{{ t.tax.invoices | money(t.currency) }}</td></tr>
+        <tr><td>Returns</td><td class="num">{{ t.tax.returns | money(t.currency) }}</td></tr>
+        <tr><td>Adjustments</td><td class="num">{{ t.tax.adjustments | money(t.currency) }}</td></tr>
+        <tr class="total"><td>Net tax</td><td class="num">{{ t.tax.net | money(t.currency) }}</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <table>
+    <thead><tr><th>Variance</th><th class="num">Amount</th></tr></thead>
+    <tbody>
+      <tr><td>Marketplace net − processor net</td><td class="num {{ 'diff-bad' if t.payment_variance != 0 }}">{{ t.payment_variance | money(t.currency, True) }}</td></tr>
+      <tr><td>Marketplace sales tax − tax vendor net tax</td><td class="num {{ 'diff-bad' if t.tax_variance != 0 }}">{{ t.tax_variance | money(t.currency, True) }}</td></tr>
+    </tbody>
+  </table>
+</div>
+{% endfor %}
+
+<div class="grid cols-3">
+  <div class="panel tight">
+    <div class="panel-head"><h2>Orders by status</h2></div>
+    <table><tbody>{% for s, n in status_counts %}<tr><td>{{ status_badge(s) }}</td><td class="num">{{ n }}</td></tr>{% endfor %}</tbody></table>
+  </div>
+  <div class="panel tight" style="grid-column: span 2">
+    <div class="panel-head"><h2>Open exceptions</h2><a href="/exceptions?month={{ month }}">Work the queue</a></div>
+    {% if open_ex %}
+    <div class="table-wrap"><table><thead><tr><th>#</th><th>Order</th><th>Type</th><th class="num">Difference</th><th class="num">Age</th><th>Status</th><th>Assignee</th></tr></thead><tbody>
+    {% for e in open_ex %}
+      <tr><td><a href="/exceptions/{{ e.id }}">{{ e.id }}</a></td><td class="mono">{{ e.order_id }}</td><td>{{ status_badge(e.type) }}</td>
+        <td class="num">{{ e.difference | money(e.currency, True) }}</td><td class="num">{{ (today - e.since_date).days }}d</td><td>{{ ex_badge(e.status) }}</td><td>{{ e.assignee or "" }}</td></tr>
+    {% endfor %}
+    </tbody></table></div>
+    {% else %}<div class="empty">No open exceptions. Ready to close.</div>{% endif %}
+  </div>
+</div>
+{% endblock %}

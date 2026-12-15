@@ -33,6 +33,7 @@ class ImportLog(Base):
     id: Mapped[int] = mapped_column(primary_key=True)
     file_name: Mapped[str] = mapped_column(String(300))
     source: Mapped[str | None] = mapped_column(String(20))
+    file_date: Mapped[date | None] = mapped_column(Date)  # export date from the file name
     sha256: Mapped[str] = mapped_column(String(64), index=True)
     status: Mapped[str] = mapped_column(String(20))  # loaded | duplicate | failed
     rows_read: Mapped[int] = mapped_column(Integer, default=0)
@@ -120,6 +121,7 @@ class OrderResult(Base):
     tax_diff: Mapped[Decimal] = mapped_column(Money)
     explanation: Mapped[str] = mapped_column(Text, default="")
     findings: Mapped[list] = mapped_column(JSON, default=list)
+    pending: Mapped[bool] = mapped_column(Boolean, default=False, index=True)  # awaiting another source's data
     computed_at: Mapped[datetime] = mapped_column(DateTime, default=utcnow)
 
 

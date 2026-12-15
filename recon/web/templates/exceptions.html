@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% from "_macros.html" import status_badge, ex_badge %}
+{% block title %}Exceptions{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div><h1>Exceptions</h1><div class="muted">{{ rows | length }} shown. Open one to see all three systems side by side.</div></div>
+  {% if rounding_open %}
+  <form method="post" action="/exceptions-bulk/accept-rounding" class="inline">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <button class="primary" type="submit" onclick="return confirm('Accept {{ rounding_open }} rounding differences within {{ tolerance }}?')">Bulk-accept {{ rounding_open }} rounding difference{{ 's' if rounding_open != 1 }} (≤ {{ tolerance }})</button>
+  </form>
+  {% endif %}
+</div>
+
+<div class="panel">
+  <form class="inline" method="get" action="/exceptions">
+    <div><label>Type</label><select name="type"><option value="">All types</option>
+      {% for t in types %}<option value="{{ t }}" {% if f.type == t %}selected{% endif %}>{{ t | status_label }}</option>{% endfor %}</select></div>
+    <div><label>Marketplace</label><select name="marketplace"><option value="">All</option>
+      {% for m in mkts %}<option {% if f.marketplace == m %}selected{% endif %}>{{ m }}</option>{% endfor %}</select></div>
+    <div><label>Age (days)</label><select name="age"><option value="">Any</option>
+      {% for a in ages %}<option {% if f.age == a %}selected{% endif %}>{{ a }}</option>{% endfor %}</select></div>
+    <div><label>Status</label><select name="status">
+      <option value="active" {% if f.status == 'active' %}selected{% endif %}>Open + investigating</option>
+      <option value="" {% if f.status == '' %}selected{% endif %}>Any status</option>
+      {% for k, v in statuses.items() %}<option value="{{ k }}" {% if f.status == k %}selected{% endif %}>{{ v }}</option>{% endfor %}</select></div>
+    <div><label>Assignee</label><select name="assignee"><option value="">Anyone</option>
+      <option value="__none__" {% if f.assignee == '__none__' %}selected{% endif %}>Unassigned</option>
+      {% for u in users %}<option {% if f.assignee == u.email %}selected{% endif %}>{{ u.email }}</option>{% endfor %}</select></div>
+    <div><label>Month</label><select name="month"><option value="">All months</option>
+      {% for m in months %}<option value="{{ m }}" {% if f.month == m %}selected{% endif %}>{{ m | month_label }}</option>{% endfor %}</select></div>
+    <button type="submit">Filter</button> <a class="btn" href="/exceptions">Reset</a>
+  </form>
+</div>
+
+<div class="panel tight">
+  {% if rows %}
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>#</th><th>Order</th><th>Type</th><th>Explanation</th><th class="num">Difference</th><th class="num">Age</th><th>Status</th><th>Assignee</th><th>Marketplace</th></tr></thead>
+    <tbody>
+    {% for e, age in rows %}
+      <tr>
+        <td class="mono"><a href="/exceptions/{{ e.id }}">{{ e.id }}</a></td>
+        <td class="mono nowrap"><a href="/orders/{{ e.order_id }}">{{ e.order_id }}</a></td>
+        <td>{{ status_badge(e.type) }}{% if e.detail %}<div class="faint">{{ e.detail | replace('_', ' ') }}</div>{% endif %}</td>
+        <td class="clip">{{ e.explanation }}</td>
+        <td class="num">{{ e.difference | money(e.currency, True) }}</td>
+        <td class="num">{{ age }}d</td>
+        <td>{{ ex_badge(e.status) }}</td>
+        <td class="nowrap">{{ e.assignee or "" }}</td>
+        <td class="nowrap">{{ e.marketplace or "" }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  {% else %}<div class="empty">No exceptions match these filters.</div>{% endif %}
+</div>
+{% endblock %}

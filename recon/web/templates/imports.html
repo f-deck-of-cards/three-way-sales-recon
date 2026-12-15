@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% block title %}Imports{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>Imports</h1><div class="muted">Upload daily exports here, or drop them in <span class="mono">inbox/&lt;source&gt;/</span> and run <span class="mono">uv run recon import</span>.</div></div></div>
+
+{% set shown = logs | selectattr("id", "in", highlight) | list %}
+{% for log in shown %}
+<div class="alert {{ 'ok' if log.status == 'loaded' and not log.error_count else ('warn' if log.status != 'failed' else 'err') }}">
+  <strong>{{ log.file_name }}</strong> ({{ log.source | source_label }}): {{ log.message }}
+  {% if log.orders_affected %} Re-reconciled {{ log.orders_affected }} orders.{% endif %}
+  {% for n in log.notes %}<div>{{ n }}</div>{% endfor %}
+  {% if log.errors %}
+  <details open><summary>{{ log.error_count }} row error{{ 's' if log.error_count != 1 }}</summary>
+    <ul>{% for e in log.errors %}<li>Row {{ e.row }}: {{ e.reason }}</li>{% endfor %}</ul>
+    {% if log.error_count > log.errors | length %}<div>… and {{ log.error_count - log.errors | length }} more.</div>{% endif %}
+  </details>
+  {% endif %}
+</div>
+{% endfor %}
+
+<div class="panel">
+  <h2>Upload files</h2>
+  <form method="post" action="/imports" enctype="multipart/form-data">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <div id="dropzone" class="dropzone" data-patterns='{{ patterns | tojson }}'>
+      <div>Drag daily export files here, or choose them:</div>
+      <input id="files" name="files" type="file" accept=".csv,text/csv" multiple required>
+      <ul id="file-list" class="file-list"></ul>
+    </div>
+    <div class="inline" style="display:flex;gap:10px;align-items:flex-end;margin-top:10px;flex-wrap:wrap">
+      <div><label for="source">Source</label>
+        <select id="source" name="source"><option value="">Detect from file name</option>
+          {% for k, v in sources.items() %}<option value="{{ k }}">{{ v }}</option>{% endfor %}</select></div>
+      <button class="primary" type="submit">Import</button>
+      <span class="faint">Expected names: marketplace_orders_YYYY-MM-DD.csv · processor_settlement_YYYYMMDD.csv · tax_vendor_export_YYYY-MM-DD.csv</span>
+    </div>
+  </form>
+</div>
+
+{% if failed %}
+<div class="panel tight">
+  <div class="panel-head"><h2>Failed files</h2></div>
+  <div class="table-wrap"><table><thead><tr><th>#</th><th>When</th><th>File</th><th>Source</th><th>Reason</th><th></th></tr></thead><tbody>
+  {% for log in failed %}
+    <tr><td>{{ log.id }}</td><td class="nowrap">{{ log.started_at | dt }}</td><td class="mono">{{ log.file_name }}</td><td>{{ log.source | source_label }}</td>
+      <td class="clip">{{ log.message }}</td><td>{% if log.stored_path %}<a href="/imports/{{ log.id }}/download">Download</a>{% endif %}</td></tr>
+  {% endfor %}
+  </tbody></table></div>
+</div>
+{% endif %}
+
+<div class="panel tight">
+  <div class="panel-head"><h2>Import log</h2><span class="faint">Most recent first · {{ logs | length }} entries</span></div>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>#</th><th>When</th><th>File</th><th>Source</th><th>Status</th><th class="num">Read</th><th class="num">New</th><th class="num">Updated</th><th class="num">Unchanged</th><th class="num">Rejected</th><th class="num">ms</th><th>User</th><th>SHA-256</th><th></th></tr></thead>
+    <tbody>
+    {% for log in logs %}
+      <tr class="{{ 'hl' if log.id in highlight }}">
+        <td>{{ log.id }}</td><td class="nowrap">{{ log.started_at | dt }}</td><td class="mono">{{ log.file_name }}</td><td class="nowrap">{{ log.source | source_label }}</td>
+        <td>{% if log.status == 'loaded' %}<span class="badge {{ 'b-warn' if log.error_count else 'b-ok' }}">Loaded</span>{% elif log.status == 'duplicate' %}<span class="badge b-neutral">Already imported</span>{% else %}<span class="badge b-bad">Failed</span>{% endif %}
+          {% if log.notes or log.errors %}<details><summary>details</summary>{% for n in log.notes %}<div class="muted">{{ n }}</div>{% endfor %}{% for e in log.errors %}<div>Row {{ e.row }}: {{ e.reason }}</div>{% endfor %}{% if log.error_count > log.errors | length %}<div>… and {{ log.error_count - log.errors | length }} more.</div>{% endif %}</details>{% endif %}</td>
+        <td class="num">{{ log.rows_read }}</td><td class="num">{{ log.rows_loaded }}</td><td class="num">{{ log.rows_updated }}</td><td class="num">{{ log.rows_unchanged }}</td>
+        <td class="num">{{ log.rows_rejected }}</td><td class="num">{{ log.duration_ms }}</td><td class="nowrap">{{ log.user }}</td>
+        <td class="mono faint" title="{{ log.sha256 }}">{{ log.sha256[:10] }}…</td>
+        <td>{% if log.stored_path %}<a href="/imports/{{ log.id }}/download">Download</a>{% endif %}</td>
+      </tr>
+    {% else %}<tr><td colspan="14" class="empty">No imports yet.</td></tr>{% endfor %}
+    </tbody>
+  </table>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}<script src="/static/app.js"></script>{% endblock %}

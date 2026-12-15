@@ -212,6 +212,19 @@ def test_gbp_order():
     assert "£" in run(ev).primary.explanation
 
 
+def test_pending_until_other_system_is_imported_far_enough():
+    sale_only = [m("sale", OCT(3), "1080.00", "80.00"), t("tax_invoice", OCT(3), "80.00")]
+    cov = {"marketplace": OCT(3), "processor": OCT(3), "tax": OCT(3)}
+    r = run(sale_only, coverage=cov)
+    assert r.status == "missing_in_processor" and r.pending
+    r = run(sale_only, coverage={**cov, "processor": OCT(4)})
+    assert r.status == "missing_in_processor" and not r.pending
+    refund = clean() + [m("refund", OCT(10), "-45.00", "-5.00"), t("tax_return", OCT(10), "-5.00")]
+    assert run(refund, coverage={**cov, "processor": OCT(14)}).pending  # still inside the 5-day window
+    assert not run(refund, coverage={**cov, "processor": OCT(15)}).pending
+    assert not run(sale_only).pending  # no coverage given: nothing is pending
+
+
 # ---------------------------------------------------------------- secondary match
 
 def u(rid, amount, day, cur="USD", kind="charge"):
@@ -234,6 +247,12 @@ def test_secondary_match_ambiguous_or_none():
     assert secondary_match([u("t1", "250.00", OCT(1))], cands, 2)["t1"].order_id is None  # outside window
     assert secondary_match([u("t1", "250.00", OCT(8), cur="EUR")], cands, 2)["t1"].order_id is None
     assert secondary_match([u("t1", "-250.00", OCT(8), kind="refund")], cands, 2)["t1"].order_id is None
+
+
+def test_secondary_match_waits_for_marketplace_window():
+    cands = [c("A", "250.00", OCT(8))]
+    assert secondary_match([u("t1", "250.00", OCT(9))], cands, 2, marketplace_through=OCT(10))["t1"].order_id is None
+    assert secondary_match([u("t1", "250.00", OCT(9))], cands, 2, marketplace_through=OCT(11))["t1"].order_id == "A"
 
 
 def test_secondary_match_two_charges_same_order_match_neither():

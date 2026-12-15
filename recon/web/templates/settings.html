@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Settings{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>Settings</h1><div class="muted">Saving re-runs reconciliation for every order. Every change is written to the audit log.</div></div></div>
+<div class="panel" style="max-width:680px">
+  <form method="post" action="/settings">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <div class="field"><label for="tolerance">Amount tolerance (major currency units)</label>
+      <input id="tolerance" name="tolerance" type="text" inputmode="decimal" value="{{ settings.tolerance }}">
+      <div class="faint">Differences up to this amount count as reconciled and are listed as rounding differences. Default 0.01.</div></div>
+    <div class="field"><label for="refund_window_days">Refund and shipping-change window (days)</label>
+      <input id="refund_window_days" name="refund_window_days" type="number" min="0" value="{{ settings.refund_window_days }}">
+      <div class="faint">A marketplace refund or shipping change must appear in the processor and tax vendor within this many days. Default 5.</div></div>
+    <div class="field"><label for="amount_match_window_days">Amount-and-date match window (days)</label>
+      <input id="amount_match_window_days" name="amount_match_window_days" type="number" min="0" value="{{ settings.amount_match_window_days }}">
+      <div class="faint">For processor charges with no usable merchant_ref. Default 2.</div></div>
+    <div class="field"><label for="baseline_hours">Manual reconciliation baseline (Finance hours per month)</label>
+      <input id="baseline_hours" name="baseline_hours" type="text" inputmode="decimal" value="{{ settings.baseline_hours }}">
+      <div class="faint">Used only for the dashboard's <em>estimated</em> hours saved. Default 40.</div></div>
+    <button class="primary" type="submit">Save and re-reconcile</button>
+  </form>
+</div>
+{% endblock %}

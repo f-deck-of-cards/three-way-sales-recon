@@ -12,3 +12,4 @@ archive/*
 failed/*
 !failed/.gitkeep
 .DS_Store
+.claude/

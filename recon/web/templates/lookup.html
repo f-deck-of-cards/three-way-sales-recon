@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% from "_macros.html" import status_badge %}
+{% block title %}Transaction lookup{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>Transaction lookup</h1><div class="muted">Search by order ID (with or without the ORD- prefix), buyer ID or seller ID. Read-only.</div></div></div>
+<div class="panel">
+  <form class="inline" method="get" action="/lookup">
+    <div style="flex:1;min-width:220px"><label for="q">Order, buyer or seller ID</label>
+      <input id="q" name="q" type="text" value="{{ q }}" placeholder="e.g. 10482, ORD-10482, B-38871, S-5731" style="width:100%" autofocus></div>
+    <button class="primary" type="submit">Search</button>
+  </form>
+</div>
+{% if q %}
+<div class="panel tight">
+  {% if matches %}
+  <div class="panel-head"><h2>{{ matches | length }} order{{ 's' if matches | length != 1 }} for “{{ q }}”</h2></div>
+  <div class="table-wrap">
+  <table><thead><tr><th>Order</th><th>Sold</th><th>Marketplace</th><th>Buyer</th><th>Seller</th><th class="num">Net</th><th>Status</th></tr></thead><tbody>
+  {% for r in matches %}
+    <tr><td class="mono"><a href="/orders/{{ r.order_id }}">{{ r.order_id }}</a></td><td class="nowrap">{{ r.first_date | mdy }}</td>
+      <td>{{ r.marketplace or "" }}</td><td class="mono">{{ r.buyer_id or "" }}</td><td class="mono">{{ r.seller_id or "" }}</td>
+      <td class="num">{{ r.mkt_net | money(r.currency) }}</td><td>{{ status_badge(r.status) }}{% if r.pending %} <span class="badge b-neutral">awaiting data</span>{% endif %}</td></tr>
+  {% endfor %}
+  </tbody></table>
+  </div>
+  {% else %}<div class="empty">Nothing found for “{{ q }}”.</div>{% endif %}
+</div>
+{% endif %}
+{% endblock %}

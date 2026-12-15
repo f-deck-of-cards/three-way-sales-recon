@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% from "_macros.html" import status_badge, ex_badge %}
+{% block title %}Order {{ order_id }}{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div>
+    <div class="muted"><a href="/lookup">Transaction lookup</a> / {{ order_id }}</div>
+    <h1>Order <span class="mono">{{ order_id }}</span></h1>
+    <div>{{ status_badge(result.status) }}{% if result.pending %} <span class="badge b-neutral">Awaiting data from another system</span>{% endif %}
+      {% if first %}<span class="muted">· {{ first.marketplace }} · buyer <a class="mono" href="/lookup?q={{ first.buyer_id }}">{{ first.buyer_id }}</a>
+      · seller <a class="mono" href="/lookup?q={{ first.seller_id }}">{{ first.seller_id }}</a></span>{% endif %}</div>
+    {% if first %}<div class="muted" style="margin-top:4px">{{ first.source_fields.get("Lot Title", "") }}</div>{% endif %}
+  </div>
+</div>
+
+<div class="panel">
+  <h2>Transaction story</h2>
+  <div class="story">{% for s in story %}<p>{{ s }}</p>{% endfor %}</div>
+</div>
+
+<div class="grid cols-3">
+  <div class="card"><div class="label">Marketplace: buyer owes (net)</div><div class="value">{{ result.mkt_net | money(result.currency) }}</div><div class="sub">incl. {{ result.mkt_tax | money(result.currency) }} sales tax</div></div>
+  <div class="card"><div class="label">Processor: collected (net)</div><div class="value">{{ result.proc_net | money(result.currency) }}</div>
+    <div class="sub">{% if user.role == 'finance' %}fees {{ result.proc_fees | money(result.currency) }} · {% endif %}difference {{ result.payment_diff | money(result.currency, True) }}</div></div>
+  <div class="card"><div class="label">Tax vendor: net tax</div><div class="value">{{ result.tax_net | money(result.currency) }}</div><div class="sub">difference {{ result.tax_diff | money(result.currency, True) }}</div></div>
+</div>
+
+<div class="panel tight" style="margin-top:14px">
+  <div class="panel-head"><h2>Timeline: all three systems in date order</h2></div>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Date</th><th>System</th><th>Event</th><th class="num">Amount</th><th class="num">Tax</th>{% if user.role == 'finance' %}<th class="num">Fee</th>{% endif %}<th>Reference</th><th>Details</th></tr></thead>
+    <tbody>
+    {% for r in rows %}
+      <tr class="src-{{ r.source }}"><td class="nowrap">{{ r.event_date | mdy }}</td><td>{{ r.source_label }}</td><td>{{ r.event }}</td>
+        <td class="num">{{ r.amount | money(r.currency) }}</td><td class="num">{{ r.tax_amount | money(r.currency) if r.tax_amount else "" }}</td>
+        {% if user.role == 'finance' %}<td class="num">{{ r.fee_amount | money(r.currency) if r.fee_amount else "" }}</td>{% endif %}
+        <td class="mono">{{ r.reference }}</td><td class="muted">{{ r.note }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+</div>
+
+{% if exceptions and user.role == 'finance' %}
+<div class="panel tight">
+  <div class="panel-head"><h2>Exceptions on this order</h2></div>
+  <table><thead><tr><th>#</th><th>Type</th><th>Status</th><th>Assignee</th></tr></thead><tbody>
+  {% for e in exceptions %}<tr><td><a href="/exceptions/{{ e.id }}">{{ e.id }}</a></td><td>{{ status_badge(e.type) }}</td><td>{{ ex_badge(e.status) }}</td><td>{{ e.assignee or "" }}</td></tr>{% endfor %}
+  </tbody></table>
+</div>
+{% endif %}
+{% endblock %}

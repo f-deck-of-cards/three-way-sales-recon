@@ -15,13 +15,18 @@ def imp(env, header, *rows, name):
     return import_bytes(env.session, csv_bytes(header, *rows), name, "tester", paths=env.paths)
 
 
-def test_exception_auto_created_then_auto_resolved(env):
+def test_missing_record_waits_for_coverage_then_raises_then_clears(env):
     imp(env, MKT_HEADER, SALE, name="marketplace_orders_2026-10-03.csv")
     imp(env, TAX_HEADER, INV, name="tax_vendor_export_2026-10-03.csv")
+    res = env.session.get(OrderResult, "10001")
+    assert res.status == "missing_in_processor" and res.pending  # processor not imported through 10/04 yet
+    assert env.session.query(ReconException).count() == 0
+    imp(env, PROC_HEADER, name="processor_settlement_20261004.csv")  # an empty export still advances coverage
     ex = env.session.query(ReconException).one()
     assert ex.type == "missing_in_processor" and ex.status == "open"
+    assert not env.session.get(OrderResult, "10001").pending
     imp(env, PROC_HEADER, "t1,ORD-10001,charge,2026-10-03T15:00:00Z,,108000,3162,104838,USD,4242,",
-        name="processor_settlement_20261003.csv")
+        name="processor_settlement_20261005.csv")
     env.session.refresh(ex)
     assert ex.status == "resolved" and ex.resolved_by == "system" and not ex.active
     assert env.session.get(OrderResult, "10001").status == "reconciled"
@@ -31,6 +36,8 @@ def test_exception_auto_created_then_auto_resolved(env):
 
 def test_human_updates_are_audited_and_need_notes(env):
     imp(env, MKT_HEADER, SALE, name="marketplace_orders_2026-10-03.csv")
+    imp(env, TAX_HEADER, INV, name="tax_vendor_export_2026-10-03.csv")
+    imp(env, PROC_HEADER, name="processor_settlement_20261010.csv")
     ex = env.session.query(ReconException).filter_by(type="missing_in_processor").one()
     with pytest.raises(ExceptionUpdateError, match="note is required"):
         update_exception(env.session, ex, "fran@x", status="resolved")

@@ -1,0 +1,23 @@
+{% macro status_badge(s) -%}
+{%- set cls = 'b-ok' if s == 'reconciled' else ('b-accent' if s == 'reconciled_timing_difference' else ('b-neutral' if s == 'rounding_within_tolerance' else ('b-warn' if s in ('matched_by_amount_date', 'possible_duplicate_charge') else 'b-bad'))) -%}
+<span class="badge {{ cls }}">{{ s | status_label }}</span>
+{%- endmacro %}
+
+{% macro ex_badge(s) -%}
+{%- set cls = {'open': 'b-bad', 'investigating': 'b-warn', 'resolved': 'b-ok', 'accepted_variance': 'b-neutral'}[s] -%}
+<span class="badge {{ cls }}">{{ s | ex_status }}</span>
+{%- endmacro %}
+
+{% macro money_cell(v, cur, signed=False, flag=False) -%}
+<td class="num{% if flag and v != 0 %} diff-bad{% endif %}">{{ v | money(cur, signed) }}</td>
+{%- endmacro %}
+
+{% macro month_picker(months, month, action) -%}
+<form class="inline" method="get" action="{{ action }}">
+  <div><label for="month">Month</label>
+  <select id="month" name="month" onchange="this.form.submit()">
+    {% for m in months %}<option value="{{ m }}" {% if m == month %}selected{% endif %}>{{ m | month_label }}</option>{% endfor %}
+  </select></div>
+  <noscript><button type="submit">Show</button></noscript>
+</form>
+{%- endmacro %}
