@@ -1,0 +1,24 @@
+Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
+10313,SALE,10/17/2026,Marketplace A,"Bauhaus ""Blue Bird"" writing desk, mahogany, c. 1945",B-25698,S-2610,"$3,025.51",$453.83,$71.53,$292.95,"$3,843.82",USD
+10331,SALE,10/18/2026,Marketplace A,Victorian bronze side table,B-80373,S-6720,$639.46,$95.92,$53.76,$80.89,$870.03,USD
+10332,SALE,10/18/2026,Marketplace A,"30"" sterling silver side table (edwardian style)",B-74934,S-6964,$40.62,$6.09,$24.65,$7.31,$78.67,USD
+10333,SALE,10/18/2026,Marketplace A,Colonial rosewood brooch,B-41272,S-7513,"$3,396.17",$509.43,$8.77,$244.65,"$4,159.02",USD
+10337,SALE,10/18/2026,Marketplace B,Colonial bronze brooch,B-25334,S-7616,"$1,739.62",$260.94,$21.00,$166.78,"$2,188.34",USD
+10338,SALE,10/18/2026,Marketplace B,"Federal ""Rose"" oil painting, cut glass, c. 1905",B-43805,S-3954,"$2,548.26",$382.24,$52.92,$246.13,"$3,229.55",USD
+10340,SALE,10/18/2026,Marketplace A,Victorian enamel vase,B-18837,S-3469,"$3,788.13",$568.22,$44.55,$363.07,"$4,763.97",USD
+10341,SALE,10/18/2026,Marketplace A,Bauhaus sterling silver silver candelabra,B-74129,S-3954,"$53,682.80","$8,052.42",$57.24,"$6,333.73","$68,126.19",USD
+10344,SALE,10/18/2026,Marketplace B,"Colonial decanter, walnut",B-47675,S-2819,"$2,119.76",$317.96,$74.13,$222.93,"$2,734.78",USD
+10346,SALE,10/18/2026,Marketplace A,"Baroque chess set, walnut",B-33021,S-1973,"$1,254.78",$188.22,$83.04,$135.44,"$1,661.48",USD
+10347,SALE,10/18/2026,Marketplace A,"Georgian lithograph, cut glass",B-17449,S-3880,"$2,223.79",$333.57,$84.98,$270.84,"$2,913.18",USD
+10349,SALE,10/18/2026,Marketplace B,"Federal side table, sterling silver",B-66557,S-7616,$443.61,$66.54,$51.45,$57.56,$619.16,USD
+10335,SALE,10/18/2026,Marketplace B,"Colonial silver candelabra, bronze",B-42426,S-1105,"$2,865.14",$429.77,$24.73,$273.87,"$3,593.51",USD
+10343,SALE,10/18/2026,Marketplace B,"Mid-century ""Sunrise"" vase, mahogany, c. 1872",B-83827,S-1815,"$3,897.60",$584.64,$52.23,$430.77,"$4,965.24",USD
+10294,PARTIAL_REFUND,10/18/2026,Marketplace B,"Victorian ""Admiral"" pocket watch, sterling silver, c. 1839",B-18122,S-8258,-$238.98,$0.00,$0.00,-$14.94,-$253.92,USD
+10334,SALE,10/18/2026,Marketplace A,Bauhaus sterling silver decanter,B-48699,S-3170,"$93,657.10","$14,048.57",$27.64,"$9,491.30","$117,224.61",USD
+10339,SALE,10/18/2026,Marketplace A,Nouveau sterling silver brooch,B-97386,S-6028,"$3,223.38",$483.51,$56.15,$385.71,"$4,148.75",USD
+10289,PARTIAL_REFUND,10/18/2026,Marketplace A,"Federal ""Old Tom"" decanter, sterling silver, c. 1890",B-43015,S-3954,-$296.48,$0.00,$0.00,-$30.39,-$326.87,USD
+10342,SALE,10/18/2026,Marketplace B,Georgian rosewood lithograph,B-71444,S-6633,$852.71,$127.91,$38.26,$90.43,"$1,109.31",USD
+10285,SHIPPING_ADJ,10/18/2026,Marketplace B,"Mid-century tapestry, sterling silver",B-40380,S-3653,$0.00,$0.00,$12.00,$0.84,$12.84,USD
+10345,SALE,10/18/2026,Marketplace B,"Georgian bookcase, porcelain",B-38472,S-1107,"$1,497.45",$224.62,$21.37,$122.04,"$1,865.48",USD
+10336,SALE,10/18/2026,Marketplace A,Nouveau walnut armchair,B-36260,S-5731,"$2,273.75",$341.06,$88.77,$168.97,"$2,872.55",USD
+10348,SALE,10/18/2026,Marketplace A,Mid-century brass brooch,B-54875,S-2639,"$1,016.24",$152.44,$58.30,$125.77,"$1,352.75",USD

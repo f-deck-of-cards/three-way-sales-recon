@@ -1,0 +1,23 @@
+Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
+10053,CANCEL,10/04/2026,Marketplace A,Georgian bronze brooch,B-53457,S-2819,"-$1,110.66",-$166.60,-$76.46,-$138.76,"-$1,492.48",USD
+10080,SALE,10/05/2026,Marketplace A,"Art Deco mantel clock, oak",B-15356,S-7125,"$2,639.47",$395.92,$44.32,$315.67,"$3,395.38",USD
+10081,SALE,10/05/2026,Marketplace A,Regency walnut music box,B-24487,S-7194,"$2,559.01",$383.85,$5.32,$184.26,"$3,132.44",USD
+10082,SALE,10/05/2026,Marketplace B,Arts & Crafts cut glass teapot,B-69986,S-3439,"$119,978.10","$17,996.72",$5.09,"$8,623.74","$146,603.65",USD
+10083,SALE,10/05/2026,Marketplace B,Edwardian rosewood oil painting,B-43327,S-5358,"$2,750.95",$412.64,$41.09,$282.33,"$3,487.01",USD
+10084,SALE,10/05/2026,Marketplace A,"Edwardian ""Old Tom"" music box, brass, c. 1890",B-18627,S-3469,"$3,945.30",$591.80,$86.97,$323.68,"$4,947.75",USD
+10085,SALE,10/05/2026,Marketplace B,"Edwardian pocket watch, porcelain",B-40687,S-7015,"$2,335.98",$350.40,$57.96,$260.71,"$3,005.05",USD
+10086,SALE,10/05/2026,Marketplace A,Arts & Crafts enamel pocket watch,B-93674,S-9292,$681.71,$102.26,$21.77,$82.59,$888.33,USD
+10088,SALE,10/05/2026,Marketplace A,Baroque enamel decanter,B-80407,S-1964,"$84,478.10","$12,671.72",$27.50,"$9,960.68","$107,138.00",USD
+10089,SALE,10/05/2026,Marketplace A,"Bauhaus ""Blue Bird"" oil painting, porcelain, c. 1869",B-36229,S-9679,"$3,723.02",$558.45,$38.41,$356.39,"$4,676.27",USD
+10090,SALE,10/05/2026,Marketplace B,Nouveau enamel music box,B-94087,S-3869,$321.43,$48.21,$73.58,$27.70,$470.92,USD
+10091,SALE,10/05/2026,Marketplace A,"Baroque ""Rose"" music box, rosewood, c. 1924",B-41400,S-2010,"$1,075.05",$161.26,$10.37,$102.85,"$1,349.53",USD
+10095,SALE,10/05/2026,Marketplace A,Baroque sterling silver teapot,B-42162,S-9679,"$1,026.90",$154.04,$31.89,$115.22,"$1,328.05",USD
+10096,SALE,10/05/2026,Marketplace A,Colonial sterling silver bookcase,B-62345,S-6472,"$2,134.64",$320.20,$29.85,$173.93,"$2,658.62",USD
+10097,SALE,10/05/2026,Marketplace B,Art Deco mahogany writing desk,B-98652,S-5333,"$102,926.90","$15,439.04",$51.66,"$12,137.80","$130,555.40",USD
+10094,SALE,10/05/2026,Marketplace B,Mid-century mahogany brooch,B-35598,S-2010,"$3,477.34",$521.60,$28.84,$412.85,"$4,440.63",USD
+10055,PARTIAL_REFUND,10/05/2026,Marketplace A,Arts & Crafts enamel decanter,B-15498,S-4611,-$674.80,$0.00,$0.00,-$69.17,-$743.97,USD
+10010,SHIPPING_ADJ,10/05/2026,Marketplace A,Mid-century mahogany tapestry,B-91551,S-6472,$0.00,$0.00,-$12.00,-$1.23,-$13.23,USD
+10079,SALE,10/05/2026,Marketplace B,Victorian oak mantel clock,B-98308,S-8258,"$2,958.98",$443.85,$63.57,$305.39,"$3,771.79",USD
+10087,SALE,10/05/2026,Marketplace A,"Baroque camera, sterling silver",B-99197,S-5162,$31.58,$4.74,$38.96,$5.27,$80.55,USD
+10093,SALE,10/05/2026,Marketplace B,"27"" bronze vase (victorian style)",B-89765,S-7836,"$83,390.60","$12,508.59",$7.73,"$7,912.32","$103,819.24",USD
+10092,SALE,10/05/2026,Marketplace A,Victorian porcelain armchair,B-12445,S-1105,"$1,652.59",$247.89,$74.60,$202.45,"$2,177.53",USD

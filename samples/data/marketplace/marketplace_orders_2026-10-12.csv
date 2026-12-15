@@ -1,0 +1,25 @@
+Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
+10197,SALE,10/11/2026,Marketplace A,Arts & Crafts enamel sextant,B-38472,S-5358,"$3,745.76",$561.86,$56.44,$414.59,"$4,778.65",USD
+10177,SHIPPING_ADJ,10/11/2026,Marketplace A,Federal enamel teapot,B-79196,S-9771,$0.00,$0.00,$20.00,$2.05,$22.05,USD
+10214,SALE,10/12/2026,Marketplace B,Federal brass globe,B-12029,S-7914,$625.97,$93.90,$57.35,$79.67,$856.89,USD
+10215,SALE,10/12/2026,Marketplace A,"Edwardian tapestry, mahogany",B-14277,S-5282,"$2,651.73",$397.76,$77.11,$277.49,"$3,404.09",USD
+10216,SALE,10/12/2026,Marketplace B,"Mid-century ""Blue Bird"" globe, cut glass, c. 1882",B-65092,S-8013,$722.85,$108.43,$42.87,$77.58,$951.73,USD
+10217,SALE,10/12/2026,Marketplace B,Victorian oak music box,B-97622,S-6028,"$2,102.23",$315.33,$20.25,$249.88,"$2,687.69",USD
+10218,SALE,10/12/2026,Marketplace A,"Victorian decanter, cut glass",B-98308,S-4193,"$2,558.21",$383.73,$7.68,$259.86,"$3,209.48",USD
+10219,SALE,10/12/2026,Marketplace B,"Victorian ""Sunrise"" teapot, mahogany, c. 1943",B-62673,S-7173,"$1,346.36",$201.95,$46.72,$163.49,"$1,758.52",USD
+10220,SALE,10/12/2026,Marketplace B,Arts & Crafts oak decanter,B-38989,S-4193,"$122,452.50","$18,367.88",$66.09,"$9,862.05","$150,748.52",USD
+10221,SALE,10/12/2026,Marketplace A,Mid-century cut glass oil painting,B-40348,S-6964,$252.12,$37.82,$19.66,$27.28,$336.88,USD
+10223,SALE,10/12/2026,Marketplace B,Colonial bronze tapestry,B-76137,S-3880,"$3,899.86",$584.98,$48.77,$283.35,"$4,816.96",USD
+10224,SALE,10/12/2026,Marketplace A,Nouveau walnut lithograph,B-42483,S-3653,"$3,944.90",$591.74,$86.85,$439.23,"$5,062.72",USD
+10225,SALE,10/12/2026,Marketplace A,Victorian cut glass fountain pen,B-99368,S-5358,"$1,776.84",$266.53,$37.14,$213.25,"$2,293.76",USD
+10226,SALE,10/12/2026,Marketplace B,"Arts & Crafts lithograph, walnut",B-85137,S-2819,"$122,734.00","$18,410.10",$19.36,"$8,822.72","$149,986.18",USD
+10228,SALE,10/12/2026,Marketplace B,Mid-century sterling silver brooch,B-47859,S-1374,"$2,977.92",$446.69,$10.92,$326.38,"$3,761.91",USD
+10229,SALE,10/12/2026,Marketplace B,Bauhaus enamel vase,B-76189,S-2690,$972.53,$145.88,$42.45,$95.77,"$1,256.63",USD
+10230,SALE,10/12/2026,Marketplace B,Georgian sterling silver sextant,B-58366,S-2639,"$3,119.74",$467.96,$57.50,$373.63,"$4,018.83",USD
+10231,SALE,10/12/2026,Marketplace A,"Bauhaus ""Blue Bird"" tapestry, enamel, c. 1912",B-86525,S-2373,"$34,947.20","$5,242.08",$59.07,"$3,545.88","$43,794.23",USD
+10233,SALE,10/12/2026,Marketplace A,Federal brass pocket watch,B-55159,S-4975,"$3,111.22",$466.68,$27.87,$342.55,"$3,948.32",USD
+10147,REFUND,10/12/2026,Marketplace B,"Regency brooch, rosewood",B-59237,S-4611,"-$1,437.30",-$215.60,-$64.20,-$151.28,"-$1,868.38",USD
+10227,SALE,10/12/2026,Marketplace B,"Nouveau writing desk, porcelain",B-43805,S-2134,"$3,128.77",$469.32,$60.54,$347.57,"$4,006.20",USD
+10162,SHIPPING_ADJ,10/12/2026,Marketplace A,Mid-century brass armchair,B-44833,S-1107,$0.00,$0.00,$16.00,$1.12,$17.12,USD
+10232,SALE,10/12/2026,Marketplace B,Mid-century oak chess set,B-15444,S-7194,"$2,482.25",$372.34,$21.18,$201.30,"$3,077.07",USD
+10222,SALE,10/12/2026,Marketplace B,Victorian porcelain bookcase,B-10255,S-1107,"$2,943.74",$441.56,$86.56,$286.43,"$3,758.29",USD

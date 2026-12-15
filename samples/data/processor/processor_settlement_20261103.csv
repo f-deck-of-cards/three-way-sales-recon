@@ -1,0 +1,1 @@
+txn_id,merchant_ref,type,created_at,settled_on,amount_cents,fee_cents,net_cents,currency,card_last4,payout_id

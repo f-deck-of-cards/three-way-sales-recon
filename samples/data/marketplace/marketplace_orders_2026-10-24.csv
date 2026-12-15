@@ -1,0 +1,22 @@
+Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
+10445,SALE,10/23/2026,Marketplace A,"Bauhaus ""Rose"" sextant, enamel, c. 1825",B-33021,S-1452,$485.77,$72.87,$83.35,$65.80,$707.79,USD
+10447,SALE,10/24/2026,Marketplace B,"Georgian ""Rose"" vase, walnut, c. 1890",B-39656,S-4975,$992.80,$148.92,$11.00,$109.51,"$1,262.23",USD
+10448,SALE,10/24/2026,Marketplace B,Victorian bronze pocket watch,B-58366,S-5358,"$2,015.37",$302.31,$31.58,$208.50,"$2,557.76",USD
+10449,SALE,10/24/2026,Marketplace B,Victorian sterling silver sextant,B-17078,S-8217,$102.89,$15.43,$41.44,$16.38,$176.14,USD
+10450,SALE,10/24/2026,Marketplace B,Colonial oak teapot,B-11273,S-4388,"$2,726.69",$409.00,$55.48,$199.45,"$3,390.62",USD
+10451,SALE,10/24/2026,Marketplace B,Victorian walnut chess set,B-98839,S-9679,"$3,084.91",$462.74,$19.23,$222.93,"$3,789.81",USD
+10452,SALE,10/24/2026,Marketplace B,Colonial porcelain decanter,B-11510,S-3469,$401.70,$60.26,$56.37,$53.13,$571.46,USD
+10453,SALE,10/24/2026,Marketplace A,"Art Deco decanter, cut glass",B-58629,S-3170,"$48,268.50","$7,240.28",$72.36,"$3,890.68","$59,471.82",USD
+10454,SALE,10/24/2026,Marketplace A,Victorian oak vase,B-35966,S-3170,"$3,086.27",$462.94,$59.70,$225.56,"$3,834.47",USD
+10455,SALE,10/24/2026,Marketplace A,Mid-century mahogany brooch,B-83827,S-1107,$88.86,$13.33,$14.67,$11.98,$128.84,USD
+10456,SALE,10/24/2026,Marketplace A,"Regency mantel clock, bronze",B-20659,S-3954,$944.77,$141.72,$42.82,$70.58,"$1,199.89",USD
+10457,SALE,10/24/2026,Marketplace A,"Regency pocket watch, mahogany",B-11253,S-8258,$198.43,$29.76,$78.04,$27.18,$333.41,USD
+10458,SALE,10/24/2026,Marketplace B,Arts & Crafts walnut music box,B-97993,S-8928,"$1,412.14",$211.82,$29.82,$103.36,"$1,757.14",USD
+10459,SALE,10/24/2026,Marketplace A,Baroque sterling silver lithograph,B-91047,S-6472,"$3,973.02",$595.95,$20.78,$321.28,"$4,911.03",USD
+10460,SALE,10/24/2026,Marketplace B,"Baroque globe, mahogany",B-71581,S-8013,"$2,662.27",$399.34,$41.56,$275.41,"$3,378.58",USD
+10461,SALE,10/24/2026,Marketplace A,Arts & Crafts mahogany fountain pen,B-11133,S-6472,$870.78,$130.62,$85.65,$76.09,"$1,163.14",USD
+10462,SALE,10/24/2026,Marketplace B,Edwardian rosewood side table,B-72369,S-1374,$126.71,$19.01,$43.03,$15.57,$204.32,USD
+10463,SALE,10/24/2026,Marketplace A,Mid-century cut glass chess set,B-27047,S-1841,"$1,274.76",$191.21,$81.90,$136.37,"$1,684.24",USD
+10464,SALE,10/24/2026,Marketplace A,"Art Deco ""Admiral"" bookcase, brass, c. 1911",B-46849,S-3439,"$1,898.00",$284.70,$32.60,$182.76,"$2,398.06",USD
+10465,SALE,10/24/2026,Marketplace A,Victorian oak bookcase,B-50887,S-3880,$141.12,$21.17,$38.78,$17.84,$218.91,USD
+10343,REFUND,10/24/2026,Marketplace B,"Mid-century ""Sunrise"" vase, mahogany, c. 1872",B-83827,S-1815,"-$3,897.60",-$584.64,-$52.23,-$430.77,"-$4,965.24",USD

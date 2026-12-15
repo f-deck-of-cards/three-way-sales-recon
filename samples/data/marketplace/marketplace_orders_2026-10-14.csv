@@ -1,0 +1,24 @@
+Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
+10253,SALE,10/14/2026,Marketplace B,"Regency fountain pen, enamel",B-75176,S-3869,"$1,949.08",$292.36,$76.47,$237.59,"$2,555.50",USD
+10255,SALE,10/14/2026,Marketplace B,"Edwardian silver candelabra, cut glass",B-61040,S-8217,"$1,109.47",$166.42,$81.60,$95.02,"$1,452.51",USD
+10256,SALE,10/14/2026,Marketplace A,Art Deco brass globe,B-71581,S-7914,"$3,014.39",$452.16,$16.59,$309.13,"$3,792.27",USD
+10257,SALE,10/14/2026,Marketplace B,Regency cut glass music box,B-17449,S-4975,"$143,978.00","$21,596.70",$67.91,"$14,593.11","$180,235.72",USD
+10258,SALE,10/14/2026,Marketplace A,Regency oak fountain pen,B-46676,S-1325,"$1,863.91",$279.59,$7.62,$150.58,"$2,301.70",USD
+10260,SALE,10/14/2026,Marketplace B,"Nouveau ""Admiral"" lithograph, porcelain, c. 1850",B-62707,S-1452,"$2,625.30",$393.80,$81.41,$294.55,"$3,395.06",USD
+10261,SALE,10/14/2026,Marketplace A,"16"" brass lithograph (baroque style)",B-30951,S-4388,"$2,141.46",$321.22,$32.47,$237.04,"$2,732.19",USD
+10262,SALE,10/14/2026,Marketplace A,Federal brass brooch,B-76189,S-2639,"$3,349.95",$502.49,$71.11,$245.22,"$4,168.77",USD
+10263,SALE,10/14/2026,Marketplace B,Federal enamel mantel clock,B-56207,S-6808,$442.13,$66.32,$45.46,$45.70,$599.61,USD
+10264,SALE,10/14/2026,Marketplace B,Regency walnut globe,B-82964,S-8081,$899.10,$134.87,$54.31,$95.88,"$1,184.16",USD
+10265,SALE,10/14/2026,Marketplace A,Mid-century mahogany decanter,B-79825,S-9076,$97.82,$14.67,$79.21,$19.65,$211.35,USD
+10266,SALE,10/14/2026,Marketplace A,Regency brass camera,B-24426,S-3954,"$3,270.45",$490.57,$31.67,$334.14,"$4,126.83",USD
+10268,SALE,10/14/2026,Marketplace A,"21"" oak oil painting (georgian style)",B-86552,S-4388,"$3,552.09",$532.81,$14.31,$338.18,"$4,437.39",USD
+10269,SALE,10/14/2026,Marketplace A,"Bauhaus camera, bronze",B-85606,S-9771,"$1,452.27",$217.84,$16.01,$149.64,"$1,835.76",USD
+10271,SALE,10/14/2026,Marketplace B,"Federal music box, oak",B-46664,S-2639,"£2,287.31",£343.10,£35.51,£533.18,"£3,199.10",GBP
+10267,SALE,10/14/2026,Marketplace A,Arts & Crafts rosewood oil painting,B-17278,S-9771,"$3,676.00",$551.40,$17.34,$403.25,"$4,647.99",USD
+10270,SALE,10/14/2026,Marketplace B,Nouveau porcelain chess set,B-14153,S-6720,"$3,009.84",$451.48,$60.32,$290.54,"$3,812.18",USD
+10259,SALE,10/14/2026,Marketplace B,"Federal silver candelabra, cut glass",B-48723,S-1841,$182.82,$27.42,$17.47,$18.79,$246.50,USD
+10171,PARTIAL_REFUND,10/14/2026,Marketplace A,"Art Deco oil painting, walnut",B-56978,S-2020,-$347.89,$0.00,$0.00,-$30.88,-$378.77,USD
+10167,REFUND,10/14/2026,Marketplace B,Art Deco walnut teapot,B-48197,S-7194,"-$2,287.61",-$343.14,-$89.14,-$224.39,"-$2,944.28",USD
+10198,SHIPPING_ADJ,10/14/2026,Marketplace B,Edwardian walnut oil painting,B-24487,S-5731,$0.00,$0.00,-$15.06,-$1.24,-$16.30,USD
+10236,SHIPPING_ADJ,10/14/2026,Marketplace B,Arts & Crafts oak vase,B-51707,S-7194,$0.00,$0.00,$25.00,$1.56,$26.56,USD
+10254,SALE,10/14/2026,Marketplace B,Art Deco cut glass vase,B-62466,S-3170,"$2,816.44",$422.47,$41.38,$336.23,"$3,616.52",USD

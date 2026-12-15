@@ -1,0 +1,22 @@
+Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
+10119,SALE,10/07/2026,Marketplace B,Federal enamel brooch,B-59545,S-7836,"$1,718.41",$257.76,$60.65,$208.77,"$2,245.59",USD
+10137,SALE,10/08/2026,Marketplace B,Mid-century rosewood bookcase,B-15498,S-8081,$103.20,$15.48,$20.73,$14.29,$153.70,USD
+10138,SALE,10/08/2026,Marketplace A,Victorian brass lithograph,B-17432,S-6720,"$1,399.66",$209.95,$46.22,$146.95,"$1,802.78",USD
+10139,SALE,10/08/2026,Marketplace B,"Nouveau tapestry, oak",B-20366,S-3653,"$1,142.60",$171.39,$85.39,$87.46,"$1,486.84",USD
+10140,SALE,10/08/2026,Marketplace B,"Nouveau teapot, walnut",B-20546,S-4611,"$1,810.75",$271.61,$66.02,$220.21,"$2,368.59",USD
+10141,SALE,10/08/2026,Marketplace A,Bauhaus sterling silver decanter,B-32417,S-3170,"$3,672.59",$550.89,$73.24,$381.33,"$4,678.05",USD
+10142,SALE,10/08/2026,Marketplace A,"Arts & Crafts ""Duchess"" silver candelabra, walnut, c. 1888",B-84601,S-6808,$330.30,$49.55,$68.84,$37.02,$485.71,USD
+10143,SALE,10/08/2026,Marketplace B,Federal enamel lithograph,B-14277,S-2010,"$1,407.75",$211.16,$19.52,$144.35,"$1,782.78",USD
+10144,SALE,10/08/2026,Marketplace A,"19"" bronze brooch (edwardian style)",B-11424,S-4611,$321.10,$48.17,$76.03,$36.74,$482.04,USD
+10145,SALE,10/08/2026,Marketplace B,"Edwardian armchair, oak",B-52452,S-9076,"$1,452.20",$217.83,$73.31,$178.69,"$1,922.03",USD
+10146,SALE,10/08/2026,Marketplace B,Arts & Crafts sterling silver armchair,B-78181,S-2610,"$120,229.40","$18,034.41",$42.18,"$11,410.24","$149,716.23",USD
+10148,SALE,10/08/2026,Marketplace A,Bauhaus porcelain globe,B-30372,S-7616,$108.81,$16.32,$5.13,$13.35,$143.61,USD
+10149,SALE,10/08/2026,Marketplace B,Art Deco rosewood vase,B-77176,S-2690,"$1,883.79",$282.57,$13.41,$223.43,"$2,403.20",USD
+10150,SALE,10/08/2026,Marketplace B,Baroque mahogany side table,B-59545,S-1973,"$2,555.59",$383.34,$14.76,$302.75,"$3,256.44",USD
+10152,SALE,10/08/2026,Marketplace A,Victorian porcelain armchair,B-41140,S-4193,"$3,119.77",$467.97,$25.54,$318.33,"$3,931.61",USD
+10153,SALE,10/08/2026,Marketplace B,"Georgian bookcase, rosewood",B-41408,S-9292,"$2,459.24",$368.89,$82.18,$276.48,"$3,186.79",USD
+10154,SALE,10/08/2026,Marketplace A,Regency oak sextant,B-62466,S-1452,"$1,887.88",$283.18,$22.63,$208.40,"$2,402.09",USD
+10155,SALE,10/08/2026,Marketplace A,Nouveau sterling silver music box,B-71581,S-8081,"$3,308.21",$496.23,$16.18,$267.44,"$4,088.06",USD
+10147,SALE,10/08/2026,Marketplace B,"Regency brooch, rosewood",B-59237,S-4611,"$1,437.30",$215.60,$64.20,$151.28,"$1,868.38",USD
+10124,PARTIAL_REFUND,10/08/2026,Marketplace B,"Arts & Crafts silver candelabra, mahogany",B-37962,S-4611,-$160.08,$0.00,$0.00,-$16.41,-$176.49,USD
+10151,SALE,10/08/2026,Marketplace B,Colonial walnut sextant,B-38866,S-2373,$132.14,$19.82,$50.61,$17.98,$220.55,USD

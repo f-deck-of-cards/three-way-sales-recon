@@ -1,0 +1,23 @@
+Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
+10354,SHIPPING_ADJ,10/22/2026,Marketplace B,"Colonial globe, mahogany",B-40416,S-8928,$0.00,$0.00,-$18.00,-$1.85,-$19.85,USD
+10427,SALE,10/23/2026,Marketplace A,"Baroque fountain pen, rosewood",B-77176,S-2690,"$3,814.93",$572.24,$44.67,$393.33,"$4,825.17",USD
+10428,SALE,10/23/2026,Marketplace A,Regency rosewood mantel clock,B-61735,S-4611,"$5,260.50",$789.08,$15.67,$538.29,"$6,603.54",USD
+10429,SALE,10/23/2026,Marketplace A,Regency rosewood mantel clock,B-41359,S-8081,$717.03,$107.55,$24.97,$53.10,$902.65,USD
+10430,SALE,10/23/2026,Marketplace A,Baroque mahogany lithograph,B-63291,S-2010,"$2,491.29",$373.69,$54.86,$257.24,"$3,177.08",USD
+10431,SALE,10/23/2026,Marketplace B,"Victorian writing desk, cut glass",B-86915,S-4193,"$2,210.29",$331.54,$85.30,$269.28,"$2,896.41",USD
+10432,SALE,10/23/2026,Marketplace B,Baroque porcelain tapestry,B-41296,S-5358,"$2,916.77",$437.52,$31.33,$298.27,"$3,683.89",USD
+10433,SALE,10/23/2026,Marketplace B,Art Deco sterling silver camera,B-85139,S-8217,"$1,009.18",$151.38,$70.00,$86.14,"$1,316.70",USD
+10434,SALE,10/23/2026,Marketplace B,Edwardian bronze globe,B-58211,S-8928,"$3,328.79",$499.32,$30.74,$339.96,"$4,198.81",USD
+10435,SALE,10/23/2026,Marketplace B,"Regency mantel clock, oak",B-97639,S-3880,"$1,541.15",$231.17,$46.91,$127.35,"$1,946.58",USD
+10436,SALE,10/23/2026,Marketplace A,Nouveau bronze armchair,B-46114,S-1107,$419.06,$62.86,$81.77,$50.03,$613.72,USD
+10437,SALE,10/23/2026,Marketplace A,Federal rosewood lithograph,B-31981,S-7513,"$72,527.60","$10,879.14",$66.70,"$5,843.14","$89,316.58",USD
+10438,SALE,10/23/2026,Marketplace B,Regency cut glass oil painting,B-33941,S-4611,"$1,352.48",$202.87,$14.20,$139.30,"$1,708.85",USD
+10439,SALE,10/23/2026,Marketplace A,"Regency ""Admiral"" sextant, brass, c. 1839",B-42827,S-1374,"$1,097.47",$164.62,$74.55,$118.63,"$1,455.27",USD
+10440,SALE,10/23/2026,Marketplace A,Regency cut glass chess set,B-35966,S-1107,"$1,951.48",$292.72,$38.93,$142.70,"$2,425.83",USD
+10441,SALE,10/23/2026,Marketplace A,Bauhaus cut glass chess set,B-34596,S-6472,"$3,612.27",$541.84,$5.98,$395.21,"$4,555.30",USD
+10442,SALE,10/23/2026,Marketplace B,Art Deco sterling silver brooch,B-39656,S-7914,$519.40,$77.91,$64.89,$67.88,$730.08,USD
+10443,SALE,10/23/2026,Marketplace A,Arts & Crafts rosewood oil painting,B-43025,S-8928,"$3,600.01",$540.00,$23.92,$343.52,"$4,507.45",USD
+10444,SALE,10/23/2026,Marketplace A,"Baroque oil painting, rosewood",B-19498,S-1964,"$1,755.48",$263.32,$10.95,$208.05,"$2,237.80",USD
+10445,SALE,10/23/2026,Marketplace A,"Bauhaus ""Rose"" sextant, enamel, c. 1825",B-33021,S-1452,$485.77,$72.87,$83.35,$65.80,$707.79,USD
+10446,SALE,10/23/2026,Marketplace A,Art Deco porcelain brooch,B-23900,S-5282,"$1,590.08",$238.51,$74.56,$133.22,"$2,036.37",USD
+10334,PARTIAL_REFUND,10/23/2026,Marketplace A,Bauhaus sterling silver decanter,B-48699,S-3170,"-$14,048.57",$0.00,$0.00,"-$1,237.68","-$15,286.25",USD

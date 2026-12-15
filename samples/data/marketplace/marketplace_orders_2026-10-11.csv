@@ -1,0 +1,27 @@
+Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
+10176,SALE,10/10/2026,Marketplace B,"Colonial bookcase, oak",B-81757,S-5282,$501.33,$75.20,$50.01,$55.20,$681.74,USD
+10179,SALE,10/10/2026,Marketplace B,Federal brass bookcase,B-52868,S-9076,"$3,846.72",$577.01,$64.29,$370.26,"$4,858.28",USD
+10184,SALE,10/10/2026,Marketplace B,"Art Deco mantel clock, brass",B-48338,S-2639,"$3,227.34",$484.10,$66.33,$236.11,"$4,013.88",USD
+10190,SALE,10/10/2026,Marketplace B,"20"" brass bookcase (georgian style)",B-97386,S-7173,"$1,077.78",$161.67,$87.82,$136.05,"$1,463.32",USD
+10177,SALE,10/10/2026,Marketplace A,Federal enamel teapot,B-79196,S-9771,"$2,146.90",$322.04,$62.04,$259.43,"$2,790.41",USD
+10195,SALE,10/11/2026,Marketplace B,Arts & Crafts porcelain music box,B-68436,S-7616,"$3,197.49",$479.62,$45.04,$330.34,"$4,052.49",USD
+10196,SALE,10/11/2026,Marketplace B,"21"" mahogany globe (art deco style)",B-41973,S-1973,"$3,825.27",$573.79,$54.46,$395.25,"$4,848.77",USD
+10197,SALE,10/11/2026,Marketplace A,Arts & Crafts enamel sextant,B-38472,S-5358,"$3,745.76",$561.86,$56.44,$414.59,"$4,778.65",USD
+10199,SALE,10/11/2026,Marketplace B,"Mid-century ""Blue Bird"" mantel clock, cut glass, c. 1900",B-40687,S-3439,"$3,281.74",$492.26,$76.72,$341.75,"$4,192.47",USD
+10201,SALE,10/11/2026,Marketplace A,"Baroque bookcase, porcelain",B-82250,S-7914,"$117,920.90","$17,688.14",$65.96,"$13,906.69","$149,581.69",USD
+10203,SALE,10/11/2026,Marketplace A,Edwardian mahogany silver candelabra,B-35444,S-1973,"$2,908.09",$436.21,$53.24,$301.53,"$3,699.07",USD
+10204,SALE,10/11/2026,Marketplace A,Bauhaus walnut writing desk,B-42426,S-8013,"$3,230.13",$484.52,$43.39,$234.88,"$3,992.92",USD
+10205,SALE,10/11/2026,Marketplace B,"Baroque oil painting, mahogany",B-47675,S-6028,"$3,465.88",$519.88,$18.17,$380.37,"$4,384.30",USD
+10206,SALE,10/11/2026,Marketplace A,"Georgian armchair, porcelain",B-49304,S-1105,"$1,936.94",$290.54,$69.19,$235.41,"$2,532.08",USD
+10208,SALE,10/11/2026,Marketplace B,"Art Deco chess set, rosewood",B-96066,S-7194,"$74,644.60","$11,196.69",$29.28,"$8,801.73","$94,672.30",USD
+10209,SALE,10/11/2026,Marketplace A,Art Deco brass vase,B-61040,S-2610,"$2,341.70",$351.26,$78.55,$173.22,"$2,944.73",USD
+10210,SALE,10/11/2026,Marketplace A,Edwardian walnut lithograph,B-10255,S-6472,"$2,676.03",$401.40,$51.07,$195.53,"$3,324.03",USD
+10211,SALE,10/11/2026,Marketplace A,"Art Deco ""Blue Bird"" writing desk, brass, c. 1840",B-30004,S-8013,"$3,648.92",$547.34,$20.23,$374.21,"$4,590.70",USD
+10212,SALE,10/11/2026,Marketplace B,"Art Deco ""Blue Bird"" vase, mahogany, c. 1906",B-43015,S-7194,$170.41,$25.56,$25.67,$22.72,$244.36,USD
+10213,SALE,10/11/2026,Marketplace A,"Mid-century teapot, walnut",B-21943,S-3653,$935.10,$140.27,$38.73,$77.99,"$1,192.09",USD
+10175,REFUND,10/11/2026,Marketplace B,"Arts & Crafts vase, cut glass",B-40380,S-6808,-$538.64,-$80.80,-$68.66,-$65.37,-$753.47,USD
+10200,SALE,10/11/2026,Marketplace A,Art Deco bronze sextant,B-62466,S-1107,"$2,827.79",$424.17,$84.51,$341.99,"$3,678.46",USD
+10207,SALE,10/11/2026,Marketplace B,Nouveau oak oil painting,B-40703,S-3653,"$3,152.49",$472.87,$73.46,$258.92,"$3,957.74",USD
+10198,SALE,10/11/2026,Marketplace B,Edwardian walnut oil painting,B-24487,S-5731,"$86,098.70","$12,914.81",$15.06,"$8,169.86","$107,198.43",USD
+10177,SHIPPING_ADJ,10/11/2026,Marketplace A,Federal enamel teapot,B-79196,S-9771,$0.00,$0.00,$20.00,$2.05,$22.05,USD
+10202,SALE,10/11/2026,Marketplace B,Victorian walnut tapestry,B-55663,S-8217,"$2,920.90",$438.14,$14.42,$299.39,"$3,672.85",USD

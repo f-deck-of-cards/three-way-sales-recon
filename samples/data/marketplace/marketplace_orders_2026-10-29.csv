@@ -1,0 +1,21 @@
+Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
+10543,SALE,10/29/2026,Marketplace A,"22"" mahogany oil painting (georgian style)",B-25162,S-1841,"$1,537.29",$230.59,$26.70,$183.94,"$1,978.52",USD
+10544,SALE,10/29/2026,Marketplace B,Bauhaus porcelain armchair,B-41359,S-8013,"$1,528.31",$229.25,$7.34,$110.31,"$1,875.21",USD
+10545,SALE,10/29/2026,Marketplace B,"Arts & Crafts ""Old Tom"" vase, brass, c. 1869",B-33887,S-3880,$643.87,$96.58,$84.44,$51.56,$876.45,USD
+10546,SALE,10/29/2026,Marketplace A,Baroque bronze silver candelabra,B-10255,S-1374,"$2,171.70",$325.76,$54.34,$159.49,"$2,711.29",USD
+10547,SALE,10/29/2026,Marketplace A,Victorian oak music box,B-10255,S-7015,"$90,483.10","$13,572.47",$61.38,"$6,507.31","$110,624.26",USD
+10548,SALE,10/29/2026,Marketplace A,"Bauhaus globe, rosewood",B-41324,S-6964,$635.52,$95.33,$63.79,$70.52,$865.16,USD
+10549,SALE,10/29/2026,Marketplace A,Edwardian enamel fountain pen,B-19858,S-6720,"$1,982.93",$297.44,$10.88,$189.03,"$2,480.28",USD
+10550,SALE,10/29/2026,Marketplace B,Edwardian enamel writing desk,B-58946,S-3096,"$1,540.24",$231.04,$25.12,$170.66,"$1,967.06",USD
+10551,SALE,10/29/2026,Marketplace B,"Regency ""Rose"" decanter, bronze, c. 1960",B-54875,S-3880,"$3,563.50",$534.53,$12.22,$421.30,"$4,531.55",USD
+10552,SALE,10/29/2026,Marketplace A,Nouveau mahogany lithograph,B-85137,S-3096,"$2,632.08",$394.81,$33.90,$214.26,"$3,275.05",USD
+10553,SALE,10/29/2026,Marketplace B,"Georgian brooch, oak",B-30372,S-6808,"$1,252.58",$187.89,$80.75,$95.08,"$1,616.30",USD
+10554,SALE,10/29/2026,Marketplace B,Nouveau rosewood camera,B-62345,S-3869,"$2,660.10",$399.02,$44.98,$318.17,"$3,422.27",USD
+10555,SALE,10/29/2026,Marketplace B,"17"" rosewood oil painting (nouveau style)",B-17449,S-3096,"$1,172.38",$175.86,$66.47,$99.03,"$1,513.74",USD
+10556,SALE,10/29/2026,Marketplace A,"Edwardian pocket watch, bronze",B-91617,S-7616,"$2,874.21",$431.13,$17.30,$340.57,"$3,663.21",USD
+10557,SALE,10/29/2026,Marketplace B,Colonial bronze teapot,B-26900,S-3691,$113.85,$17.08,$89.49,$22.59,$243.01,USD
+10558,SALE,10/29/2026,Marketplace A,"Edwardian ""Blue Bird"" chess set, cut glass, c. 1910",B-77240,S-1841,"$1,850.90",$277.64,$66.49,$208.53,"$2,403.56",USD
+10559,SALE,10/29/2026,Marketplace A,Victorian mahogany armchair,B-26274,S-8217,"$2,346.20",$351.93,$49.60,$171.73,"$2,919.46",USD
+10560,SALE,10/29/2026,Marketplace A,"Regency ""Blue Bird"" brooch, bronze, c. 1941",B-80373,S-3469,"$31,136.40","$4,670.46",$78.25,"$2,511.96","$38,397.07",USD
+10561,SALE,10/29/2026,Marketplace B,"Nouveau camera, bronze",B-47859,S-6720,"$3,897.13",$584.57,$54.48,$399.64,"$4,935.82",USD
+10562,SALE,10/29/2026,Marketplace B,"Colonial ""Blue Bird"" decanter, bronze, c. 1909",B-46664,S-2690,"$2,179.26",$326.89,$56.00,$227.39,"$2,789.54",USD

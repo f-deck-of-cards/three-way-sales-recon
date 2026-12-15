@@ -1,0 +1,25 @@
+Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
+10220,SALE,10/12/2026,Marketplace B,Arts & Crafts oak decanter,B-38989,S-4193,"$122,452.50","$18,367.88",$66.09,"$9,862.05","$150,748.52",USD
+10226,SALE,10/12/2026,Marketplace B,"Arts & Crafts lithograph, walnut",B-85137,S-2819,"$122,734.00","$18,410.10",$19.36,"$8,822.72","$149,986.18",USD
+10234,SALE,10/13/2026,Marketplace A,"Nouveau mantel clock, mahogany",B-42162,S-1107,"$2,799.10",$419.87,$32.29,$268.23,"$3,519.49",USD
+10235,SALE,10/13/2026,Marketplace B,"Georgian mantel clock, sterling silver",B-48723,S-3170,"$2,758.16",$413.72,$7.68,$325.90,"$3,505.46",USD
+10237,SALE,10/13/2026,Marketplace A,Edwardian bronze silver candelabra,B-41711,S-3954,"$47,541.80","$7,131.27",$48.70,"$4,820.99","$59,542.76",USD
+10238,SALE,10/13/2026,Marketplace A,"Art Deco side table, mahogany",B-55159,S-2610,"$3,804.31",$570.65,$69.23,$455.53,"$4,899.72",USD
+10239,SALE,10/13/2026,Marketplace A,Victorian oak bookcase,B-92748,S-5162,$367.41,$55.11,$77.76,$51.28,$551.56,USD
+10240,SALE,10/13/2026,Marketplace A,Edwardian cut glass sextant,B-91551,S-4388,"$148,256.90","$22,238.54",$68.64,"$17,482.82","$188,046.90",USD
+10242,SALE,10/13/2026,Marketplace B,"Art Deco pocket watch, mahogany",B-86676,S-6472,$235.55,$35.33,$51.60,$33.05,$355.53,USD
+10243,SALE,10/13/2026,Marketplace B,"Regency fountain pen, oak",B-42235,S-3439,"$1,297.07",$194.56,$57.84,$108.46,"$1,657.93",USD
+10245,SALE,10/13/2026,Marketplace B,Victorian oak teapot,B-29854,S-2373,"$94,912.80","$14,236.92",$23.74,"$9,618.18","$118,791.64",USD
+10246,SALE,10/13/2026,Marketplace B,Victorian oak music box,B-11253,S-4611,"$3,437.22",$515.58,$66.49,$281.35,"$4,300.64",USD
+10247,SALE,10/13/2026,Marketplace A,Mid-century sterling silver chess set,B-42999,S-7125,$836.62,$125.49,$84.79,$92.91,"$1,139.81",USD
+10248,SALE,10/13/2026,Marketplace B,"Georgian teapot, mahogany",B-65092,S-1452,"$1,088.86",$163.33,$36.39,$132.08,"$1,420.66",USD
+10249,SALE,10/13/2026,Marketplace A,"29"" porcelain mantel clock (nouveau style)",B-38866,S-1325,"$1,125.49",$168.82,$34.32,$126.22,"$1,454.85",USD
+10251,SALE,10/13/2026,Marketplace A,Mid-century porcelain chess set,B-78720,S-7125,"$3,878.25",$581.74,$30.79,$314.35,"$4,805.13",USD
+10252,SALE,10/13/2026,Marketplace A,Arts & Crafts oak side table,B-85139,S-6808,$362.79,$54.42,$82.70,$34.99,$534.90,USD
+10200,PARTIAL_REFUND,10/13/2026,Marketplace A,Art Deco bronze sextant,B-62466,S-1107,-$424.17,$0.00,$0.00,-$43.48,-$467.65,USD
+10241,SALE,10/13/2026,Marketplace B,Victorian rosewood music box,B-77240,S-1107,"$1,050.16",$157.52,$62.43,$130.19,"$1,400.30",USD
+10227,PARTIAL_REFUND,10/13/2026,Marketplace B,"Nouveau writing desk, porcelain",B-43805,S-2134,-$469.32,$0.00,$0.00,-$44.59,-$513.91,USD
+10250,SALE,10/13/2026,Marketplace B,"Bauhaus ""Blue Bird"" globe, rosewood, c. 1916",B-12768,S-3653,$327.11,$49.07,$47.59,$34.96,$458.73,USD
+10244,SALE,10/13/2026,Marketplace B,"Arts & Crafts pocket watch, brass",B-29230,S-6964,"$91,852.70","$13,777.91",$27.29,"$10,829.93","$116,487.83",USD
+10236,SALE,10/13/2026,Marketplace B,Arts & Crafts oak vase,B-51707,S-7194,$278.66,$41.80,$82.62,$25.19,$428.27,USD
+10232,SHIPPING_ADJ,10/13/2026,Marketplace B,Mid-century oak chess set,B-15444,S-7194,$0.00,$0.00,$24.00,$1.68,$25.68,USD

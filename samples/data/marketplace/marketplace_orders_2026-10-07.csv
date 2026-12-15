@@ -1,0 +1,26 @@
+﻿Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
+10102,SALE,10/06/2026,Marketplace B,Georgian oak globe,B-38871,S-5731,"$2,545.25",$381.79,$7.06,$300.75,"$3,234.85",USD
+10109,SALE,10/06/2026,Marketplace B,"Victorian pocket watch, bronze",B-83827,S-8013,"$1,187.60",$178.14,$34.46,$115.52,"$1,515.72",USD
+10119,SALE,10/07/2026,Marketplace B,Federal enamel brooch,B-59545,S-7836,"$1,718.41",$257.76,$60.65,$208.77,"$2,245.59",USD
+10120,SALE,10/07/2026,Marketplace A,Arts & Crafts cut glass silver candelabra,B-39957,S-6028,$499.45,$74.92,$82.40,$45.97,$702.74,USD
+10121,SALE,10/07/2026,Marketplace A,"Nouveau sextant, oak",B-56978,S-3439,"$1,335.11",$200.27,$81.25,$143.48,"$1,760.11",USD
+10122,SALE,10/07/2026,Marketplace A,"Edwardian ""Blue Bird"" lithograph, sterling silver, c. 1879",B-25698,S-1372,"$3,546.72",$532.01,$80.97,$366.47,"$4,526.17",USD
+10123,SALE,10/07/2026,Marketplace B,"Mid-century chess set, oak",B-32417,S-7125,"$3,206.36",$480.95,$38.75,$328.27,"$4,054.33",USD
+10125,SALE,10/07/2026,Marketplace A,Regency oak vase,B-27374,S-2134,$375.66,$56.35,$68.70,$41.31,$542.02,USD
+10126,SALE,10/07/2026,Marketplace B,Victorian cut glass vase,B-28033,S-1815,$725.90,$108.89,$31.54,$76.32,$942.65,USD
+10127,SALE,10/07/2026,Marketplace B,Georgian cut glass decanter,B-30779,S-5661,$216.09,$32.41,$44.13,$29.99,$322.62,USD
+10128,SALE,10/07/2026,Marketplace B,"Nouveau armchair, mahogany",B-18700,S-7194,"$3,379.67",$506.95,$56.16,$246.42,"$4,189.20",USD
+10129,SALE,10/07/2026,Marketplace A,"26"" oak decanter (regency style)",B-50076,S-2020,"$104,689.50","$15,703.43",$72.79,"$9,938.42","$130,404.14",USD
+10130,SALE,10/07/2026,Marketplace B,"19"" cut glass decanter (georgian style)",B-84083,S-9076,"$1,237.64",$185.65,$66.32,$132.20,"$1,621.81",USD
+10131,SALE,10/07/2026,Marketplace A,"Edwardian ""Blue Bird"" brooch, bronze, c. 1911",B-36961,S-8081,$243.95,$36.59,$77.37,$29.53,$387.44,USD
+10132,SALE,10/07/2026,Marketplace A,Victorian walnut pocket watch,B-16716,S-7914,"$3,907.42",$586.11,$60.86,$432.67,"$4,987.06",USD
+10133,SALE,10/07/2026,Marketplace B,"Nouveau lithograph, enamel",B-42389,S-6472,"$3,915.69",$587.35,$18.91,$282.62,"$4,804.57",USD
+10134,SALE,10/07/2026,Marketplace A,Mid-century bronze sextant,B-91163,S-2373,"$3,331.51",$499.73,$18.35,$394.58,"$4,244.17",USD
+10136,SALE,10/07/2026,Marketplace B,Art Deco rosewood camera,B-48699,S-3170,"$3,204.82",$480.72,$44.42,$307.72,"$4,037.68",USD
+10094,REFUND,10/07/2026,Marketplace B,Mid-century mahogany brooch,B-35598,S-2010,"-$3,477.34",-$521.60,-$28.84,-$412.85,"-$4,440.63",USD
+10135,SALE,10/07/2026,Marketplace B,Nouveau sterling silver pocket watch,B-91163,S-4388,"$2,408.03",$361.20,$30.33,$248.46,"$3,048.02",USD
+10124,SALE,10/07/2026,Marketplace B,"Arts & Crafts silver candelabra, mahogany",B-37962,S-4611,$533.61,$80.04,$16.94,$64.64,$695.23,USD
+10118,SALE,10/07/2026,Marketplace A,Regency mahogany chess set,B-15498,S-7015,"$2,502.09",$375.31,$77.60,$184.69,"$3,139.69",USD
+10071,REFUND,10/07/2026,Marketplace B,Bauhaus cut glass silver candelabra,B-24426,S-5282,"-$2,699.52",-$404.93,-$29.29,-$219.36,"-$3,353.10",USD
+10077,SHIPPING_ADJ,10/07/2026,Marketplace A,Nouveau rosewood bookcase,B-78181,S-1973,$0.00,$0.00,-$12.00,-$0.75,-$12.75,USD
+10048,SHIPPING_ADJ,10/07/2026,Marketplace A,Bauhaus sterling silver brooch,B-95817,S-3096,$0.00,$0.00,$10.00,$0.95,$10.95,USD

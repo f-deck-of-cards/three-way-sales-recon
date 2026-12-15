@@ -1,0 +1,23 @@
+Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
+10098,SALE,10/06/2026,Marketplace A,Nouveau porcelain side table,B-12029,S-2819,"$3,143.19",$471.48,$40.77,$255.88,"$3,911.32",USD
+10099,SALE,10/06/2026,Marketplace B,"Georgian ""Rose"" vase, bronze, c. 1839",B-70026,S-7836,"$2,186.04",$327.91,$26.43,$225.46,"$2,765.84",USD
+10100,SALE,10/06/2026,Marketplace A,Edwardian sterling silver tapestry,B-74652,S-1815,"$2,860.55",$429.08,$54.38,$317.68,"$3,661.69",USD
+10101,SALE,10/06/2026,Marketplace B,"Victorian ""Sunrise"" lithograph, bronze, c. 1914",B-81757,S-1452,"$1,230.79",$184.62,$75.40,$122.99,"$1,613.80",USD
+10102,SALE,10/06/2026,Marketplace B,Georgian oak globe,B-38871,S-5731,"$2,545.25",$381.79,$7.06,$300.75,"$3,234.85",USD
+10103,SALE,10/06/2026,Marketplace B,Victorian porcelain sextant,B-10255,S-3170,"$2,629.51",$394.43,$21.79,$270.31,"$3,316.04",USD
+10104,SALE,10/06/2026,Marketplace B,Georgian cut glass bookcase,B-58366,S-1452,$711.31,$106.70,$21.61,$69.27,$908.89,USD
+10106,SALE,10/06/2026,Marketplace A,Bauhaus walnut camera,B-71581,S-4388,"$2,255.94",$338.39,$44.76,$234.22,"$2,873.31",USD
+10107,SALE,10/06/2026,Marketplace A,Victorian sterling silver writing desk,B-82454,S-4975,"$2,747.49",$412.12,$20.73,$198.77,"$3,379.11",USD
+10108,SALE,10/06/2026,Marketplace A,"12"" porcelain vase (art deco style)",B-44579,S-6633,"$3,006.05",$450.91,$80.20,$336.03,"$3,873.19",USD
+10109,SALE,10/06/2026,Marketplace B,"Victorian pocket watch, bronze",B-83827,S-8013,"$1,187.60",$178.14,$34.46,$115.52,"$1,515.72",USD
+10110,SALE,10/06/2026,Marketplace A,"Baroque brooch, porcelain",B-51594,S-2610,"$2,646.38",$396.96,$75.07,$296.25,"$3,414.66",USD
+10111,SALE,10/06/2026,Marketplace B,Victorian porcelain teapot,B-85137,S-7194,"$106,833.30","$16,025.00",$73.02,"$10,910.15","$133,841.47",USD
+10112,SALE,10/06/2026,Marketplace A,"25"" bronze sextant (regency style)",B-33887,S-1841,$631.93,$94.79,$87.42,$77.34,$891.48,USD
+10113,SALE,10/06/2026,Marketplace B,Edwardian mahogany bookcase,B-86676,S-5731,"$2,427.76",$364.16,$52.06,$199.08,"$3,043.06",USD
+10114,SALE,10/06/2026,Marketplace A,Colonial bronze camera,B-83092,S-8928,"$3,292.05",$493.81,$9.58,$334.38,"$4,129.82",USD
+10115,SALE,10/06/2026,Marketplace B,"Bauhaus vase, brass",B-36961,S-1973,"$3,991.59",$598.74,$29.57,$381.14,"$5,001.04",USD
+10117,SALE,10/06/2026,Marketplace A,Arts & Crafts mahogany tapestry,B-55663,S-2610,"$1,326.21",$198.93,$89.50,$113.02,"$1,727.66",USD
+10066,PARTIAL_REFUND,10/06/2026,Marketplace A,"Regency oil painting, enamel",B-53149,S-7194,-$237.92,$0.00,$0.00,-$14.87,-$252.79,USD
+10011,REFUND,10/06/2026,Marketplace A,Georgian cut glass bookcase,B-58433,S-4611,"-$3,965.74",-$594.86,-$16.15,-$406.19,"-$4,982.94",USD
+10116,SALE,10/06/2026,Marketplace A,Nouveau walnut vase,B-70120,S-5661,"$1,661.62",$249.24,$45.19,$122.25,"$2,078.30",USD
+10105,SALE,10/06/2026,Marketplace B,"Baroque vase, brass",B-79529,S-8013,"$3,103.79",$465.57,$79.59,$323.84,"$3,972.79",USD

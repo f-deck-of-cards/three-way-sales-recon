@@ -1,0 +1,21 @@
+Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
+10176,SALE,10/10/2026,Marketplace B,"Colonial bookcase, oak",B-81757,S-5282,$501.33,$75.20,$50.01,$55.20,$681.74,USD
+10178,SALE,10/10/2026,Marketplace B,Georgian enamel armchair,B-67826,S-2020,"$1,297.98",$194.70,$88.08,$139.26,"$1,720.02",USD
+10179,SALE,10/10/2026,Marketplace B,Federal brass bookcase,B-52868,S-9076,"$3,846.72",$577.01,$64.29,$370.26,"$4,858.28",USD
+10180,SALE,10/10/2026,Marketplace A,Baroque brass globe,B-21943,S-4975,"$3,539.29",$530.89,$24.66,$337.82,"$4,432.66",USD
+10181,SALE,10/10/2026,Marketplace B,Edwardian walnut pocket watch,B-39957,S-1964,$920.78,$138.12,$31.18,$103.56,"$1,193.64",USD
+10183,SALE,10/10/2026,Marketplace B,Arts & Crafts walnut silver candelabra,B-20366,S-1374,$154.00,$23.10,$15.75,$16.99,$209.84,USD
+10184,SALE,10/10/2026,Marketplace B,"Art Deco mantel clock, brass",B-48338,S-2639,"$3,227.34",$484.10,$66.33,$236.11,"$4,013.88",USD
+10185,SALE,10/10/2026,Marketplace B,"Regency mantel clock, rosewood",B-22561,S-7914,"$39,835.20","$5,975.28",$48.14,"$3,783.34","$49,641.96",USD
+10186,SALE,10/10/2026,Marketplace A,Victorian sterling silver music box,B-20546,S-1973,"$3,747.49",$562.12,$23.86,$357.51,"$4,690.98",USD
+10187,SALE,10/10/2026,Marketplace A,"Georgian music box, sterling silver",B-59444,S-2690,"$1,621.38",$243.21,$18.00,$167.08,"$2,049.67",USD
+10188,SALE,10/10/2026,Marketplace A,Nouveau rosewood tapestry,B-30372,S-1841,"$2,627.79",$394.17,$67.70,$272.20,"$3,361.86",USD
+10189,SALE,10/10/2026,Marketplace B,Mid-century bronze vase,B-85137,S-5282,"$1,698.81",$254.82,$34.51,$176.45,"$2,164.59",USD
+10190,SALE,10/10/2026,Marketplace B,"20"" brass bookcase (georgian style)",B-97386,S-7173,"$1,077.78",$161.67,$87.82,$136.05,"$1,463.32",USD
+10191,SALE,10/10/2026,Marketplace A,"Georgian ""Blue Bird"" lithograph, cut glass, c. 1923",B-72267,S-2610,$449.66,$67.45,$86.37,$37.72,$641.20,USD
+10192,SALE,10/10/2026,Marketplace B,Baroque mahogany sextant,B-94567,S-1841,"$104,778.10","$15,716.72",$62.17,"$12,357.09","$132,914.08",USD
+10193,SALE,10/10/2026,Marketplace B,"Arts & Crafts ""Sunrise"" fountain pen, porcelain, c. 1844",B-64387,S-1964,"$3,559.80",$533.97,$69.90,$291.46,"$4,455.13",USD
+10194,SALE,10/10/2026,Marketplace B,Georgian walnut writing desk,B-84134,S-3653,$286.81,$43.02,$55.33,$36.59,$421.75,USD
+10135,REFUND,10/10/2026,Marketplace B,Nouveau sterling silver pocket watch,B-91163,S-4388,"-$2,408.03",-$361.20,-$30.33,-$248.46,"-$3,048.02",USD
+10118,PARTIAL_REFUND,10/10/2026,Marketplace A,Regency mahogany chess set,B-15498,S-7015,-$625.52,$0.00,$0.00,-$39.10,-$664.62,USD
+10177,SALE,10/10/2026,Marketplace A,Federal enamel teapot,B-79196,S-9771,"$2,146.90",$322.04,$62.04,$259.43,"$2,790.41",USD

@@ -1,0 +1,22 @@
+Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
+10350,SALE,10/19/2026,Marketplace B,Georgian walnut lithograph,B-15712,S-1841,"$2,250.24",$337.54,$56.77,$251.23,"$2,895.78",USD
+10352,SALE,10/19/2026,Marketplace A,Bauhaus brass music box,B-61735,S-4388,$598.05,$89.71,$23.56,$62.67,$773.99,USD
+10353,SALE,10/19/2026,Marketplace A,Edwardian bronze tapestry,B-55663,S-8217,"$3,458.09",$518.71,$57.42,$413.51,"$4,447.73",USD
+10355,SALE,10/19/2026,Marketplace A,Regency brass chess set,B-56207,S-1973,"$2,952.31",$442.85,$87.33,$287.31,"$3,769.80",USD
+10356,SALE,10/19/2026,Marketplace B,"Colonial ""Blue Bird"" teapot, walnut, c. 1882",B-98072,S-8081,$685.48,$102.82,$21.82,$71.90,$882.02,USD
+10357,SALE,10/19/2026,Marketplace A,Federal enamel lithograph,B-97386,S-6633,"$3,084.22",$462.63,$44.58,$318.74,"$3,910.17",USD
+10358,SALE,10/19/2026,Marketplace A,"Edwardian teapot, oak",B-44579,S-1374,"$2,979.15",$446.87,$80.78,$308.95,"$3,815.75",USD
+10359,SALE,10/19/2026,Marketplace A,Regency mahogany camera,B-96066,S-5358,"$3,076.17",$461.43,$8.35,$312.40,"$3,858.35",USD
+10360,SALE,10/19/2026,Marketplace A,"Bauhaus fountain pen, brass",B-39242,S-7914,$602.20,$90.33,$61.67,$52.79,$806.99,USD
+10361,SALE,10/19/2026,Marketplace B,Art Deco bronze brooch,B-67638,S-6472,$810.94,$121.64,$42.17,$92.60,"$1,067.35",USD
+10362,SALE,10/19/2026,Marketplace B,"Mid-century oil painting, brass",B-39871,S-9076,"$3,400.56",$510.08,$25.78,$403.48,"$4,339.90",USD
+10363,SALE,10/19/2026,Marketplace A,Federal walnut bookcase,B-44579,S-3954,"$3,453.82",$518.07,$17.25,$354.04,"$4,343.18",USD
+10364,SALE,10/19/2026,Marketplace A,"Art Deco oil painting, walnut",B-68436,S-9292,"$2,053.38",$308.01,$41.38,$211.68,"$2,614.45",USD
+10365,SALE,10/19/2026,Marketplace B,"Bauhaus silver candelabra, cut glass",B-48197,S-3954,"$1,807.19",$271.08,$22.67,$186.46,"$2,287.40",USD
+10367,SALE,10/19/2026,Marketplace B,"Victorian vase, sterling silver",B-24487,S-6964,"$1,241.75",$186.26,$66.26,$132.62,"$1,626.89",USD
+10368,SALE,10/19/2026,Marketplace A,Edwardian sterling silver writing desk,B-18151,S-2819,"$1,511.50",$226.73,$60.69,$159.65,"$1,958.57",USD
+10259,PARTIAL_REFUND,10/19/2026,Marketplace B,"Federal silver candelabra, cut glass",B-48723,S-1841,-$54.85,$0.00,$0.00,-$4.53,-$59.38,USD
+10351,SALE,10/19/2026,Marketplace A,Federal bronze tapestry,B-26900,S-7513,"$2,694.49",$404.17,$17.32,$276.54,"$3,392.52",USD
+10314,CANCEL,10/19/2026,Marketplace A,Art Deco mahogany pocket watch,B-24426,S-5661,"-$3,322.71",-$498.41,-$57.48,-$341.70,"-$4,220.30",USD
+10354,SALE,10/19/2026,Marketplace B,"Colonial globe, mahogany",B-40416,S-8928,"$1,757.55",$263.63,$82.12,$215.59,"$2,318.89",USD
+10366,SALE,10/19/2026,Marketplace A,Mid-century brass brooch,B-48922,S-1374,"$2,634.66",$395.20,$12.89,$270.04,"$3,312.79",USD

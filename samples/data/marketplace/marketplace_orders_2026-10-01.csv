@@ -1,0 +1,21 @@
+Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
+10001,SALE,10/01/2026,Marketplace A,Bauhaus enamel silver candelabra,B-47980,S-2819,"$44,011.20","$6,601.68",$12.06,"$4,492.96","$55,117.90",USD
+10002,SALE,10/01/2026,Marketplace B,"Nouveau oil painting, walnut",B-94622,S-7513,"$101,986.40","$15,297.96",$51.70,"$12,026.95","$129,363.01",USD
+10003,SALE,10/01/2026,Marketplace B,Bauhaus walnut brooch,B-42389,S-4975,"$2,851.17",$427.68,$31.77,$293.82,"$3,604.44",USD
+10004,SALE,10/01/2026,Marketplace B,"16"" cut glass bookcase (bauhaus style)",B-69636,S-5731,"$51,277.00","$7,691.55",$71.56,"$5,239.81","$64,279.92",USD
+10005,SALE,10/01/2026,Marketplace A,Edwardian rosewood bookcase,B-41272,S-7173,"$2,900.79",$435.12,$80.99,$303.25,"$3,720.15",USD
+10006,SALE,10/01/2026,Marketplace B,Baroque mahogany tapestry,B-66986,S-2134,"$3,871.58",$580.74,$68.25,$463.36,"$4,983.93",USD
+10007,SALE,10/01/2026,Marketplace A,Art Deco enamel oil painting,B-51322,S-2020,"$3,447.65",$517.15,$89.29,$415.54,"$4,469.63",USD
+10008,SALE,10/01/2026,Marketplace B,Regency rosewood vase,B-91827,S-6720,$694.61,$104.19,$55.45,$81.15,$935.40,USD
+10009,SALE,10/01/2026,Marketplace B,Arts & Crafts bronze pocket watch,B-44263,S-5282,"$145,117.00","$21,767.55",$49.24,"$14,815.37","$181,749.16",USD
+10013,SALE,10/01/2026,Marketplace B,"Regency chess set, rosewood",B-46676,S-8258,"$131,210.70","$19,681.61",$57.97,"$15,472.40","$166,422.68",USD
+10014,SALE,10/01/2026,Marketplace A,"Colonial armchair, brass",B-41400,S-7015,"$3,992.59",$598.89,$19.78,$322.79,"$4,934.05",USD
+10015,SALE,10/01/2026,Marketplace A,Federal walnut decanter,B-57090,S-1105,"$2,940.55",$441.08,$43.38,$282.56,"$3,707.57",USD
+10016,SALE,10/01/2026,Marketplace B,"Edwardian ""Admiral"" camera, mahogany, c. 1934",B-83092,S-5282,"$2,421.58",$363.24,$31.83,$267.58,"$3,084.23",USD
+10017,SALE,10/01/2026,Marketplace B,Art Deco oak decanter,B-60870,S-7836,$685.59,$102.84,$83.72,$89.40,$961.55,USD
+10019,SALE,10/01/2026,Marketplace B,"28"" bronze sextant (colonial style)",B-55663,S-2819,$671.02,$100.65,$79.13,$59.56,$910.36,USD
+10020,SALE,10/01/2026,Marketplace B,Federal bronze brooch,B-17123,S-3691,"$1,275.70",$191.36,$38.80,$143.06,"$1,648.92",USD
+10011,SALE,10/01/2026,Marketplace A,Georgian cut glass bookcase,B-58433,S-4611,"$3,965.74",$594.86,$16.15,$406.19,"$4,982.94",USD
+10012,SALE,10/01/2026,Marketplace B,Colonial bronze chess set,B-30883,S-7513,"$3,081.94",$462.29,$53.60,$341.79,"$3,939.62",USD
+10010,SALE,10/01/2026,Marketplace A,Mid-century mahogany tapestry,B-91551,S-6472,"$3,892.03",$583.80,$84.05,$467.39,"$5,027.27",USD
+10018,SALE,10/01/2026,Marketplace A,"Mid-century sextant, sterling silver",B-11482,S-3653,$331.81,$49.77,$61.85,$45.45,$488.88,USD
