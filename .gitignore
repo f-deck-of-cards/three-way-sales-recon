@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/*
+!data/.gitkeep
+inbox/*/*
+!inbox/*/.gitkeep
+archive/*
+!archive/.gitkeep
+failed/*
+!failed/.gitkeep
+.DS_Store

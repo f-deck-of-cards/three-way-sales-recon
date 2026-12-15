@@ -1,0 +1,35 @@
+[project]
+name = "recon"
+version = "0.1.0"
+description = "Reconciles marketplace, payment processor and tax vendor exports."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi==0.165.0",
+    "jinja2==3.1.6",
+    "openpyxl==3.1.5",
+    "pandas==3.1.1",
+    "python-multipart==0.0.34",
+    "pyyaml==6.0.4",
+    "sqlalchemy==2.1.9",
+    "uvicorn==0.54.0",
+]
+
+[project.scripts]
+recon = "recon.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[dependency-groups]
+dev = [
+    "httpx==0.28.1",
+    "pytest==9.2.0",
+]

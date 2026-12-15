@@ -1,0 +1,128 @@
+# Per-source layout of the daily export files.
+#
+# If a vendor changes its export, edit this file; no code change is needed.
+#   file_pattern  regex on the file name; group 1 is the file date
+#   columns       canonical field -> column header in the file
+#   required      canonical fields that must be present, or the whole file fails
+#   amount_unit   dollars (major units, may carry $, commas, parentheses) or cents (integers)
+#   date_format   strptime format for date columns
+#   timestamp_columns  ISO 8601 UTC timestamps converted to the local date (see timezone)
+#   event_map     value in the event column -> canonical event type
+#   sign          per raw event value: positive | negative | as_is
+#   natural_key   canonical fields that identify one row across overlapping daily files
+
+timezone: America/New_York
+
+sources:
+  marketplace:
+    label: Marketplace
+    file_pattern: '^marketplace_orders_(\d{4}-\d{2}-\d{2})\.csv$'
+    file_date_format: '%Y-%m-%d'
+    amount_unit: dollars
+    date_format: '%m/%d/%Y'
+    columns:
+      order_id: Order ID
+      event: Event
+      event_date: Event Date
+      marketplace: Marketplace
+      lot_title: Lot Title
+      buyer_id: Buyer ID
+      seller_id: Seller ID
+      hammer_price: Hammer Price
+      buyer_premium: Buyer Premium
+      shipping: Shipping
+      sales_tax: Sales Tax
+      total: Total
+      currency: Currency
+    required: [order_id, event, event_date, total, sales_tax, currency]
+    amount_fields: [hammer_price, buyer_premium, shipping, sales_tax, total]
+    date_fields: [event_date]
+    event_field: event
+    amount_field: total
+    tax_field: sales_tax
+    event_map:
+      SALE: sale
+      SHIPPING_ADJ: shipping_change
+      REFUND: refund
+      PARTIAL_REFUND: refund
+      CANCEL: cancel
+    sign:
+      SALE: positive
+      SHIPPING_ADJ: as_is
+      REFUND: negative
+      PARTIAL_REFUND: negative
+      CANCEL: negative
+    natural_key: [order_id, event, event_date, total]
+
+  processor:
+    label: Payment processor
+    file_pattern: '^processor_settlement_(\d{8})\.csv$'
+    file_date_format: '%Y%m%d'
+    amount_unit: cents
+    date_format: '%Y-%m-%d'
+    columns:
+      txn_id: txn_id
+      order_id: merchant_ref
+      event: type
+      created_at: created_at
+      settled_on: settled_on
+      amount: amount_cents
+      fee: fee_cents
+      net: net_cents
+      currency: currency
+      card_last4: card_last4
+      payout_id: payout_id
+    required: [txn_id, order_id, event, created_at, amount, currency]
+    amount_fields: [amount, fee, net]
+    date_fields: [settled_on]
+    optional_date_fields: [settled_on]
+    timestamp_columns: [created_at]
+    event_date_field: created_at
+    event_field: event
+    amount_field: amount
+    fee_field: fee
+    last4_field: card_last4
+    event_map:
+      charge: charge
+      refund: refund
+      chargeback: chargeback
+      chargeback_reversal: chargeback_reversal
+      adjustment: processor_adjustment
+    sign:
+      charge: positive
+      refund: negative
+      chargeback: negative
+      chargeback_reversal: positive
+      adjustment: as_is
+    natural_key: [txn_id]
+
+  tax:
+    label: Tax vendor
+    file_pattern: '^tax_vendor_export_(\d{4}-\d{2}-\d{2})\.csv$'
+    file_date_format: '%Y-%m-%d'
+    amount_unit: dollars
+    date_format: '%d/%m/%Y'
+    columns:
+      order_id: Document Code
+      event: Doc Type
+      event_date: Doc Date
+      jurisdiction: Jurisdiction
+      taxable_amount: Taxable Amount
+      tax_calculated: Tax Calculated
+      tax_withheld: Tax Withheld
+      currency: Currency
+    required: [order_id, event, event_date, taxable_amount, tax_calculated, currency]
+    amount_fields: [taxable_amount, tax_calculated, tax_withheld]
+    date_fields: [event_date]
+    event_field: event
+    amount_field: taxable_amount
+    tax_field: tax_calculated
+    event_map:
+      SalesInvoice: tax_invoice
+      ReturnInvoice: tax_return
+      Adjustment: tax_adjustment
+    sign:
+      SalesInvoice: positive
+      ReturnInvoice: negative
+      Adjustment: as_is
+    natural_key: [order_id, event]
