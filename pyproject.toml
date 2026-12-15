@@ -1,7 +1,7 @@
 [project]
 name = "recon"
 version = "0.1.0"
-description = "Reconciles marketplace, payment processor and tax vendor exports."
+description = "Three-Way Sales Recon: reconciles marketplace, payment processor and tax vendor exports."
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "fastapi==0.165.0",

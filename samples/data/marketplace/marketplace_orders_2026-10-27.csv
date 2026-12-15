@@ -1,20 +1,21 @@
 Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
-10505,SALE,10/27/2026,Marketplace A,"Regency fountain pen, rosewood",B-23900,S-2610,"$3,888.03",$583.20,$80.13,$318.60,"$4,869.96",USD
-10506,SALE,10/27/2026,Marketplace A,"Bauhaus chess set, rosewood",B-44579,S-5162,$967.80,$145.17,$34.02,$71.69,"$1,218.68",USD
-10507,SALE,10/27/2026,Marketplace B,Georgian bronze camera,B-29854,S-6720,"$1,380.16",$207.02,$74.88,$103.88,"$1,765.94",USD
-10508,SALE,10/27/2026,Marketplace B,Nouveau sterling silver sextant,B-48067,S-5162,"$2,041.20",$306.18,$70.78,$247.86,"$2,666.02",USD
-10509,SALE,10/27/2026,Marketplace B,Nouveau oak sextant,B-83437,S-8013,"$1,607.81",$241.17,$6.93,$115.99,"$1,971.90",USD
-10510,SALE,10/27/2026,Marketplace B,"9"" mahogany armchair (georgian style)",B-91686,S-8217,"$3,618.73",$542.81,$47.73,$347.26,"$4,556.53",USD
-10511,SALE,10/27/2026,Marketplace A,Baroque oak lithograph,B-30883,S-3653,"$2,711.30",$406.70,$45.81,$300.56,"$3,464.37",USD
-10512,SALE,10/27/2026,Marketplace B,"Baroque lithograph, oak",B-85362,S-8217,"$3,876.66",$581.50,$24.45,$313.78,"$4,796.39",USD
-10513,SALE,10/27/2026,Marketplace A,"Nouveau ""Admiral"" vase, brass, c. 1875",B-24142,S-3880,"$2,384.54",$357.68,$32.70,$263.62,"$3,038.54",USD
-10514,SALE,10/27/2026,Marketplace B,Regency porcelain decanter,B-93478,S-5282,"$2,691.28",$403.69,$81.86,$325.63,"$3,502.46",USD
-10515,SALE,10/27/2026,Marketplace B,"Art Deco ""Sunrise"" decanter, bronze, c. 1829",B-11273,S-2020,$404.58,$60.69,$6.92,$41.91,$514.10,USD
-10516,SALE,10/27/2026,Marketplace A,Baroque oak side table,B-64387,S-5731,"$3,793.20",$568.98,$89.32,$278.22,"$4,729.72",USD
-10517,SALE,10/27/2026,Marketplace A,"Regency sextant, mahogany",B-58211,S-1105,$159.07,$23.86,$20.13,$17.89,$220.95,USD
-10518,SALE,10/27/2026,Marketplace B,"Nouveau ""Duchess"" pocket watch, porcelain, c. 1910",B-40687,S-1841,$703.75,$105.56,$74.19,$90.56,$974.06,USD
-10519,SALE,10/27/2026,Marketplace B,Victorian sterling silver mantel clock,B-92748,S-2020,$109.91,$16.49,$11.69,$12.17,$150.26,USD
-10520,SALE,10/27/2026,Marketplace A,Regency sterling silver decanter,B-33887,S-3170,"$3,481.10",$522.17,$61.96,$284.57,"$4,349.80",USD
-10521,SALE,10/27/2026,Marketplace B,Mid-century brass chess set,B-42426,S-3170,"$3,875.84",$581.38,$42.20,$461.19,"$4,960.61",USD
-10522,SALE,10/27/2026,Marketplace B,"Regency ""Old Tom"" decanter, cut glass, c. 1834",B-66856,S-7125,"$2,395.08",$359.26,$37.93,$247.81,"$3,040.08",USD
-10523,SALE,10/27/2026,Marketplace B,"Art Deco ""Sunrise"" brooch, sterling silver, c. 1952",B-98072,S-4388,"$1,775.53",$266.33,$81.31,$217.62,"$2,340.79",USD
+10499,SALE,10/26/2026,Marketplace,Early Italian Capriccio Painting,B-31981,S-2639,"$2,750.00",$412.50,$9.07,$198.22,"$3,369.79",USD
+10505,SALE,10/27/2026,Marketplace,Huanghuali Wood Brush Pot,B-61735,S-5358,"$1,250.00",$187.50,$50.39,$122.75,"$1,610.64",USD
+10506,SALE,10/27/2026,Marketplace,Movado 14k Yellow Gold Mesh Covered Womens Watch,B-11424,S-9771,"$3,250.00",$487.50,$56.77,$388.91,"$4,183.18",USD
+10507,SALE,10/27/2026,Marketplace,1926 $2.5 American Sesquicentennial Gold Coin NGC MS65,B-26900,S-7513,"$2,400.00",$360.00,$50.71,$249.45,"$3,060.16",USD
+10508,SALE,10/27/2026,Marketplace,"Fabio Cipolla (Italy,1852-1935) oil painting antique",B-41296,S-1964,"$3,500.00",$525.00,$58.93,$285.88,"$4,369.81",USD
+10509,SALE,10/27/2026,Marketplace,Navajo Sterling Turquoise Cluster Adjustable Ring,B-35598,S-9076,$390.00,$58.50,$70.95,$45.76,$565.21,USD
+10510,SALE,10/27/2026,Marketplace,Dog with Swiveling Head - American Tin Toy,B-55663,S-8217,"$3,300.00",$495.00,$53.20,$394.44,"$4,242.64",USD
+10511,SALE,10/27/2026,Marketplace,"Rolex Oyster Perpetual Day-Date ""President"" Watch in 18k",B-38866,S-1964,"$10,250.00","$1,537.50",$46.47,"$1,212.98","$13,046.95",USD
+10512,SALE,10/27/2026,Marketplace,Milo Baughman Chairs Mid Century Modern Set 2,B-52868,S-5282,"$5,200.00",$780.00,$28.70,$570.83,"$6,579.53",USD
+10513,SALE,10/27/2026,Marketplace,1926 $2.5 American Sesquicentennial Gold Coin NGC MS65,B-48756,S-8081,"$1,450.00",$217.50,$49.75,$152.41,"$1,869.66",USD
+10514,SALE,10/27/2026,Marketplace,20th C Pair of Swedish Giltwood Side Chairs,B-19541,S-7125,"$3,300.00",$495.00,$88.02,$271.81,"$4,154.83",USD
+10515,SALE,10/27/2026,Marketplace,"Brown Jordan Patio Furniture Set, 4 Pcs.",B-12029,S-5731,$230.00,$34.50,$21.82,$25.41,$311.73,USD
+10516,SALE,10/27/2026,Marketplace,"23pc European Painted Porcelain Cabinet Plates, 19th Century",B-23900,S-1374,"$5,700.00",$855.00,$63.67,$587.41,"$7,206.08",USD
+10517,SALE,10/27/2026,Marketplace,18k Sugarloaf Cabochon Aquamarine Sapphire Ring,B-10411,S-7125,"$5,000.00",$750.00,$50.54,$594.56,"$6,395.10",USD
+10518,SALE,10/27/2026,Marketplace,Milo Baughman Chairs Mid Century Modern Set 2,B-52172,S-6964,"$5,900.00",$885.00,$74.08,$703.06,"$7,562.14",USD
+10519,SALE,10/27/2026,Marketplace,"Charles Levier (French,NY,CA,1920-2003) oil painting",B-34333,S-7836,"$3,350.00",$502.50,$69.70,$348.10,"$4,270.30",USD
+10520,SALE,10/27/2026,Marketplace,"Patek Philippe Calatrava Oversized in 18K Gold, with Box",B-99197,S-8928,"$11,750.00","$1,762.50",$27.26,$846.24,"$14,386.00",USD
+10521,SALE,10/27/2026,Marketplace,"Rolex Oyster Perpetual Day-Date ""President"" Watch in 18k",B-72369,S-8217,"$6,400.00",$960.00,$23.02,$516.81,"$7,899.83",USD
+10522,SALE,10/27/2026,Marketplace,"Baker Furniture Velvet Easy Armchairs, Pair",B-93324,S-2639,$640.00,$96.00,$83.30,$72.18,$891.48,USD
+10523,SALE,10/27/2026,Marketplace,Rabbit Chariot - Very Rare - Cast Iron Toy,B-85139,S-7125,"$2,900.00",$435.00,$21.61,$344.05,"$3,700.66",USD

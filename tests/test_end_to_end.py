@@ -148,7 +148,7 @@ def test_import_everything_twice_changes_nothing(month, generated):
 
 
 def test_generator_is_reproducible_and_samples_are_current(generated):
-    cmp = filecmp.dircmp(generated / "data", ROOT / "samples" / "data")
+    cmp = filecmp.dircmp(generated / "data", ROOT / "samples" / "data", ignore=filecmp.DEFAULT_IGNORES + [".DS_Store"])
     stack = [cmp]
     while stack:
         c = stack.pop()

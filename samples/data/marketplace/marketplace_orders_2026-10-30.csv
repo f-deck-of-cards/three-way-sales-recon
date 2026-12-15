@@ -1,20 +1,20 @@
 Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
-10563,SALE,10/30/2026,Marketplace B,Colonial cut glass camera,B-15498,S-3096,"$2,774.49",$416.17,$41.24,$331.27,"$3,563.17",USD
-10564,SALE,10/30/2026,Marketplace B,Regency mahogany oil painting,B-20366,S-8013,"$135,074.50","$20,261.18",$9.55,"$14,757.80","$170,103.03",USD
-10565,SALE,10/30/2026,Marketplace B,Edwardian sterling silver silver candelabra,B-98072,S-9679,"$2,555.61",$383.34,$80.69,$286.87,"$3,306.51",USD
-10566,SALE,10/30/2026,Marketplace A,"Arts & Crafts silver candelabra, enamel",B-24487,S-3880,$747.12,$112.07,$87.81,$78.13,"$1,025.13",USD
-10567,SALE,10/30/2026,Marketplace A,"Mid-century ""Old Tom"" chess set, enamel, c. 1949",B-70075,S-1105,"$72,961.80","$10,944.27",$68.56,"$7,977.59","$91,952.22",USD
-10568,SALE,10/30/2026,Marketplace B,Baroque rosewood bookcase,B-78720,S-5358,"$2,547.79",$382.17,$74.28,$285.40,"$3,289.64",USD
-10569,SALE,10/30/2026,Marketplace A,Georgian walnut pocket watch,B-82501,S-4193,"$3,615.53",$542.33,$81.91,$373.52,"$4,613.29",USD
-10570,SALE,10/30/2026,Marketplace A,Baroque sterling silver pocket watch,B-90099,S-2819,"$58,394.50","$8,759.18",$51.83,"$4,200.34","$71,405.85",USD
-10571,SALE,10/30/2026,Marketplace A,Regency rosewood side table,B-91432,S-7194,"$3,390.87",$508.63,$38.60,$324.89,"$4,262.99",USD
-10572,SALE,10/30/2026,Marketplace A,Federal rosewood music box,B-93478,S-3096,"$2,971.23",$445.68,$80.10,$310.36,"$3,807.37",USD
-10573,SALE,10/30/2026,Marketplace B,Federal porcelain camera,B-75350,S-7513,"$1,690.50",$253.58,$48.12,$176.81,"$2,169.01",USD
-10574,SALE,10/30/2026,Marketplace B,"Colonial oil painting, enamel",B-20659,S-6028,"$2,300.03",$345.00,$34.70,$237.83,"$2,917.56",USD
-10575,SALE,10/30/2026,Marketplace A,"Georgian globe, bronze",B-80407,S-8013,$948.69,$142.30,$52.98,$117.26,"$1,261.23",USD
-10576,SALE,10/30/2026,Marketplace B,"Nouveau ""Blue Bird"" teapot, brass, c. 1953",B-82047,S-3469,"$3,064.80",$459.72,$56.07,$340.16,"$3,920.75",USD
-10577,SALE,10/30/2026,Marketplace B,Georgian bronze oil painting,B-59545,S-2610,"$2,613.58",$392.04,$20.91,$189.16,"$3,215.69",USD
-10578,SALE,10/30/2026,Marketplace A,Colonial cut glass globe,B-79288,S-2819,$585.07,$87.76,$80.77,$52.75,$806.35,USD
-10579,SALE,10/30/2026,Marketplace A,"Regency ""Sunrise"" fountain pen, porcelain, c. 1870",B-49304,S-2134,"$1,026.60",$153.99,$58.53,$109.97,"$1,349.09",USD
-10580,SALE,10/30/2026,Marketplace B,"Georgian fountain pen, bronze",B-63904,S-5731,"$2,740.33",$411.05,$77.07,$286.52,"$3,514.97",USD
-10581,SALE,10/30/2026,Marketplace A,Bauhaus brass side table,B-22561,S-5661,$317.31,$47.60,$78.27,$45.43,$488.61,USD
+10563,SALE,10/30/2026,Marketplace,"Rare ""Green Cab Co."" Taxi Toy",B-23900,S-4193,"$4,800.00",$720.00,$29.45,$488.91,"$6,038.36",USD
+10564,SALE,10/30/2026,Marketplace,1915-S $2.5 Panama-Pacific Gold Coin PCGS MS66,B-18151,S-3691,"$6,000.00",$900.00,$39.82,$433.74,"$7,373.56",USD
+10565,SALE,10/30/2026,Marketplace,Men's Cartier 18k Louis Cartier Tank Wrist Watch Ref.2441 with Box,B-49304,S-9292,"$3,450.00",$517.50,$88.56,$357.34,"$4,413.40",USD
+10566,SALE,10/30/2026,Marketplace,"Bronze Sculpture signed E.C. Wynne, 12 1/2 x 13 1/2 x 10"", ""Woodland Waltz"" #34/50",B-36260,S-7015,$390.00,$58.50,$38.75,$42.93,$530.18,USD
+10567,SALE,10/30/2026,Marketplace,"18K Yellow Gold Emerald and Diamond Ring, Size 6",B-47243,S-4388,"$8,500.00","$1,275.00",$54.28,"$1,007.50","$10,836.78",USD
+10568,SALE,10/30/2026,Marketplace,Milo Baughman Chairs Mid Century Modern Set 2,B-94087,S-9292,"$4,550.00",$682.50,$74.54,$471.00,"$5,778.04",USD
+10569,SALE,10/30/2026,Marketplace,ANTIQUE FRENCH KITCHEN TABLE,B-34333,S-5282,$660.00,$99.00,$13.99,$79.23,$852.22,USD
+10570,SALE,10/30/2026,Marketplace,Antique Rat Netsuke,B-69636,S-5162,$160.00,$24.00,$47.87,$23.77,$255.64,USD
+10571,SALE,10/30/2026,Marketplace,"Roger Capron, Oval Ceramic Coffee Table",B-89197,S-2373,"$1,000.00",$150.00,$34.16,$112.50,"$1,296.66",USD
+10572,SALE,10/30/2026,Marketplace,"12pc French Ormolu-Mounted Empire Style Armchairs and French Empire Style Side Chairs, Late 19th C.",B-54813,S-6964,"$3,950.00",$592.50,$88.91,$324.20,"$4,955.61",USD
+10573,SALE,10/30/2026,Marketplace,David Leffel Painting,B-37962,S-1841,"$3,500.00",$525.00,$67.95,$419.53,"$4,512.48",USD
+10574,SALE,10/30/2026,Marketplace,Chinese Kangxi Wucai Porcelain Fish Bowl,B-41400,S-1105,"$2,050.00",$307.50,$12.49,$225.15,"$2,595.14",USD
+10575,SALE,10/30/2026,Marketplace,Dog with Swiveling Head - American Tin Toy,B-38604,S-3170,"$2,750.00",$412.50,$41.70,$328.43,"$3,532.63",USD
+10576,SALE,10/30/2026,Marketplace,Dog with Swiveling Head - American Tin Toy,B-53149,S-1374,"$3,450.00",$517.50,$65.72,$252.08,"$4,285.30",USD
+10577,SALE,10/30/2026,Marketplace,1915-S $2.5 Panama-Pacific Gold Coin PCGS MS66,B-15444,S-3170,"$6,700.00","$1,005.00",$41.37,$794.00,"$8,540.37",USD
+10578,SALE,10/30/2026,Marketplace,Antique Open-Face Pocket Watch Made By Elgin National Watch Company With Leather Strap,B-32417,S-2610,$80.00,$12.00,$46.87,$14.23,$153.10,USD
+10579,SALE,10/30/2026,Marketplace,"Pair of Thayer Coggin Vintage Swivel/Rocker Lounge Chairs, Brass-Wrapped Bases",B-89645,S-1325,"$2,700.00",$405.00,$53.02,$197.38,"$3,355.40",USD
+10580,SALE,10/30/2026,Marketplace,SWISS 18K YELLOW GOLD-CASED KEY-WIND POCKET WATCH,B-98839,S-8217,"$2,850.00",$427.50,$74.68,$276.55,"$3,628.73",USD
+10581,SALE,10/30/2026,Marketplace,"Charles Levier (French,NY,CA,1920-2003) oil painting",B-40348,S-1452,"$2,100.00",$315.00,$61.43,$253.83,"$2,730.26",USD

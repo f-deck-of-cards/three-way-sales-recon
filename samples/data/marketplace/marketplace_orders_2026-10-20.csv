@@ -1,28 +1,23 @@
 Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
-10368,SALE,10/19/2026,Marketplace A,Edwardian sterling silver writing desk,B-18151,S-2819,"$1,511.50",$226.73,$60.69,$159.65,"$1,958.57",USD
-10369,SALE,10/20/2026,Marketplace B,Victorian porcelain vase,B-50887,S-6964,"$2,464.21",$369.63,$65.59,$275.45,"$3,174.88",USD
-10371,SALE,10/20/2026,Marketplace B,"Victorian ""Rose"" lithograph, porcelain, c. 1906",B-40687,S-1374,$464.12,$69.62,$40.90,$35.92,$610.56,USD
-10372,SALE,10/20/2026,Marketplace B,"Nouveau ""Sunrise"" fountain pen, bronze, c. 1952",B-79288,S-3954,$183.21,$27.48,$67.08,$17.36,$295.13,USD
-10373,SALE,10/20/2026,Marketplace A,Baroque walnut chess set,B-80407,S-5358,$227.86,$34.18,$33.72,$30.32,$326.08,USD
-10374,SALE,10/20/2026,Marketplace B,Bauhaus mahogany globe,B-82432,S-2010,"$3,486.56",$522.98,$13.51,$354.43,"$4,377.48",USD
-10375,SALE,10/20/2026,Marketplace A,"22"" walnut decanter (victorian style)",B-81603,S-5282,"$1,467.21",$220.08,$15.44,$161.76,"$1,864.49",USD
-10376,SALE,10/20/2026,Marketplace A,Edwardian bronze side table,B-95969,S-3653,$920.06,$138.01,$79.49,$100.22,"$1,237.78",USD
-10377,SALE,10/20/2026,Marketplace A,Nouveau walnut writing desk,B-36961,S-2639,$190.81,$28.62,$28.73,$15.51,$263.67,USD
-10378,SALE,10/20/2026,Marketplace B,"Arts & Crafts decanter, walnut",B-29230,S-9076,"$1,491.50",$223.73,$68.06,$169.41,"$1,952.70",USD
-10379,SALE,10/20/2026,Marketplace B,Baroque bronze teapot,B-94567,S-8217,$228.49,$34.27,$62.59,$33.35,$358.70,USD
-10380,SALE,10/20/2026,Marketplace B,"Federal side table, brass",B-13162,S-2690,"$2,697.85",$404.68,$39.07,$298.45,"$3,440.05",USD
-10381,SALE,10/20/2026,Marketplace B,"Victorian pocket watch, bronze",B-89456,S-5358,"$54,142.80","$8,121.42",$20.46,"$6,384.18","$68,668.86",USD
-10382,SALE,10/20/2026,Marketplace A,Victorian walnut pocket watch,B-30951,S-8217,$988.22,$148.23,$59.90,$122.63,"$1,318.98",USD
-10383,SALE,10/20/2026,Marketplace B,Mid-century oak chess set,B-65503,S-7513,"$1,162.32",$174.35,$21.23,$139.18,"$1,497.08",USD
-10384,SALE,10/20/2026,Marketplace A,"Regency oil painting, sterling silver",B-31981,S-5661,"$1,481.01",$222.15,$29.79,$177.63,"$1,910.58",USD
-10385,SALE,10/20/2026,Marketplace A,"Regency ""Duchess"" bookcase, rosewood, c. 1914",B-84722,S-2610,"$1,611.76",$241.76,$41.81,$118.46,"$2,013.79",USD
-10387,SALE,10/20/2026,Marketplace A,"Georgian ""Blue Bird"" mantel clock, sterling silver, c. 1949",B-76138,S-1964,"$1,803.35",$270.50,$55.71,$149.07,"$2,278.63",USD
-10388,SALE,10/20/2026,Marketplace A,Victorian porcelain mantel clock,B-56656,S-5358,$305.67,$45.85,$83.52,$30.45,$465.49,USD
-10330,PARTIAL_REFUND,10/20/2026,Marketplace A,Colonial brass fountain pen,B-24142,S-5358,-$314.02,$0.00,$0.00,-$21.98,-$336.00,USD
-10293,PARTIAL_REFUND,10/20/2026,Marketplace B,"28"" sterling silver silver candelabra (regency style)",B-79825,S-2020,-$337.89,$0.00,$0.00,-$23.65,-$361.54,USD
-10339,PARTIAL_REFUND,10/20/2026,Marketplace A,Nouveau sterling silver brooch,B-97386,S-6028,-$805.85,$0.00,$0.00,-$82.60,-$888.45,USD
-10342,PARTIAL_REFUND,10/20/2026,Marketplace B,Georgian rosewood lithograph,B-71444,S-6633,-$255.81,$0.00,$0.00,-$22.70,-$278.51,USD
-10351,PARTIAL_REFUND,10/20/2026,Marketplace A,Federal bronze tapestry,B-26900,S-7513,-$673.62,$0.00,$0.00,-$59.78,-$733.40,USD
-10366,SHIPPING_ADJ,10/20/2026,Marketplace A,Mid-century brass brooch,B-48922,S-1374,$0.00,$0.00,-$12.89,-$1.14,-$14.03,USD
-10370,SALE,10/20/2026,Marketplace A,Mid-century rosewood tapestry,B-74129,S-3691,$847.19,$127.08,$34.59,$89.54,"$1,098.40",USD
-10386,SALE,10/20/2026,Marketplace B,Regency porcelain globe,B-84083,S-1964,"$3,616.14",$542.42,$38.83,$293.82,"$4,491.21",USD
+10369,SALE,10/20/2026,Marketplace,1934 US $1000 Green Seal Federal Reserve Note,B-46114,S-9771,"$2,000.00",$300.00,$43.34,$240.19,"$2,583.53",USD
+10370,SALE,10/20/2026,Marketplace,Huanghuali Wood Brush Pot,B-91827,S-5358,"$1,200.00",$180.00,$16.92,$97.78,"$1,494.70",USD
+10371,SALE,10/20/2026,Marketplace,Navajo Sterling Turquoise Cluster Adjustable Ring,B-16031,S-6028,$660.00,$99.00,$67.91,$51.68,$878.59,USD
+10372,SALE,10/20/2026,Marketplace,Breitling Bentley Motors A44362 Chronograph Watch,B-40703,S-1105,"$2,350.00",$352.50,$60.53,$193.41,"$2,956.44",USD
+10373,SALE,10/20/2026,Marketplace,Vintage Baker Furniture Company Walnut Georgian Style Bureau Bookcase/Secretary,B-48723,S-1841,"$3,150.00",$472.50,$89.91,$259.87,"$3,972.28",USD
+10374,SALE,10/20/2026,Marketplace,Marc Newson Orgone Coffee Table for Capellini Furniture,B-95019,S-2010,"$1,250.00",$187.50,$85.19,$95.17,"$1,617.86",USD
+10375,SALE,10/20/2026,Marketplace,George Albert Frost Painting,B-84083,S-4611,"$5,200.00",$780.00,$81.41,$621.29,"$6,682.70",USD
+10377,SALE,10/20/2026,Marketplace,"Brown Jordan Patio Furniture Set, 4 Pcs.",B-18151,S-1374,$500.00,$75.00,$68.34,$45.03,$688.37,USD
+10378,SALE,10/20/2026,Marketplace,"Platinum, 18K Yellow Gold, Sapphire, and Diamond Ring",B-48699,S-1372,"$8,800.00","$1,320.00",$71.11,$904.46,"$11,095.57",USD
+10379,SALE,10/20/2026,Marketplace,"Charles Levier (French,NY,CA,1920-2003) oil painting",B-56207,S-6808,"$3,350.00",$502.50,$44.52,$321.50,"$4,218.52",USD
+10381,SALE,10/20/2026,Marketplace,Chinese Kangxi Wucai Porcelain Fish Bowl,B-91163,S-6633,"$1,100.00",$165.00,$43.28,$81.77,"$1,390.05",USD
+10382,SALE,10/20/2026,Marketplace,1920s Art Nouveau Double Pearl Diamond and Enamel Ring,B-96030,S-8258,"$1,850.00",$277.50,$56.58,$193.84,"$2,377.92",USD
+10383,SALE,10/20/2026,Marketplace,Antique Rat Netsuke,B-98072,S-5358,$110.00,$16.50,$45.96,$15.19,$187.65,USD
+10384,SALE,10/20/2026,Marketplace,Diamond Ring 14Kt.,B-27374,S-1973,$810.00,$121.50,$17.35,$83.59,"$1,032.44",USD
+10385,SALE,10/20/2026,Marketplace,"23pc European Painted Porcelain Cabinet Plates, 19th Century",B-21943,S-2020,"$5,200.00",$780.00,$30.16,$570.97,"$6,581.13",USD
+10386,SALE,10/20/2026,Marketplace,Hey Hey - The Chicken Snatcher Windup Toy - Scarce,B-42162,S-7914,$600.00,$90.00,$72.97,$62.95,$825.92,USD
+10387,SALE,10/20/2026,Marketplace,1920s Art Nouveau Double Pearl Diamond and Enamel Ring,B-47675,S-2610,"$2,250.00",$337.50,$38.11,$269.13,"$2,894.74",USD
+10388,SALE,10/20/2026,Marketplace,Giovanni Cenedese Modern Murano Multicolored Blown Glass Floral Chandelier,B-73387,S-5661,$640.00,$96.00,$69.65,$70.98,$876.63,USD
+10348,REFUND,10/20/2026,Marketplace,"Antique sword, French model 1822 light cavalry sword, brass guard, wood grip, Chatellerault 1853",B-29230,S-1964,-$560.00,-$84.00,-$40.90,-$42.81,-$727.71,USD
+10264,PARTIAL_REFUND,10/20/2026,Marketplace,Huanghuali Wood Brush Pot,B-91686,S-2373,-$280.00,$0.00,$0.00,-$17.50,-$297.50,USD
+10376,SALE,10/20/2026,Marketplace,1920s Art Nouveau Double Pearl Diamond and Enamel Ring,B-30951,S-4388,"$3,100.00",$465.00,$61.37,$344.51,"$3,970.88",USD
+10380,SALE,10/20/2026,Marketplace,1893-CC Morgan Dollar UNC,B-31981,S-3469,"$1,650.00",$247.50,$88.59,$188.68,"$2,174.77",USD

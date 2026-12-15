@@ -1,22 +1,22 @@
 Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
-10447,SALE,10/24/2026,Marketplace B,"Georgian ""Rose"" vase, walnut, c. 1890",B-39656,S-4975,$992.80,$148.92,$11.00,$109.51,"$1,262.23",USD
-10464,SALE,10/24/2026,Marketplace A,"Art Deco ""Admiral"" bookcase, brass, c. 1911",B-46849,S-3439,"$1,898.00",$284.70,$32.60,$182.76,"$2,398.06",USD
-10466,SALE,10/25/2026,Marketplace A,"18"" enamel chess set (georgian style)",B-15356,S-3869,$785.96,$117.89,$69.93,$86.42,"$1,060.20",USD
-10467,SALE,10/25/2026,Marketplace A,"25"" brass silver candelabra (victorian style)",B-62345,S-1964,"$1,396.86",$209.53,$57.65,$104.00,"$1,768.04",USD
-10468,SALE,10/25/2026,Marketplace A,Arts & Crafts porcelain mantel clock,B-43327,S-8928,$592.53,$88.88,$65.78,$61.64,$808.83,USD
-10469,SALE,10/25/2026,Marketplace B,Art Deco porcelain sextant,B-53457,S-5731,$458.32,$68.75,$63.94,$60.58,$651.59,USD
-10470,SALE,10/25/2026,Marketplace A,Nouveau bronze vase,B-99197,S-6633,"$1,845.89",$276.88,$23.84,$134.16,"$2,280.77",USD
-10471,SALE,10/25/2026,Marketplace B,"Art Deco ""Sunrise"" silver candelabra, cut glass, c. 1916",B-46664,S-9679,"$13,401.10","$2,010.17",$26.95,"$1,370.14","$16,808.36",USD
-10472,SALE,10/25/2026,Marketplace A,Arts & Crafts mahogany side table,B-75557,S-3691,"$2,192.26",$328.84,$20.32,$260.50,"$2,801.92",USD
-10473,SALE,10/25/2026,Marketplace A,Arts & Crafts enamel globe,B-98072,S-9679,"$3,799.23",$569.88,$78.44,$455.87,"$4,903.42",USD
-10474,SALE,10/25/2026,Marketplace A,"Bauhaus armchair, brass",B-89709,S-5333,"$3,552.06",$532.81,$17.73,$287.18,"$4,389.78",USD
-10475,SALE,10/25/2026,Marketplace B,"Colonial ""Old Tom"" bookcase, porcelain, c. 1921",B-42597,S-8081,"$2,752.84",$412.93,$33.24,$281.83,"$3,480.84",USD
-10476,SALE,10/25/2026,Marketplace B,Victorian porcelain music box,B-66856,S-5731,"$1,694.36",$254.15,$39.62,$175.15,"$2,163.28",USD
-10477,SALE,10/25/2026,Marketplace A,"Edwardian ""Blue Bird"" lithograph, sterling silver, c. 1892",B-47960,S-7125,"$3,377.33",$506.60,$49.88,$275.37,"$4,209.18",USD
-10478,SALE,10/25/2026,Marketplace A,Edwardian oak decanter,B-90446,S-5661,"$2,084.57",$312.69,$26.94,$230.30,"$2,654.50",USD
-10479,SALE,10/25/2026,Marketplace B,Victorian oak bookcase,B-14153,S-9076,"$2,566.89",$385.03,$50.85,$266.50,"$3,269.27",USD
-10480,SALE,10/25/2026,Marketplace B,"Georgian decanter, brass",B-57663,S-2610,$501.11,$75.17,$43.69,$51.15,$671.12,USD
-10481,SALE,10/25/2026,Marketplace B,Mid-century walnut music box,B-10411,S-3469,"$3,684.81",$552.72,$76.05,$269.60,"$4,583.18",USD
-10482,SALE,10/25/2026,Marketplace B,Federal sterling silver lithograph,B-63291,S-4611,"$1,978.76",$296.81,$15.85,$203.36,"$2,494.78",USD
-10483,SALE,10/25/2026,Marketplace A,Edwardian walnut brooch,B-34333,S-1815,"$2,750.95",$412.64,$40.46,$284.36,"$3,488.41",USD
-10484,SALE,10/25/2026,Marketplace B,Art Deco enamel music box,B-65092,S-1325,"$3,037.17",$455.58,$83.76,$315.09,"$3,891.60",USD
+10447,SALE,10/24/2026,Marketplace,SWISS 18K YELLOW GOLD-CASED KEY-WIND POCKET WATCH,B-65092,S-3469,"$2,900.00",$435.00,$46.50,$346.60,"$3,728.10",USD
+10462,SALE,10/24/2026,Marketplace,"Bronze Sculpture signed E.C. Wynne, 12 1/2 x 13 1/2 x 10"", ""Woodland Waltz"" #34/50",B-58946,S-7616,$410.00,$61.50,$50.33,$49.57,$571.40,USD
+10466,SALE,10/25/2026,Marketplace,SWISS 18K YELLOW GOLD-CASED KEY-WIND POCKET WATCH,B-62707,S-6472,"$2,750.00",$412.50,$68.15,$266.53,"$3,497.18",USD
+10467,SALE,10/25/2026,Marketplace,Mabel Woodward Painting,B-86915,S-3869,"$5,000.00",$750.00,$40.40,$405.33,"$6,195.73",USD
+10468,SALE,10/25/2026,Marketplace,Chinese Kangxi Wucai Porcelain Fish Bowl,B-86735,S-1374,$970.00,$145.50,$56.92,$103.29,"$1,275.71",USD
+10469,SALE,10/25/2026,Marketplace,"Mid-Century Modern Circa 1960s Abstract Expressionist Gestural Oil Painting on Canvas, Signed",B-50076,S-1374,$420.00,$63.00,$20.00,$41.50,$544.50,USD
+10470,SALE,10/25/2026,Marketplace,Oil painting Floral Still Life Victor Konotopsky,B-70120,S-5333,$420.00,$63.00,$73.79,$34.80,$591.59,USD
+10471,SALE,10/25/2026,Marketplace,"Chinese Hardstone-Inlaid and Lacquered Wood Low Table, Qing Dynasty (19th Century)",B-25162,S-8217,"$1,800.00",$270.00,$69.39,$176.50,"$2,315.89",USD
+10472,SALE,10/25/2026,Marketplace,George Albert Frost Painting,B-89765,S-3880,"$10,000.00","$1,500.00",$27.20,$806.90,"$12,334.10",USD
+10473,SALE,10/25/2026,Marketplace,Hey Hey - The Chicken Snatcher Windup Toy - Scarce,B-89456,S-1372,$620.00,$93.00,$28.37,$70.43,$811.80,USD
+10474,SALE,10/25/2026,Marketplace,Rolex Tudor Prince Oyster Submariner watch,B-29130,S-7513,"$3,200.00",$480.00,$77.88,$263.05,"$4,020.93",USD
+10475,SALE,10/25/2026,Marketplace,"Patek Philippe Calatrava Oversized in 18K Gold, with Box",B-18048,S-1452,"$9,400.00","$1,410.00",$51.31,$963.94,"$11,825.25",USD
+10476,SALE,10/25/2026,Marketplace,1920s Art Nouveau Double Pearl Diamond and Enamel Ring,B-85139,S-5358,"$2,150.00",$322.50,$59.95,$259.58,"$2,792.03",USD
+10477,SALE,10/25/2026,Marketplace,"Patek Philippe Calatrava Oversized in 18K Gold, with Box",B-24142,S-5358,"$9,700.00","$1,455.00",$55.37,$784.73,"$11,995.10",USD
+10478,SALE,10/25/2026,Marketplace,"Chinese Hardstone-Inlaid and Lacquered Wood Low Table, Qing Dynasty (19th Century)",B-47243,S-4388,$520.00,$78.00,$83.57,$42.60,$724.17,USD
+10479,SALE,10/25/2026,Marketplace,Vintage White Furniture Company Mahogany Dining Table,B-18837,S-5358,"$1,350.00",$202.50,$19.09,$110.01,"$1,681.60",USD
+10480,SALE,10/25/2026,Marketplace,Movado 14k Yellow Gold Mesh Covered Womens Watch,B-82441,S-4611,"$6,900.00","$1,035.00",$25.49,$815.95,"$8,776.44",USD
+10481,SALE,10/25/2026,Marketplace,Navajo Sterling Turquoise Cluster Adjustable Ring,B-39835,S-6028,$670.00,$100.50,$8.77,$69.16,$848.43,USD
+10482,SALE,10/25/2026,Marketplace,Noah's Ark Sunday Toy with Carved Hull,B-48699,S-3170,"$2,350.00",$352.50,$82.59,$245.37,"$3,030.46",USD
+10483,SALE,10/25/2026,Marketplace,Diamond Ring 14Kt.,B-26900,S-8217,$380.00,$57.00,$52.09,$40.35,$529.44,USD
+10484,SALE,10/25/2026,Marketplace,Louis Vuitton Mid 20th c. Vintage Hard-Sided Suitcase in Red Grained Leather,B-82441,S-8013,$870.00,$130.50,$17.68,$84.00,"$1,102.18",USD

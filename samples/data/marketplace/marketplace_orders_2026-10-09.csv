@@ -1,23 +1,23 @@
 Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
-10145,SALE,10/08/2026,Marketplace B,"Edwardian armchair, oak",B-52452,S-9076,"$1,452.20",$217.83,$73.31,$178.69,"$1,922.03",USD
-10156,SALE,10/09/2026,Marketplace B,"Colonial chess set, brass",B-65145,S-8081,$863.58,$129.54,$18.12,$83.43,"$1,094.67",USD
-10158,SALE,10/09/2026,Marketplace A,"21"" enamel teapot (arts & crafts style)",B-81804,S-6720,$434.11,$65.12,$77.43,$40.37,$617.03,USD
-10160,SALE,10/09/2026,Marketplace B,Georgian oak decanter,B-60870,S-5661,"$75,246.90","$11,287.04",$46.99,"$7,684.06","$94,264.99",USD
-10161,SALE,10/09/2026,Marketplace B,Colonial cut glass tapestry,B-93674,S-5358,"$1,778.89",$266.83,$75.77,$132.59,"$2,254.08",USD
-10163,SALE,10/09/2026,Marketplace A,Arts & Crafts sterling silver vase,B-76138,S-5282,"$2,567.50",$385.13,$21.26,$282.52,"$3,256.41",USD
-10164,SALE,10/09/2026,Marketplace A,"Baroque side table, walnut",B-95969,S-3880,$718.97,$107.85,$89.78,$64.16,$980.76,USD
-10165,SALE,10/09/2026,Marketplace B,"Federal lithograph, brass",B-68818,S-5731,$135.89,$20.38,$38.06,$13.60,$207.93,USD
-10166,SALE,10/09/2026,Marketplace A,"Mid-century silver candelabra, enamel",B-61735,S-2690,"$2,954.83",$443.22,$5.29,$299.83,"$3,703.17",USD
-10168,SALE,10/09/2026,Marketplace A,Victorian sterling silver decanter,B-93674,S-8013,$324.69,$48.70,$49.25,$43.32,$465.96,USD
-10169,SALE,10/09/2026,Marketplace A,Georgian oak chess set,B-42483,S-1973,"$36,486.70","$5,473.01",$29.36,"$4,303.88","$46,292.95",USD
-10170,SALE,10/09/2026,Marketplace B,Victorian enamel armchair,B-19541,S-3880,"$3,453.23",$517.98,$89.31,$284.24,"$4,344.76",USD
-10172,SALE,10/09/2026,Marketplace A,Georgian oak lithograph,B-70120,S-1374,"$2,669.80",$400.47,$58.91,$219.04,"$3,348.22",USD
-10173,SALE,10/09/2026,Marketplace A,Edwardian brass globe,B-14153,S-6964,"$2,459.94",$368.99,$43.70,$253.08,"$3,125.71",USD
-10174,SALE,10/09/2026,Marketplace B,Baroque mahogany fountain pen,B-82047,S-1452,"$2,166.89",$325.03,$26.36,$157.39,"$2,675.67",USD
-10175,SALE,10/09/2026,Marketplace B,"Arts & Crafts vase, cut glass",B-40380,S-6808,$538.64,$80.80,$68.66,$65.37,$753.47,USD
-10171,SALE,10/09/2026,Marketplace A,"Art Deco oil painting, walnut",B-56978,S-2020,"$3,478.88",$521.83,$23.09,$357.11,"$4,380.91",USD
-10073,PARTIAL_REFUND,10/09/2026,Marketplace B,"Colonial silver candelabra, oak",B-23638,S-3469,-$297.35,$0.00,$0.00,-$18.58,-$315.93,USD
-10167,SALE,10/09/2026,Marketplace B,Art Deco walnut teapot,B-48197,S-7194,"$2,287.61",$343.14,$89.14,$224.39,"$2,944.28",USD
-10159,SALE,10/09/2026,Marketplace A,"Mid-century fountain pen, walnut",B-59545,S-2819,"$2,854.51",$428.18,$22.80,$338.81,"$3,644.30",USD
-10162,SALE,10/09/2026,Marketplace A,Mid-century brass armchair,B-44833,S-1107,"$20,031.70","$3,004.76",$17.99,"$1,613.81","$24,668.26",USD
-10157,SALE,10/09/2026,Marketplace B,Art Deco enamel globe,B-84601,S-8081,"$3,109.68",$466.45,$78.42,$301.50,"$3,956.05",USD
+10157,SALE,10/09/2026,Marketplace,"1970's Nicaraguan School Impasto Painting on Panel, Abstracted Group in Ochre & Terracotta",B-96066,S-1973,$460.00,$69.00,$6.32,$44.16,$579.48,USD
+10158,SALE,10/09/2026,Marketplace,"Robert Natkin (1930-2010) ""Redding View"" Acrylic On Canvas Painting",B-64387,S-9292,"$9,700.00","$1,455.00",$9.90,"$1,144.40","$12,309.30",USD
+10159,SALE,10/09/2026,Marketplace,Early Italian Capriccio Painting,B-24142,S-3170,"$9,700.00","$1,455.00",$14.29,"$1,144.85","$12,314.14",USD
+10160,SALE,10/09/2026,Marketplace,Marisol Escobar Gold 'Self Portrait' Ring,B-32417,S-8258,"$4,150.00",$622.50,$18.64,$299.45,"$5,090.59",USD
+10161,SALE,10/09/2026,Marketplace,Diamond Ring 14Kt.,B-84701,S-4611,$630.00,$94.50,$53.19,$48.61,$826.30,USD
+10163,SALE,10/09/2026,Marketplace,"1916-1945 Mercury Dime Complete Date & Mint Set (Including 1916-D), Total of 81 coins",B-89197,S-6633,"$1,600.00",$240.00,$77.07,$196.50,"$2,113.57",USD
+10164,SALE,10/09/2026,Marketplace,Noah's Ark Sunday Toy with Carved Hull,B-82454,S-9679,"$3,050.00",$457.50,$32.37,$311.86,"$3,851.73",USD
+10165,SALE,10/09/2026,Marketplace,1920s Art Nouveau Double Pearl Diamond and Enamel Ring,B-91163,S-2819,"$1,750.00",$262.50,$61.22,$145.16,"$2,218.88",USD
+10166,SALE,10/09/2026,Marketplace,"Chinese Kangxi Blue & White Porcelain Vases, Pair",B-99368,S-5661,"$4,950.00",$742.50,$74.86,$511.85,"$6,279.21",USD
+10167,SALE,10/09/2026,Marketplace,"Baker Furniture Velvet Easy Armchairs, Pair",B-82432,S-2020,$750.00,$112.50,$54.87,$64.22,$981.59,USD
+10168,SALE,10/09/2026,Marketplace,"Platinum, 18K Yellow Gold, Sapphire, and Diamond Ring",B-56978,S-1374,"$5,800.00",$870.00,$63.96,$555.55,"$7,289.51",USD
+10169,SALE,10/09/2026,Marketplace,1893-CC Morgan Dollar UNC,B-64387,S-6633,"$2,250.00",$337.50,$68.79,$166.02,"$2,822.31",USD
+10171,SALE,10/09/2026,Marketplace,10 Rouble Gold Coin Russia,B-79288,S-7914,"$2,150.00",$322.50,$53.44,$258.91,"$2,784.85",USD
+10172,SALE,10/09/2026,Marketplace,"Mid-Century Modern Circa 1960s Abstract Expressionist Gestural Oil Painting on Canvas, Signed",B-83437,S-1815,$330.00,$49.50,$82.40,$38.11,$500.01,USD
+10173,SALE,10/09/2026,Marketplace,Antique Victorian Pier Mirror,B-72369,S-3469,$590.00,$88.50,$72.09,$66.61,$817.20,USD
+10072,PARTIAL_REFUND,10/09/2026,Marketplace,Antique Victorian Pier Mirror,B-15444,S-4193,-$36.00,$0.00,$0.00,-$3.42,-$39.42,USD
+10079,SHIPPING_ADJ,10/09/2026,Marketplace,1982 Gold Krugerrand South African Coin,B-58178,S-6028,$0.00,$0.00,-$14.15,-$1.25,-$15.40,USD
+10162,SALE,10/09/2026,Marketplace,1934 US $1000 Green Seal Federal Reserve Note,B-79825,S-1973,"$2,750.00",$412.50,$18.32,$222.66,"$3,403.48",USD
+10156,SALE,10/09/2026,Marketplace,Oil painting Floral Still Life Victor Konotopsky,B-42999,S-5162,$360.00,$54.00,$83.02,$43.79,$540.81,USD
+10170,SALE,10/09/2026,Marketplace,Moonstone 3 Stone Ring With Emeralds Size 6.5,B-46894,S-6028,"$2,350.00",$352.50,$58.07,$282.96,"$3,043.53",USD
+10175,SALE,10/09/2026,Marketplace,Men's Cartier 18k Louis Cartier Tank Wrist Watch Ref.2441 with Box,B-73387,S-6964,"$3,000.00",$450.00,$48.46,$244.89,"$3,743.35",USD
+10174,SALE,10/09/2026,Marketplace,Fornasetti Milan Folding Screen,B-30951,S-9679,"$2,550.00",$382.50,$36.95,$261.61,"$3,231.06",USD

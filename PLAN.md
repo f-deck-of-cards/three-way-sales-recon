@@ -1,6 +1,6 @@
-# Recon: design plan
+# Three-Way Sales Recon: design plan
 
-Recon reconciles every sale across three daily CSV exports: the marketplace, the payment
+Three-Way Sales Recon reconciles every sale across three daily CSV exports: the marketplace, the payment
 processor and the tax vendor. It runs locally, makes no network calls and is fully
 deterministic: the same input files always give the same results.
 
@@ -123,7 +123,7 @@ system) writes an `audit_log` row with user and timestamp. Resolving or acceptin
 
 ## Synthetic data (`scripts/generate_data.py`, seed 20261031)
 
-October 2026, ~600 orders across "Marketplace A" and "Marketplace B", daily files
+October 2026, ~600 online-auction orders on a fictional marketplace (lot titles and estimates modelled on public auction listings), daily files
 2026-10-01 .. 2026-11-03. Planted cases and exact counts are written to
 `samples/answer_key_summary.csv`; `samples/answer_key.csv` lists every order (and orphan)
 with its expected status and detail.

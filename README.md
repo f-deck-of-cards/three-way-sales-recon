@@ -1,12 +1,12 @@
-# Recon
+# Three-Way Sales Recon
 
-Recon is an internal tool that reconciles every sale across three systems:
+Three-Way Sales Recon is an internal tool that reconciles every sale across three systems:
 
 - **Marketplace**: what sold (sales, shipping changes, refunds, cancellations).
 - **Payment processor**: what was charged, refunded, charged back or adjusted.
 - **Tax vendor**: what tax was calculated and withheld.
 
-Each system exports a CSV file every day. Recon imports those files, normalizes them into one
+Each system exports a CSV file every day. The app imports those files, normalizes them into one
 schema, reconciles every affected order after every import, and gives:
 
 - **Finance** a dashboard, an exceptions queue with notes, assignees and an audit trail, and a
@@ -201,7 +201,9 @@ GitHub Actions (`.github/workflows/tests.yml`) installs from `uv.lock` and runs 
 ## Synthetic data
 
 `scripts/generate_data.py` (seed 20261031) writes daily files for 2026-10-01 to 2026-11-03 into
-`samples/data/`, for 600 orders on two fictional marketplaces. The planted cases and their exact
+`samples/data/`, for 600 online-auction orders on a fictional marketplace. The lots are modelled on
+public auction listings (titles and pre-sale estimates, in `AUCTION_LOTS` in the generator). Hammer prices are drawn around each lot's
+estimate, plus a 15% buyer's premium. Order IDs, buyers, sellers, payments and tax are made up. The planted cases and their exact
 counts are in `samples/answer_key_summary.csv`, and every order's expected status is in
 `samples/answer_key.csv`. The planted cases include refunds and partial refunds (some missing in
 the processor, some in the tax vendor), shipping changes (some not reflected), 3 chargebacks (1

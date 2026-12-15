@@ -1,22 +1,24 @@
 Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
-10350,SALE,10/19/2026,Marketplace B,Georgian walnut lithograph,B-15712,S-1841,"$2,250.24",$337.54,$56.77,$251.23,"$2,895.78",USD
-10352,SALE,10/19/2026,Marketplace A,Bauhaus brass music box,B-61735,S-4388,$598.05,$89.71,$23.56,$62.67,$773.99,USD
-10353,SALE,10/19/2026,Marketplace A,Edwardian bronze tapestry,B-55663,S-8217,"$3,458.09",$518.71,$57.42,$413.51,"$4,447.73",USD
-10355,SALE,10/19/2026,Marketplace A,Regency brass chess set,B-56207,S-1973,"$2,952.31",$442.85,$87.33,$287.31,"$3,769.80",USD
-10356,SALE,10/19/2026,Marketplace B,"Colonial ""Blue Bird"" teapot, walnut, c. 1882",B-98072,S-8081,$685.48,$102.82,$21.82,$71.90,$882.02,USD
-10357,SALE,10/19/2026,Marketplace A,Federal enamel lithograph,B-97386,S-6633,"$3,084.22",$462.63,$44.58,$318.74,"$3,910.17",USD
-10358,SALE,10/19/2026,Marketplace A,"Edwardian teapot, oak",B-44579,S-1374,"$2,979.15",$446.87,$80.78,$308.95,"$3,815.75",USD
-10359,SALE,10/19/2026,Marketplace A,Regency mahogany camera,B-96066,S-5358,"$3,076.17",$461.43,$8.35,$312.40,"$3,858.35",USD
-10360,SALE,10/19/2026,Marketplace A,"Bauhaus fountain pen, brass",B-39242,S-7914,$602.20,$90.33,$61.67,$52.79,$806.99,USD
-10361,SALE,10/19/2026,Marketplace B,Art Deco bronze brooch,B-67638,S-6472,$810.94,$121.64,$42.17,$92.60,"$1,067.35",USD
-10362,SALE,10/19/2026,Marketplace B,"Mid-century oil painting, brass",B-39871,S-9076,"$3,400.56",$510.08,$25.78,$403.48,"$4,339.90",USD
-10363,SALE,10/19/2026,Marketplace A,Federal walnut bookcase,B-44579,S-3954,"$3,453.82",$518.07,$17.25,$354.04,"$4,343.18",USD
-10364,SALE,10/19/2026,Marketplace A,"Art Deco oil painting, walnut",B-68436,S-9292,"$2,053.38",$308.01,$41.38,$211.68,"$2,614.45",USD
-10365,SALE,10/19/2026,Marketplace B,"Bauhaus silver candelabra, cut glass",B-48197,S-3954,"$1,807.19",$271.08,$22.67,$186.46,"$2,287.40",USD
-10367,SALE,10/19/2026,Marketplace B,"Victorian vase, sterling silver",B-24487,S-6964,"$1,241.75",$186.26,$66.26,$132.62,"$1,626.89",USD
-10368,SALE,10/19/2026,Marketplace A,Edwardian sterling silver writing desk,B-18151,S-2819,"$1,511.50",$226.73,$60.69,$159.65,"$1,958.57",USD
-10259,PARTIAL_REFUND,10/19/2026,Marketplace B,"Federal silver candelabra, cut glass",B-48723,S-1841,-$54.85,$0.00,$0.00,-$4.53,-$59.38,USD
-10351,SALE,10/19/2026,Marketplace A,Federal bronze tapestry,B-26900,S-7513,"$2,694.49",$404.17,$17.32,$276.54,"$3,392.52",USD
-10314,CANCEL,10/19/2026,Marketplace A,Art Deco mahogany pocket watch,B-24426,S-5661,"-$3,322.71",-$498.41,-$57.48,-$341.70,"-$4,220.30",USD
-10354,SALE,10/19/2026,Marketplace B,"Colonial globe, mahogany",B-40416,S-8928,"$1,757.55",$263.63,$82.12,$215.59,"$2,318.89",USD
-10366,SALE,10/19/2026,Marketplace A,Mid-century brass brooch,B-48922,S-1374,"$2,634.66",$395.20,$12.89,$270.04,"$3,312.79",USD
+10350,SALE,10/19/2026,Marketplace,1934 US $1000 Green Seal Federal Reserve Note,B-17432,S-2819,"$2,100.00",$315.00,$51.60,$154.16,"$2,620.76",USD
+10351,SALE,10/19/2026,Marketplace,Fornasetti Milan Folding Screen,B-42235,S-3439,"$2,350.00",$352.50,$73.96,$194.35,"$2,970.81",USD
+10352,SALE,10/19/2026,Marketplace,Lucien Piccard 14K Gold Dress Watch,B-58946,S-6633,"$3,350.00",$502.50,$76.36,$402.71,"$4,331.57",USD
+10353,SALE,10/19/2026,Marketplace,"Rolex Oyster Perpetual Day-Date ""President"" Watch in 18k",B-35444,S-7125,"$6,500.00",$975.00,$57.43,$663.61,"$8,196.04",USD
+10355,SALE,10/19/2026,Marketplace,Hey Hey - The Chicken Snatcher Windup Toy - Scarce,B-89456,S-7015,$400.00,$60.00,$85.03,$51.78,$596.81,USD
+10356,SALE,10/19/2026,Marketplace,Movado 14k Yellow Gold Mesh Covered Womens Watch,B-79288,S-8258,"$3,500.00",$525.00,$10.56,$355.53,"$4,391.09",USD
+10357,SALE,10/19/2026,Marketplace,"1970's Nicaraguan School Impasto Painting on Panel, Abstracted Group in Ochre & Terracotta",B-14605,S-1964,$290.00,$43.50,$84.79,$34.51,$452.80,USD
+10359,SALE,10/19/2026,Marketplace,Dog with Swiveling Head - American Tin Toy,B-42999,S-6472,"$3,250.00",$487.50,$6.46,$383.76,"$4,127.72",USD
+10361,SALE,10/19/2026,Marketplace,"1916-1945 Mercury Dime Complete Date & Mint Set (Including 1916-D), Total of 81 coins",B-24487,S-1372,"$1,300.00",$195.00,$21.70,$155.46,"$1,672.16",USD
+10362,SALE,10/19/2026,Marketplace,"Baker Furniture Velvet Easy Armchairs, Pair",B-84134,S-1815,$480.00,$72.00,$66.95,$43.33,$662.28,USD
+10363,SALE,10/19/2026,Marketplace,"Roger Capron, Oval Ceramic Coffee Table",B-42426,S-8258,"$1,600.00",$240.00,$30.79,$154.34,"$2,025.13",USD
+10364,SALE,10/19/2026,Marketplace,Mabel Woodward Painting,B-85139,S-6808,"$4,950.00",$742.50,$60.87,$402.74,"$6,156.11",USD
+10365,SALE,10/19/2026,Marketplace,1893-CC Morgan Dollar UNC,B-30004,S-9292,"$1,850.00",$277.50,$88.83,$138.52,"$2,354.85",USD
+10366,SALE,10/19/2026,Marketplace,A Russian Porcelain Tea Service for Six Gardner,B-36229,S-3869,"$5,800.00",$870.00,$20.73,$418.17,"$7,108.90",USD
+10367,SALE,10/19/2026,Marketplace,"Platinum, 18K Yellow Gold, Sapphire, and Diamond Ring",B-62345,S-1107,"$10,250.00","$1,537.50",$41.38,$828.02,"$12,656.90",USD
+10368,SALE,10/19/2026,Marketplace,20th C Pair of Swedish Giltwood Side Chairs,B-20641,S-7015,"$2,750.00",$412.50,$26.84,$223.25,"$3,412.59",USD
+10298,REFUND,10/19/2026,Marketplace,"A Pair of Worcester (Barr, Flight, and Barr) Turquoise-Ground Porcelain Vases and Covers",B-41359,S-2610,"-$5,400.00",-$810.00,-$82.05,-$393.25,"-$6,685.30",USD
+10310,PARTIAL_REFUND,10/19/2026,Marketplace,Fornasetti Milan Folding Screen,B-39656,S-5162,-$735.00,$0.00,$0.00,-$75.34,-$810.34,USD
+10341,PARTIAL_REFUND,10/19/2026,Marketplace,William Trost Richards Painting,B-95969,S-1452,"-$1,700.00",$0.00,$0.00,-$161.50,"-$1,861.50",USD
+10251,PARTIAL_REFUND,10/19/2026,Marketplace,"Rolex Submariner 18K Yellow Gold and Stainless Steel Watch Ref. 16613, 1996",B-65145,S-4975,"-$2,937.50",$0.00,$0.00,-$301.09,"-$3,238.59",USD
+10358,SALE,10/19/2026,Marketplace,20th C Pair of Swedish Giltwood Side Chairs,B-47859,S-6028,"$2,050.00",$307.50,$7.60,$242.42,"$2,607.52",USD
+10360,SALE,10/19/2026,Marketplace,William Trost Richards Painting,B-17123,S-6472,"$8,300.00","$1,245.00",$31.15,$981.56,"$10,557.71",USD
+10354,SALE,10/19/2026,Marketplace,"1970's Nicaraguan School Impasto Painting on Panel, Abstracted Group in Ochre & Terracotta",B-47960,S-8013,$780.00,$117.00,$5.80,$63.20,$966.00,USD

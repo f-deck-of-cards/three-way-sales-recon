@@ -1,1 +1,2 @@
 txn_id,merchant_ref,type,created_at,settled_on,amount_cents,fee_cents,net_cents,currency,card_last4,payout_id
+txn_471589e20695,10582,charge,2026-11-01T04:42:00Z,2026-11-02,715901,20791,695110,USD,9497,po_20261102

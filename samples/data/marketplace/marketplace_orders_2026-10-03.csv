@@ -1,22 +1,25 @@
 Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
-10021,SALE,10/02/2026,Marketplace A,"28"" brass writing desk (regency style)",B-11510,S-1105,"$1,117.48",$167.62,$40.73,$82.86,"$1,408.69",USD
-10040,SALE,10/03/2026,Marketplace B,"24"" brass oil painting (federal style)",B-39998,S-3691,"$2,827.26",$424.09,$26.03,$288.74,"$3,566.12",USD
-10041,SALE,10/03/2026,Marketplace A,"15"" enamel lithograph (mid-century style)",B-91999,S-8081,"$2,303.61",$345.54,$33.18,$187.76,"$2,870.09",USD
-10042,SALE,10/03/2026,Marketplace B,"Victorian fountain pen, enamel",B-52868,S-2134,$844.60,$126.69,$57.11,$91.27,"$1,119.67",USD
-10043,SALE,10/03/2026,Marketplace B,Regency bronze brooch,B-97386,S-5333,"$2,322.81",$348.42,$56.13,$170.46,"$2,897.82",USD
-10044,SALE,10/03/2026,Marketplace A,Arts & Crafts sterling silver bookcase,B-70075,S-2020,$684.43,$102.66,$55.54,$58.98,$901.61,USD
-10045,SALE,10/03/2026,Marketplace B,Bauhaus brass tapestry,B-62707,S-8081,"$3,696.94",$554.54,$36.06,$439.47,"$4,727.01",USD
-10046,SALE,10/03/2026,Marketplace B,Federal sterling silver lithograph,B-90099,S-6964,"$3,256.97",$488.55,$80.71,$392.19,"$4,218.42",USD
-10047,SALE,10/03/2026,Marketplace B,"Regency ""Blue Bird"" sextant, bronze, c. 1840",B-38866,S-9771,"$3,317.91",$497.69,$13.06,$339.79,"$4,168.45",USD
-10049,SALE,10/03/2026,Marketplace A,"19"" rosewood teapot (arts & crafts style)",B-83115,S-2610,"$2,281.00",$342.15,$14.99,$184.67,"$2,822.81",USD
-10050,SALE,10/03/2026,Marketplace B,"Arts & Crafts bookcase, cut glass",B-33887,S-8217,"$1,940.10",$291.02,$16.46,$213.52,"$2,461.10",USD
-10051,SALE,10/03/2026,Marketplace B,Baroque cut glass fountain pen,B-71581,S-3954,"$3,764.39",$564.66,$57.34,$389.29,"$4,775.68",USD
-10052,SALE,10/03/2026,Marketplace A,Bauhaus bronze pocket watch,B-93324,S-7836,$124.65,$18.70,$8.35,$12.52,$164.22,USD
-10054,SALE,10/03/2026,Marketplace B,"10"" rosewood globe (colonial style)",B-99197,S-5661,"$3,686.49",$552.97,$14.20,$436.00,"$4,689.66",USD
-10056,SALE,10/03/2026,Marketplace B,Mid-century mahogany tapestry,B-47925,S-8928,"$2,567.87",$385.18,$28.98,$264.66,"$3,246.69",USD
-10057,SALE,10/03/2026,Marketplace A,Bauhaus brass writing desk,B-36961,S-1374,"$2,639.60",$395.94,$41.29,$215.38,"$3,292.21",USD
-10058,SALE,10/03/2026,Marketplace A,"Arts & Crafts ""Rose"" armchair, enamel, c. 1893",B-38989,S-1105,"$2,756.76",$413.51,$32.52,$282.17,"$3,484.96",USD
-10059,SALE,10/03/2026,Marketplace B,Colonial oak fountain pen,B-79825,S-3954,"$3,139.34",$470.90,$18.78,$344.76,"$3,973.78",USD
-10055,SALE,10/03/2026,Marketplace A,Arts & Crafts enamel decanter,B-15498,S-4611,"$2,249.33",$337.40,$89.93,$274.36,"$2,951.02",USD
-10053,SALE,10/03/2026,Marketplace A,Georgian bronze brooch,B-53457,S-2819,"$1,110.66",$166.60,$76.46,$138.76,"$1,492.48",USD
-10048,SALE,10/03/2026,Marketplace A,Bauhaus sterling silver brooch,B-95817,S-3096,$615.28,$92.29,$33.25,$70.38,$811.20,USD
+10030,SALE,10/02/2026,Marketplace,"Early 1900s Reuge French Musical Coquette Automaton Doll, Mechanical Music Box",B-94622,S-6472,"$1,400.00",$210.00,$51.56,$147.46,"$1,809.02",USD
+10031,SALE,10/02/2026,Marketplace,Mid 19th Century Antique Ginori Capodimonte Urns - a Pair,B-97639,S-1374,"$1,800.00",$270.00,$25.70,$214.81,"$2,310.51",USD
+10041,SALE,10/03/2026,Marketplace,1920s Art Nouveau Double Pearl Diamond and Enamel Ring,B-50076,S-4611,"$1,400.00",$210.00,$49.76,$146.22,"$1,805.98",USD
+10042,SALE,10/03/2026,Marketplace,David Leffel Painting,B-46676,S-6028,"$4,050.00",$607.50,$40.59,$481.55,"$5,179.64",USD
+10043,SALE,10/03/2026,Marketplace,Warren Platner for Knoll International Wire Base Coffee Table,B-84102,S-6472,$570.00,$85.50,$76.88,$69.58,$801.96,USD
+10044,SALE,10/03/2026,Marketplace,"Mid-Century Modern Circa 1960s Abstract Expressionist Gestural Oil Painting on Canvas, Signed",B-79529,S-9679,$790.00,$118.50,$10.09,$75.78,$994.37,USD
+10045,SALE,10/03/2026,Marketplace,Lucien Piccard 14K Gold Dress Watch,B-42999,S-5731,"$8,700.00","$1,305.00",$6.99,$888.56,"$10,900.55",USD
+10046,SALE,10/03/2026,Marketplace,(2) Chinese Export porcelain plaques,B-80407,S-3653,"$1,450.00",$217.50,$88.37,$109.74,"$1,865.61",USD
+10048,SALE,10/03/2026,Marketplace,"Roger Capron, Oval Ceramic Coffee Table",B-19498,S-2010,"$2,150.00",$322.50,$54.75,$157.95,"$2,685.20",USD
+10050,SALE,10/03/2026,Marketplace,1893-CC Morgan Dollar UNC,B-30372,S-1374,"$1,850.00",$277.50,$16.94,$176.92,"$2,321.36",USD
+10051,SALE,10/03/2026,Marketplace,William Trost Richards Painting,B-89197,S-5333,"$8,400.00","$1,260.00",$16.62,$852.51,"$10,529.13",USD
+10052,SALE,10/03/2026,Marketplace,1926 $2.5 American Sesquicentennial Gold Coin NGC MS65,B-48756,S-8928,"$1,200.00",$180.00,$12.76,$114.90,"$1,507.66",USD
+10053,SALE,10/03/2026,Marketplace,Antique Rat Netsuke,B-43327,S-1105,$210.00,$31.50,$62.82,$28.91,$333.23,USD
+10054,SALE,10/03/2026,Marketplace,FINE ANTIQUE 10' x 13' TABRIZ CARPET,B-72369,S-8081,"$2,650.00",$397.50,$34.96,$271.56,"$3,354.02",USD
+10055,SALE,10/03/2026,Marketplace,Hey Hey - The Chicken Snatcher Windup Toy - Scarce,B-97386,S-8217,$740.00,$111.00,$15.54,$88.82,$955.36,USD
+10056,SALE,10/03/2026,Marketplace,Antique Victorian Pier Mirror,B-92935,S-9292,€340.00,€51.00,€55.77,€84.89,€531.66,EUR
+10057,SALE,10/03/2026,Marketplace,1927 US $20 Saint Gaudens Gold Coin MS67+,B-97993,S-1105,"$4,850.00",$727.50,$86.58,$580.57,"$6,244.65",USD
+10058,SALE,10/03/2026,Marketplace,"Mid-Century Modern Circa 1960s Abstract Expressionist Gestural Oil Painting on Canvas, Signed",B-52452,S-9076,$320.00,$48.00,$29.04,$27.79,$424.83,USD
+10039,REFUND,10/03/2026,Marketplace,"Roger Capron, Oval Ceramic Coffee Table",B-65092,S-7125,"-$1,700.00",-$255.00,-$72.52,-$141.93,"-$2,169.45",USD
+10020,PARTIAL_REFUND,10/03/2026,Marketplace,1934 US $1000 Green Seal Federal Reserve Note,B-41359,S-6808,-$215.00,$0.00,$0.00,-$20.43,-$235.43,USD
+10059,SALE,10/03/2026,Marketplace,"Antique sword, French model 1822 light cavalry sword, brass guard, wood grip, Chatellerault 1853",B-45682,S-3653,$790.00,$118.50,$63.43,$60.75,"$1,032.68",USD
+10049,SALE,10/03/2026,Marketplace,Scarce Baby Quieter Bell Toy,B-36222,S-1964,"$2,300.00",$345.00,$63.15,$257.27,"$2,965.42",USD
+10040,SALE,10/03/2026,Marketplace,10 Rouble Gold Coin Russia,B-96628,S-2373,$870.00,$130.50,$18.44,$71.33,"$1,090.27",USD
+10047,SALE,10/03/2026,Marketplace,"23pc European Painted Porcelain Cabinet Plates, 19th Century",B-12949,S-7015,"$13,500.00","$2,025.00",$86.54,"$1,600.18","$17,211.72",USD

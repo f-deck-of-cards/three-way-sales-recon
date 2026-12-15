@@ -1,27 +1,25 @@
 Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
-10176,SALE,10/10/2026,Marketplace B,"Colonial bookcase, oak",B-81757,S-5282,$501.33,$75.20,$50.01,$55.20,$681.74,USD
-10179,SALE,10/10/2026,Marketplace B,Federal brass bookcase,B-52868,S-9076,"$3,846.72",$577.01,$64.29,$370.26,"$4,858.28",USD
-10184,SALE,10/10/2026,Marketplace B,"Art Deco mantel clock, brass",B-48338,S-2639,"$3,227.34",$484.10,$66.33,$236.11,"$4,013.88",USD
-10190,SALE,10/10/2026,Marketplace B,"20"" brass bookcase (georgian style)",B-97386,S-7173,"$1,077.78",$161.67,$87.82,$136.05,"$1,463.32",USD
-10177,SALE,10/10/2026,Marketplace A,Federal enamel teapot,B-79196,S-9771,"$2,146.90",$322.04,$62.04,$259.43,"$2,790.41",USD
-10195,SALE,10/11/2026,Marketplace B,Arts & Crafts porcelain music box,B-68436,S-7616,"$3,197.49",$479.62,$45.04,$330.34,"$4,052.49",USD
-10196,SALE,10/11/2026,Marketplace B,"21"" mahogany globe (art deco style)",B-41973,S-1973,"$3,825.27",$573.79,$54.46,$395.25,"$4,848.77",USD
-10197,SALE,10/11/2026,Marketplace A,Arts & Crafts enamel sextant,B-38472,S-5358,"$3,745.76",$561.86,$56.44,$414.59,"$4,778.65",USD
-10199,SALE,10/11/2026,Marketplace B,"Mid-century ""Blue Bird"" mantel clock, cut glass, c. 1900",B-40687,S-3439,"$3,281.74",$492.26,$76.72,$341.75,"$4,192.47",USD
-10201,SALE,10/11/2026,Marketplace A,"Baroque bookcase, porcelain",B-82250,S-7914,"$117,920.90","$17,688.14",$65.96,"$13,906.69","$149,581.69",USD
-10203,SALE,10/11/2026,Marketplace A,Edwardian mahogany silver candelabra,B-35444,S-1973,"$2,908.09",$436.21,$53.24,$301.53,"$3,699.07",USD
-10204,SALE,10/11/2026,Marketplace A,Bauhaus walnut writing desk,B-42426,S-8013,"$3,230.13",$484.52,$43.39,$234.88,"$3,992.92",USD
-10205,SALE,10/11/2026,Marketplace B,"Baroque oil painting, mahogany",B-47675,S-6028,"$3,465.88",$519.88,$18.17,$380.37,"$4,384.30",USD
-10206,SALE,10/11/2026,Marketplace A,"Georgian armchair, porcelain",B-49304,S-1105,"$1,936.94",$290.54,$69.19,$235.41,"$2,532.08",USD
-10208,SALE,10/11/2026,Marketplace B,"Art Deco chess set, rosewood",B-96066,S-7194,"$74,644.60","$11,196.69",$29.28,"$8,801.73","$94,672.30",USD
-10209,SALE,10/11/2026,Marketplace A,Art Deco brass vase,B-61040,S-2610,"$2,341.70",$351.26,$78.55,$173.22,"$2,944.73",USD
-10210,SALE,10/11/2026,Marketplace A,Edwardian walnut lithograph,B-10255,S-6472,"$2,676.03",$401.40,$51.07,$195.53,"$3,324.03",USD
-10211,SALE,10/11/2026,Marketplace A,"Art Deco ""Blue Bird"" writing desk, brass, c. 1840",B-30004,S-8013,"$3,648.92",$547.34,$20.23,$374.21,"$4,590.70",USD
-10212,SALE,10/11/2026,Marketplace B,"Art Deco ""Blue Bird"" vase, mahogany, c. 1906",B-43015,S-7194,$170.41,$25.56,$25.67,$22.72,$244.36,USD
-10213,SALE,10/11/2026,Marketplace A,"Mid-century teapot, walnut",B-21943,S-3653,$935.10,$140.27,$38.73,$77.99,"$1,192.09",USD
-10175,REFUND,10/11/2026,Marketplace B,"Arts & Crafts vase, cut glass",B-40380,S-6808,-$538.64,-$80.80,-$68.66,-$65.37,-$753.47,USD
-10200,SALE,10/11/2026,Marketplace A,Art Deco bronze sextant,B-62466,S-1107,"$2,827.79",$424.17,$84.51,$341.99,"$3,678.46",USD
-10207,SALE,10/11/2026,Marketplace B,Nouveau oak oil painting,B-40703,S-3653,"$3,152.49",$472.87,$73.46,$258.92,"$3,957.74",USD
-10198,SALE,10/11/2026,Marketplace B,Edwardian walnut oil painting,B-24487,S-5731,"$86,098.70","$12,914.81",$15.06,"$8,169.86","$107,198.43",USD
-10177,SHIPPING_ADJ,10/11/2026,Marketplace A,Federal enamel teapot,B-79196,S-9771,$0.00,$0.00,$20.00,$2.05,$22.05,USD
-10202,SALE,10/11/2026,Marketplace B,Victorian walnut tapestry,B-55663,S-8217,"$2,920.90",$438.14,$14.42,$299.39,"$3,672.85",USD
+10176,SALE,10/10/2026,Marketplace,"Patek Philippe Calatrava Oversized in 18K Gold, with Box",B-15444,S-2819,"$9,400.00","$1,410.00",$38.75,"$1,112.00","$11,960.75",USD
+10192,SALE,10/10/2026,Marketplace,Antique Chinese rosewood tray,B-35444,S-9292,$110.00,$16.50,$72.16,$20.36,$219.02,USD
+10195,SALE,10/11/2026,Marketplace,"A Pair of Worcester (Barr, Flight, and Barr) Turquoise-Ground Porcelain Vases and Covers",B-61040,S-7616,"$6,700.00","$1,005.00",$8.42,$732.77,"$8,446.19",USD
+10196,SALE,10/11/2026,Marketplace,William Trost Richards Painting,B-10411,S-5661,"$6,300.00",$945.00,$66.88,$749.47,"$8,061.35",USD
+10198,SALE,10/11/2026,Marketplace,ANTIQUE FRENCH KITCHEN TABLE,B-72626,S-7513,$680.00,$102.00,$64.75,$86.79,$933.54,USD
+10200,SALE,10/11/2026,Marketplace,"18K Yellow Gold Emerald and Diamond Ring, Size 6",B-56207,S-7914,"$8,900.00","$1,335.00",$60.96,$907.07,"$11,203.03",USD
+10201,SALE,10/11/2026,Marketplace,10 Rouble Gold Coin Russia,B-21471,S-4193,$950.00,$142.50,$66.02,$118.75,"$1,277.27",USD
+10202,SALE,10/11/2026,Marketplace,Great 1920s Gendron Packard Toy Pedal Car,B-43327,S-2373,$740.00,$111.00,$86.54,$83.21,"$1,020.75",USD
+10203,SALE,10/11/2026,Marketplace,"Bronze Sculpture signed E.C. Wynne, 12 1/2 x 13 1/2 x 10"", ""Woodland Waltz"" #34/50",B-39998,S-1325,$290.00,$43.50,$67.54,$25.07,$426.11,USD
+10204,SALE,10/11/2026,Marketplace,William Trost Richards Painting,B-82964,S-6633,"$8,100.00","$1,215.00",$40.21,$771.80,"$10,127.01",USD
+10205,SALE,10/11/2026,Marketplace,Breitling Bentley Motors A44362 Chronograph Watch,B-91551,S-7914,"$1,600.00",$240.00,$19.52,$116.22,"$1,975.74",USD
+10206,SALE,10/11/2026,Marketplace,George Albert Frost Painting,B-98839,S-4193,"$11,500.00","$1,725.00",$22.99,"$1,092.96","$14,340.95",USD
+10207,SALE,10/11/2026,Marketplace,Late-19th C. French Mechanical Racing Cyclists Toy,B-96066,S-7914,"$1,050.00",$157.50,$76.03,$131.56,"$1,415.09",USD
+10208,SALE,10/11/2026,Marketplace,Giovanni Cenedese Modern Murano Multicolored Blown Glass Floral Chandelier,B-85139,S-3096,"$1,150.00",$172.50,$30.60,$138.69,"$1,491.79",USD
+10210,SALE,10/11/2026,Marketplace,SWISS 18K YELLOW GOLD-CASED KEY-WIND POCKET WATCH,B-33021,S-3170,"$2,200.00",$330.00,$42.18,$244.36,"$2,816.54",USD
+10211,SALE,10/11/2026,Marketplace,Giovanni Cenedese Modern Murano Multicolored Blown Glass Floral Chandelier,B-89557,S-9076,$400.00,$60.00,$40.06,$44.06,$544.12,USD
+10212,SALE,10/11/2026,Marketplace,SWISS 18K YELLOW GOLD-CASED KEY-WIND POCKET WATCH,B-72369,S-3469,"$2,250.00",$337.50,$32.37,$268.54,"$2,888.41",USD
+10114,PARTIAL_REFUND,10/11/2026,Marketplace,"Robert Natkin (1930-2010) ""Redding View"" Acrylic On Canvas Painting",B-63291,S-7616,"-$1,375.00",$0.00,$0.00,-$113.44,"-$1,488.44",USD
+10209,SALE,10/11/2026,Marketplace,Antique Victor Victrola Wind-Up Phonograph Housed In An Oak Cabinet,B-62673,S-8258,$310.00,$46.50,$15.91,$23.28,$395.69,USD
+10213,SALE,10/11/2026,Marketplace,Rabbit Chariot - Very Rare - Cast Iron Toy,B-50076,S-3691,"$6,400.00",$960.00,$45.65,$657.25,"$8,062.90",USD
+10199,SALE,10/11/2026,Marketplace,"A Pair of Worcester (Barr, Flight, and Barr) Turquoise-Ground Porcelain Vases and Covers",B-58946,S-1815,"$3,900.00",$585.00,$46.20,$464.45,"$4,995.65",USD
+10162,SHIPPING_ADJ,10/11/2026,Marketplace,1934 US $1000 Green Seal Federal Reserve Note,B-79825,S-1973,$0.00,$0.00,-$15.00,-$1.05,-$16.05,USD
+10123,SHIPPING_ADJ,10/11/2026,Marketplace,"Roger Capron, Oval Ceramic Coffee Table",B-25162,S-3954,$0.00,$0.00,$10.00,$0.83,$10.83,USD
+10197,SALE,10/11/2026,Marketplace,Men's Cartier 18k Louis Cartier Tank Wrist Watch Ref.2441 with Box,B-40687,S-9076,"$3,600.00",$540.00,$34.34,$396.56,"$4,570.90",USD

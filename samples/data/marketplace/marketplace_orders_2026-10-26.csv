@@ -1,22 +1,22 @@
 Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
-10467,SALE,10/25/2026,Marketplace A,"25"" brass silver candelabra (victorian style)",B-62345,S-1964,"$1,396.86",$209.53,$57.65,$104.00,"$1,768.04",USD
-10485,SALE,10/26/2026,Marketplace A,Edwardian porcelain globe,B-26900,S-1372,"$108,527.60","$16,279.14",$9.46,"$12,793.66","$137,609.86",USD
-10486,SALE,10/26/2026,Marketplace A,"Baroque ""Old Tom"" oil painting, bronze, c. 1936",B-54813,S-2134,"$3,559.15",$533.87,$61.60,$425.85,"$4,580.47",USD
-10487,SALE,10/26/2026,Marketplace B,Arts & Crafts bronze fountain pen,B-29633,S-3096,"$3,632.57",$544.89,$31.36,$399.84,"$4,608.66",USD
-10488,SALE,10/26/2026,Marketplace B,Arts & Crafts porcelain bookcase,B-83092,S-2020,"$1,582.78",$237.42,$50.73,$166.05,"$2,036.98",USD
-10489,SALE,10/26/2026,Marketplace B,"Art Deco ""Admiral"" tapestry, sterling silver, c. 1891",B-43794,S-4388,$128.67,$19.30,$65.40,$17.60,$230.97,USD
-10490,SALE,10/26/2026,Marketplace B,"Nouveau lithograph, rosewood",B-84722,S-8081,"$2,102.82",$315.42,$8.97,$230.58,"$2,657.79",USD
-10491,SALE,10/26/2026,Marketplace A,Federal bronze writing desk,B-82047,S-8013,"$1,645.33",$246.80,$72.50,$173.08,"$2,137.71",USD
-10492,SALE,10/26/2026,Marketplace A,"Mid-century ""Duchess"" lithograph, porcelain, c. 1868",B-34333,S-4388,"$2,771.58",$415.74,$31.84,$285.70,"$3,504.86",USD
-10493,SALE,10/26/2026,Marketplace B,"Nouveau ""Admiral"" tapestry, bronze, c. 1872",B-77147,S-2134,$762.50,$114.38,$62.09,$77.47,"$1,016.44",USD
-10494,SALE,10/26/2026,Marketplace B,Georgian rosewood music box,B-17123,S-8928,"$1,771.93",$265.79,$38.66,$197.26,"$2,273.64",USD
-10495,SALE,10/26/2026,Marketplace B,Federal porcelain mantel clock,B-55159,S-7194,"$3,544.84",$531.73,$23.97,$361.26,"$4,461.80",USD
-10496,SALE,10/26/2026,Marketplace B,"Federal chess set, enamel",B-53410,S-5333,"$38,319.80","$5,747.97",$36.85,"$2,756.54","$46,861.16",USD
-10497,SALE,10/26/2026,Marketplace B,"Colonial chess set, rosewood",B-74129,S-7914,"$1,129.36",$169.40,$42.14,$118.13,"$1,459.03",USD
-10498,SALE,10/26/2026,Marketplace B,"Mid-century ""Admiral"" side table, walnut, c. 1949",B-90099,S-9076,"$1,054.12",$158.12,$85.67,$115.19,"$1,413.10",USD
-10499,SALE,10/26/2026,Marketplace B,Baroque walnut decanter,B-25162,S-1841,"$1,535.45",$230.32,$17.40,$169.40,"$1,952.57",USD
-10500,SALE,10/26/2026,Marketplace B,"Bauhaus ""Admiral"" pocket watch, enamel, c. 1858",B-64387,S-7173,"$1,050.69",$157.60,$10.42,$85.31,"$1,304.02",USD
-10501,SALE,10/26/2026,Marketplace A,"Arts & Crafts ""Old Tom"" bookcase, cut glass, c. 1904",B-51322,S-3469,$911.83,$136.77,$85.49,$116.24,"$1,250.33",USD
-10502,SALE,10/26/2026,Marketplace B,Victorian oak decanter,B-68436,S-5358,$651.87,$97.78,$77.72,$84.81,$912.18,USD
-10503,SALE,10/26/2026,Marketplace B,"Nouveau globe, mahogany",B-44263,S-5333,"$3,845.68",$576.85,$15.69,$454.92,"$4,893.14",USD
-10504,SALE,10/26/2026,Marketplace B,"Nouveau vase, enamel",B-92748,S-4388,"$1,876.47",$281.47,$54.73,$138.29,"$2,350.96",USD
+10470,SALE,10/25/2026,Marketplace,Oil painting Floral Still Life Victor Konotopsky,B-70120,S-5333,$420.00,$63.00,$73.79,$34.80,$591.59,USD
+10485,SALE,10/26/2026,Marketplace,Mabel Woodward Painting,B-34596,S-5661,"$3,800.00",$570.00,$47.17,$276.07,"$4,693.24",USD
+10486,SALE,10/26/2026,Marketplace,Lucien Piccard 14K Gold Dress Watch,B-25334,S-7616,"$3,500.00",$525.00,$37.98,$335.20,"$4,398.18",USD
+10487,SALE,10/26/2026,Marketplace,John Whorf Gouache Winter Landscape with Hunter 1950s,B-91827,S-3954,$890.00,$133.50,$74.96,$97.49,"$1,195.95",USD
+10488,SALE,10/26/2026,Marketplace,Marisol Escobar Gold 'Self Portrait' Ring,B-26234,S-2819,"$2,450.00",$367.50,$52.92,$272.69,"$3,143.11",USD
+10489,SALE,10/26/2026,Marketplace,Huanghuali Wood Brush Pot,B-75557,S-3653,"$1,350.00",$202.50,$87.62,$168.11,"$1,808.23",USD
+10490,SALE,10/26/2026,Marketplace,1877 Shield Nickel UNC-BU,B-21036,S-4975,"$8,100.00","$1,215.00",$32.73,$958.14,"$10,305.87",USD
+10491,SALE,10/26/2026,Marketplace,"Rolex Submariner 18K Yellow Gold and Stainless Steel Watch Ref. 16613, 1996",B-72626,S-7836,"$13,000.00","$1,950.00",$44.55,"$1,237.05","$16,231.60",USD
+10492,SALE,10/26/2026,Marketplace,Antique Victor Victrola Wind-Up Phonograph Housed In An Oak Cabinet,B-74129,S-3954,$110.00,$16.50,$80.38,$21.21,$228.09,USD
+10493,SALE,10/26/2026,Marketplace,"Chinese Kangxi Blue & White Porcelain Vases, Pair",B-41408,S-6808,"$4,650.00",$697.50,$31.02,$376.50,"$5,755.02",USD
+10494,SALE,10/26/2026,Marketplace,George Albert Frost Painting,B-56978,S-2373,"$10,250.00","$1,537.50",$78.85,"$1,045.43","$12,911.78",USD
+10495,SALE,10/26/2026,Marketplace,"Bronze Sculpture signed E.C. Wynne, 12 1/2 x 13 1/2 x 10"", ""Woodland Waltz"" #34/50",B-76137,S-3880,$600.00,$90.00,$28.55,$73.65,$792.20,USD
+10496,SALE,10/26/2026,Marketplace,"Alyce Frank painting, The Kasbah",B-91047,S-7836,"$10,750.00","$1,612.50",$50.52,"$1,179.24","$13,592.26",USD
+10497,SALE,10/26/2026,Marketplace,Great 1920s Gendron Packard Toy Pedal Car,B-26274,S-3469,$810.00,$121.50,$86.64,$71.27,"$1,089.41",USD
+10498,SALE,10/26/2026,Marketplace,"Antique sword, French model 1822 light cavalry sword, brass guard, wood grip, Chatellerault 1853",B-78720,S-1841,$520.00,$78.00,$75.09,$42.07,$715.16,USD
+10499,SALE,10/26/2026,Marketplace,Early Italian Capriccio Painting,B-31981,S-2639,"$2,750.00",$412.50,$9.07,$198.22,"$3,369.79",USD
+10500,SALE,10/26/2026,Marketplace,Warren Platner for Knoll International Wire Base Coffee Table,B-39242,S-3096,$970.00,$145.50,$52.73,$110.98,"$1,279.21",USD
+10501,SALE,10/26/2026,Marketplace,FINE ANTIQUE 10' x 13' TABRIZ CARPET,B-95969,S-8081,"$2,700.00",$405.00,$42.88,$279.37,"$3,427.25",USD
+10502,SALE,10/26/2026,Marketplace,Antique Open-Face Pocket Watch Made By Elgin National Watch Company With Leather Strap,B-38808,S-6472,$260.00,$39.00,$66.50,$37.46,$402.96,USD
+10503,SALE,10/26/2026,Marketplace,"Mid-Century Modern Circa 1960s Abstract Expressionist Gestural Oil Painting on Canvas, Signed",B-36229,S-3869,$330.00,$49.50,$52.04,$44.23,$475.77,USD
+10504,SALE,10/26/2026,Marketplace,Men's Cartier 18k Louis Cartier Tank Wrist Watch Ref.2441 with Box,B-11133,S-5162,"$1,300.00",$195.00,$44.37,$157.79,"$1,697.16",USD

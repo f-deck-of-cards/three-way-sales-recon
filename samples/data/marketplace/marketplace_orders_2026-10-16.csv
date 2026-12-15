@@ -1,23 +1,20 @@
 Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
-10290,SALE,10/15/2026,Marketplace A,"Colonial ""Admiral"" chess set, cut glass, c. 1865",B-93478,S-1107,$536.73,$80.51,$83.05,$71.78,$772.07,USD
-10250,SHIPPING_ADJ,10/15/2026,Marketplace B,"Bauhaus ""Blue Bird"" globe, rosewood, c. 1916",B-12768,S-3653,$0.00,$0.00,-$9.00,-$0.74,-$9.74,USD
-10292,SALE,10/16/2026,Marketplace B,Bauhaus bronze writing desk,B-39998,S-1325,"$1,614.04",$242.11,$15.13,$154.38,"$2,025.66",USD
-10295,SALE,10/16/2026,Marketplace A,"Colonial ""Rose"" mantel clock, walnut, c. 1928",B-17432,S-7836,$557.45,$83.62,$10.33,$66.77,$718.17,USD
-10296,SALE,10/16/2026,Marketplace B,Mid-century cut glass camera,B-46664,S-8928,"$2,470.35",$370.55,$16.42,$292.88,"$3,150.20",USD
-10297,SALE,10/16/2026,Marketplace A,"Bauhaus music box, cut glass",B-65092,S-1973,"$3,106.16",$465.92,$5.01,$295.11,"$3,872.20",USD
-10298,SALE,10/16/2026,Marketplace B,"Regency fountain pen, sterling silver",B-84701,S-2610,"$3,009.90",$451.49,$58.87,$360.83,"$3,881.09",USD
-10299,SALE,10/16/2026,Marketplace A,"13"" oak tapestry (nouveau style)",B-71444,S-2610,$636.93,$95.54,$65.87,$70.33,$868.67,USD
-10300,SALE,10/16/2026,Marketplace A,Regency rosewood chess set,B-46676,S-1452,"$3,618.88",$542.83,$65.13,$264.18,"$4,491.02",USD
-10301,SALE,10/16/2026,Marketplace B,Arts & Crafts enamel writing desk,B-11510,S-3096,$389.15,$58.37,$47.12,$30.92,$525.56,USD
-10302,SALE,10/16/2026,Marketplace B,Arts & Crafts enamel pocket watch,B-58178,S-2020,"$2,928.36",$439.25,$8.54,$236.33,"$3,612.48",USD
-10303,SALE,10/16/2026,Marketplace B,Regency enamel globe,B-19541,S-5282,"$3,516.88",$527.53,$18.16,$357.91,"$4,420.48",USD
-10304,SALE,10/16/2026,Marketplace A,Art Deco rosewood chess set,B-63291,S-5162,$736.21,$110.43,$63.56,$93.30,"$1,003.50",USD
-10305,SALE,10/16/2026,Marketplace A,Arts & Crafts bronze decanter,B-41400,S-8928,"$1,338.61",$200.79,$68.59,$132.66,"$1,740.65",USD
-10306,SALE,10/16/2026,Marketplace B,Regency brass vase,B-62707,S-9771,"$1,504.78",$225.72,$83.89,$185.97,"$2,000.36",USD
-10307,SALE,10/16/2026,Marketplace B,"Bauhaus ""Old Tom"" decanter, porcelain, c. 1868",B-29854,S-5162,"$3,797.60",$569.64,$54.69,$453.25,"$4,875.18",USD
-10308,SALE,10/16/2026,Marketplace B,Federal mahogany teapot,B-82454,S-7836,"$1,446.23",$216.93,$31.43,$139.80,"$1,834.39",USD
-10309,SALE,10/16/2026,Marketplace B,"Nouveau ""Duchess"" pocket watch, enamel, c. 1960",B-73387,S-6808,$737.99,$110.70,$36.09,$61.93,$946.71,USD
-10310,SALE,10/16/2026,Marketplace A,"Baroque fountain pen, bronze",B-38472,S-7125,"$3,263.76",$489.56,$5.06,$385.23,"$4,143.61",USD
-10267,REFUND,10/16/2026,Marketplace A,Arts & Crafts rosewood oil painting,B-17278,S-9771,"-$3,676.00",-$551.40,-$17.34,-$403.25,"-$4,647.99",USD
-10293,SALE,10/16/2026,Marketplace B,"28"" sterling silver silver candelabra (regency style)",B-79825,S-2020,"$3,378.86",$506.83,$72.00,$277.04,"$4,234.73",USD
-10294,SALE,10/16/2026,Marketplace B,"Victorian ""Admiral"" pocket watch, sterling silver, c. 1839",B-18122,S-8258,"$2,389.84",$358.48,$83.86,$177.01,"$3,009.19",USD
+10292,SALE,10/16/2026,Marketplace,Rolex Oyster Perpetual Air-King Wristwatch,B-26900,S-7194,"$4,100.00",$615.00,$43.91,$422.35,"$5,181.26",USD
+10293,SALE,10/16/2026,Marketplace,Noah's Ark Sunday Toy with Carved Hull,B-80373,S-5333,"$3,150.00",$472.50,$53.24,$257.30,"$3,933.04",USD
+10294,SALE,10/16/2026,Marketplace,Huanghuali Wood Brush Pot,B-42389,S-2690,$790.00,$118.50,$83.07,$61.97,"$1,053.54",USD
+10295,SALE,10/16/2026,Marketplace,Warren Platner for Knoll International Wire Base Coffee Table,B-21036,S-2639,$900.00,$135.00,$79.35,$98.17,"$1,212.52",USD
+10296,SALE,10/16/2026,Marketplace,Scarce Baby Quieter Bell Toy,B-95019,S-4193,"$1,800.00",$270.00,$63.84,$218.72,"$2,352.56",USD
+10299,SALE,10/16/2026,Marketplace,Movado 14k Yellow Gold Mesh Covered Womens Watch,B-52868,S-9292,"$3,350.00",$502.50,$42.13,$369.99,"$4,264.62",USD
+10300,SALE,10/16/2026,Marketplace,1915-S $2.5 Panama-Pacific Gold Coin PCGS MS66,B-11424,S-2134,"$5,200.00",$780.00,$82.27,$621.38,"$6,683.65",USD
+10301,SALE,10/16/2026,Marketplace,Moonstone 3 Stone Ring With Emeralds Size 6.5,B-92847,S-8928,"$4,100.00",$615.00,$21.27,$296.02,"$5,032.29",USD
+10302,SALE,10/16/2026,Marketplace,William Trost Richards Painting,B-62345,S-9076,"$8,300.00","$1,245.00",$88.00,$848.67,"$10,481.67",USD
+10303,SALE,10/16/2026,Marketplace,20th C Pair of Swedish Giltwood Side Chairs,B-86735,S-4975,"$3,750.00",$562.50,$51.07,$447.27,"$4,810.84",USD
+10304,SALE,10/16/2026,Marketplace,Hey Hey - The Chicken Snatcher Windup Toy - Scarce,B-94622,S-8081,$700.00,$105.00,$45.55,$75.49,$926.04,USD
+10305,SALE,10/16/2026,Marketplace,Late-19th C. French Mechanical Racing Cyclists Toy,B-55663,S-3653,"$1,200.00",$180.00,$20.23,$124.27,"$1,524.50",USD
+10307,SALE,10/16/2026,Marketplace,A Pair of Chinese Famille Verte Porcelain Plaques,B-31981,S-8217,$370.00,$55.50,$53.17,$42.48,$521.15,USD
+10308,SALE,10/16/2026,Marketplace,"12pc French Ormolu-Mounted Empire Style Armchairs and French Empire Style Side Chairs, Late 19th C.",B-21943,S-3653,"$3,150.00",$472.50,$33.54,$255.92,"$3,911.96",USD
+10309,SALE,10/16/2026,Marketplace,10 Rouble Gold Coin Russia,B-48338,S-6028,"$1,500.00",$225.00,$23.93,$154.08,"$1,903.01",USD
+10298,SALE,10/16/2026,Marketplace,"A Pair of Worcester (Barr, Flight, and Barr) Turquoise-Ground Porcelain Vases and Covers",B-41359,S-2610,"$5,400.00",$810.00,$82.05,$393.25,"$6,685.30",USD
+10310,SALE,10/16/2026,Marketplace,Fornasetti Milan Folding Screen,B-39656,S-5162,"$2,450.00",$367.50,$50.68,$293.99,"$3,162.17",USD
+10306,SALE,10/16/2026,Marketplace,Early Italian Capriccio Painting,B-41359,S-2020,"$3,900.00",$585.00,$52.41,$465.08,"$5,002.49",USD
+10297,SALE,10/16/2026,Marketplace,Movado 14k Yellow Gold Mesh Covered Womens Watch,B-85606,S-3880,"$3,450.00",$517.50,$46.31,$411.42,"$4,425.23",USD

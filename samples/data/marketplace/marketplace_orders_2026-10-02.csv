@@ -1,21 +1,20 @@
 Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
-10021,SALE,10/02/2026,Marketplace A,"28"" brass writing desk (regency style)",B-11510,S-1105,"$1,117.48",$167.62,$40.73,$82.86,"$1,408.69",USD
-10022,SALE,10/02/2026,Marketplace B,Mid-century porcelain sextant,B-97639,S-1374,"$3,131.42",$469.71,$88.47,$378.18,"$4,067.78",USD
-10023,SALE,10/02/2026,Marketplace A,"Bauhaus camera, cut glass",B-94567,S-2373,"$2,902.88",$435.43,$54.98,$347.81,"$3,741.10",USD
-10024,SALE,10/02/2026,Marketplace B,"Baroque mantel clock, rosewood",B-48756,S-6808,"$3,049.05",$457.36,$83.64,$318.62,"$3,908.67",USD
-10025,SALE,10/02/2026,Marketplace A,"Federal brooch, bronze",B-91551,S-5661,"$2,501.77",$375.27,$68.88,$259.54,"$3,205.46",USD
-10026,SALE,10/02/2026,Marketplace A,Colonial brass decanter,B-86915,S-8217,"$3,173.61",$476.04,$48.12,$351.29,"$4,049.06",USD
-10027,SALE,10/02/2026,Marketplace A,Victorian enamel vase,B-84701,S-7836,$758.56,$113.78,$50.49,$94.59,"$1,017.42",USD
-10030,SALE,10/02/2026,Marketplace A,"Georgian tapestry, oak",B-71581,S-3170,"$2,313.55",$347.03,$42.37,$239.89,"$2,942.84",USD
-10031,SALE,10/02/2026,Marketplace A,Victorian bronze vase,B-62345,S-5661,"$1,153.30",$173.00,$10.09,$93.55,"$1,429.94",USD
-10032,SALE,10/02/2026,Marketplace B,Victorian walnut fountain pen,B-42999,S-5731,"$1,714.18",$257.13,$50.98,$179.48,"$2,201.77",USD
-10033,SALE,10/02/2026,Marketplace B,"20"" bronze fountain pen (mid-century style)",B-18151,S-1372,"$2,687.85",$403.18,$26.81,$296.19,"$3,414.03",USD
-10034,SALE,10/02/2026,Marketplace A,Art Deco walnut pocket watch,B-56207,S-9771,"$2,598.43",$389.76,$67.27,$213.88,"$3,269.34",USD
-10035,SALE,10/02/2026,Marketplace B,Federal sterling silver pocket watch,B-88553,S-6720,"$2,491.19",$373.68,$79.44,$242.91,"$3,187.22",USD
-10037,SALE,10/02/2026,Marketplace B,Nouveau sterling silver music box,B-44263,S-8258,"$3,257.42",$488.61,$14.10,$357.21,"$4,117.34",USD
-10039,SALE,10/02/2026,Marketplace A,Regency sterling silver mantel clock,B-76137,S-3880,"$1,894.23",$284.13,$51.92,$156.12,"$2,386.40",USD
-10028,SALE,10/02/2026,Marketplace B,Edwardian brass camera,B-90088,S-2373,"$1,684.77",$252.72,$65.86,$190.32,"$2,193.67",USD
-10012,CANCEL,10/02/2026,Marketplace B,Colonial bronze chess set,B-30883,S-7513,"-$3,081.94",-$462.29,-$53.60,-$341.79,"-$3,939.62",USD
-10029,SALE,10/02/2026,Marketplace B,"Mid-century teapot, enamel",B-41973,S-3170,$450.11,$67.52,$57.72,$50.69,$626.04,USD
-10036,SALE,10/02/2026,Marketplace A,"18"" bronze side table (mid-century style)",B-89557,S-3880,"$3,513.95",$527.09,$12.76,$334.44,"$4,388.24",USD
-10038,SALE,10/02/2026,Marketplace A,Federal mahogany fountain pen,B-36260,S-3439,"$3,733.24",$559.99,$56.57,$358.86,"$4,708.66",USD
+10021,SALE,10/02/2026,Marketplace,Mid 19th Century Antique Ginori Capodimonte Urns - a Pair,B-73387,S-5731,"$2,300.00",$345.00,$39.28,$221.45,"$2,905.73",USD
+10022,SALE,10/02/2026,Marketplace,Milo Baughman Chairs Mid Century Modern Set 2,B-83092,S-5282,"$4,700.00",$705.00,$49.00,$480.50,"$5,934.50",USD
+10023,SALE,10/02/2026,Marketplace,"Rolex Oyster Perpetual Day-Date ""President"" Watch in 18k",B-41359,S-2819,"$7,900.00","$1,185.00",$25.79,$933.86,"$10,044.65",USD
+10024,SALE,10/02/2026,Marketplace,"18K Yellow Gold Emerald and Diamond Ring, Size 6",B-40380,S-5333,"$8,600.00","$1,290.00",$83.72,$623.36,"$10,597.08",USD
+10025,SALE,10/02/2026,Marketplace,George Albert Frost Painting,B-82047,S-1841,"$4,500.00",$675.00,$72.94,$537.91,"$5,785.85",USD
+10026,SALE,10/02/2026,Marketplace,(2) Chinese Export porcelain plaques,B-95969,S-9076,"$1,150.00",$172.50,$60.77,$141.79,"$1,525.06",USD
+10027,SALE,10/02/2026,Marketplace,"Platinum, 18K Yellow Gold, Sapphire, and Diamond Ring",B-91047,S-4975,"$9,500.00","$1,425.00",$8.26,$963.22,"$11,896.48",USD
+10029,SALE,10/02/2026,Marketplace,NEAR COMPLETE SET of 94 US Morgan Silver Dollars in 3 Whitman Albums,B-17078,S-1964,"$6,900.00","$1,035.00",$36.48,$817.08,"$8,788.56",USD
+10030,SALE,10/02/2026,Marketplace,"Early 1900s Reuge French Musical Coquette Automaton Doll, Mechanical Music Box",B-94622,S-6472,"$1,400.00",$210.00,$51.56,$147.46,"$1,809.02",USD
+10031,SALE,10/02/2026,Marketplace,Mid 19th Century Antique Ginori Capodimonte Urns - a Pair,B-97639,S-1374,"$1,800.00",$270.00,$25.70,$214.81,"$2,310.51",USD
+10032,SALE,10/02/2026,Marketplace,Mabel Woodward Painting,B-42426,S-1815,"$3,950.00",$592.50,$31.20,$405.92,"$4,979.62",USD
+10033,SALE,10/02/2026,Marketplace,Louis Vuitton Mid 20th c. Vintage Hard-Sided Suitcase in Red Grained Leather,B-35966,S-7015,"$1,350.00",$202.50,$54.98,$141.62,"$1,749.10",USD
+10034,SALE,10/02/2026,Marketplace,"A Pair of Worcester (Barr, Flight, and Barr) Turquoise-Ground Porcelain Vases and Covers",B-16716,S-3691,"$8,700.00","$1,305.00",$8.31,$888.68,"$10,901.99",USD
+10035,SALE,10/02/2026,Marketplace,"1916-1945 Mercury Dime Complete Date & Mint Set (Including 1916-D), Total of 81 coins",B-66986,S-9679,"$1,700.00",$255.00,$60.29,$141.07,"$2,156.36",USD
+10036,SALE,10/02/2026,Marketplace,Navajo Sterling Turquoise Cluster Adjustable Ring,B-41140,S-4975,$560.00,$84.00,$84.80,$74.70,$803.50,USD
+10037,SALE,10/02/2026,Marketplace,Early Italian Capriccio Painting,B-70026,S-2373,"$8,700.00","$1,305.00",$48.12,"$1,030.44","$11,083.56",USD
+10038,SALE,10/02/2026,Marketplace,Vintage Baker Furniture Company Walnut Georgian Style Bureau Bookcase/Secretary,B-84701,S-7836,"$5,400.00",$810.00,$14.06,$637.97,"$6,862.03",USD
+10039,SALE,10/02/2026,Marketplace,"Roger Capron, Oval Ceramic Coffee Table",B-65092,S-7125,"$1,700.00",$255.00,$72.52,$141.93,"$2,169.45",USD
+10028,SALE,10/02/2026,Marketplace,"Rolex Oyster Perpetual Day-Date ""President"" Watch in 18k",B-38808,S-2639,"$7,000.00","$1,050.00",$83.61,$833.70,"$8,967.31",USD

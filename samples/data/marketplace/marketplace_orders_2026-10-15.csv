@@ -1,26 +1,21 @@
 Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
-10255,SALE,10/14/2026,Marketplace B,"Edwardian silver candelabra, cut glass",B-61040,S-8217,"$1,109.47",$166.42,$81.60,$95.02,"$1,452.51",USD
-10263,SALE,10/14/2026,Marketplace B,Federal enamel mantel clock,B-56207,S-6808,$442.13,$66.32,$45.46,$45.70,$599.61,USD
-10272,SALE,10/15/2026,Marketplace B,Baroque porcelain brooch,B-18627,S-8081,"$1,585.74",$237.86,$17.79,$128.90,"$1,970.29",USD
-10273,SALE,10/15/2026,Marketplace A,"30"" oak music box (georgian style)",B-18151,S-2134,"$3,646.66",$547.00,$58.16,$265.74,"$4,517.56",USD
-10274,SALE,10/15/2026,Marketplace B,Mid-century bronze globe,B-29633,S-5661,$30.38,$4.56,$51.46,$6.05,$92.45,USD
-10276,SALE,10/15/2026,Marketplace B,"21"" cut glass brooch (art deco style)",B-40348,S-7836,"$3,069.82",$460.47,$61.38,$296.31,"$3,887.98",USD
-10277,SALE,10/15/2026,Marketplace A,Art Deco cut glass writing desk,B-48699,S-9076,"$42,818.20","$6,422.73",$23.99,"$4,680.17","$53,945.09",USD
-10278,SALE,10/15/2026,Marketplace B,"Baroque pocket watch, mahogany",B-17432,S-7015,$268.84,$40.33,$42.78,$31.01,$382.96,USD
-10279,SALE,10/15/2026,Marketplace B,"Victorian ""Old Tom"" vase, bronze, c. 1912",B-17278,S-8258,"$2,249.55",$337.43,$78.13,$186.56,"$2,851.67",USD
-10280,SALE,10/15/2026,Marketplace A,Federal porcelain bookcase,B-81757,S-2610,"$3,142.15",$471.32,$52.38,$375.75,"$4,041.60",USD
-10281,SALE,10/15/2026,Marketplace A,Edwardian walnut globe,B-15444,S-1107,"$2,253.81",$338.07,$46.35,$250.63,"$2,888.86",USD
-10283,SALE,10/15/2026,Marketplace B,Mid-century cut glass music box,B-79288,S-1374,$718.29,$107.74,$27.76,$87.51,$941.30,USD
-10284,SALE,10/15/2026,Marketplace B,"26"" walnut chess set (georgian style)",B-91617,S-5282,"$3,816.86",$572.53,$33.34,$389.64,"$4,812.37",USD
-10286,SALE,10/15/2026,Marketplace B,"19"" enamel vase (georgian style)",B-14153,S-5358,$892.26,$133.84,$63.37,$103.50,"$1,192.97",USD
-10287,SALE,10/15/2026,Marketplace A,"Victorian armchair, cut glass",B-19858,S-5162,"$27,671.50","$4,150.73",$15.70,"$3,263.39","$35,101.32",USD
-10288,SALE,10/15/2026,Marketplace B,"Federal brooch, rosewood",B-46676,S-1374,$969.92,$145.49,$84.45,$106.49,"$1,306.35",USD
-10290,SALE,10/15/2026,Marketplace A,"Colonial ""Admiral"" chess set, cut glass, c. 1865",B-93478,S-1107,$536.73,$80.51,$83.05,$71.78,$772.07,USD
-10291,SALE,10/15/2026,Marketplace A,"Georgian ""Old Tom"" chess set, enamel, c. 1943",B-39871,S-6472,"$2,981.03",$447.15,$22.27,$215.65,"$3,666.10",USD
-10241,PARTIAL_REFUND,10/15/2026,Marketplace B,Victorian rosewood music box,B-77240,S-1107,-$315.05,$0.00,$0.00,-$32.29,-$347.34,USD
-10289,SALE,10/15/2026,Marketplace A,"Federal ""Old Tom"" decanter, sterling silver, c. 1890",B-43015,S-3954,"$1,185.91",$177.89,$40.63,$143.95,"$1,548.38",USD
-10159,REFUND,10/15/2026,Marketplace A,"Mid-century fountain pen, walnut",B-59545,S-2819,"-$2,854.51",-$428.18,-$22.80,-$338.81,"-$3,644.30",USD
-10250,SHIPPING_ADJ,10/15/2026,Marketplace B,"Bauhaus ""Blue Bird"" globe, rosewood, c. 1916",B-12768,S-3653,$0.00,$0.00,-$9.00,-$0.74,-$9.74,USD
-10285,SALE,10/15/2026,Marketplace B,"Mid-century tapestry, sterling silver",B-40380,S-3653,"$2,202.88",$330.43,$70.84,$182.29,"$2,786.44",USD
-10282,SALE,10/15/2026,Marketplace B,"Nouveau bookcase, mahogany",B-84083,S-4975,"$135,660.50","$20,349.08",$75.11,"$10,925.93","$167,010.62",USD
-10275,SALE,10/15/2026,Marketplace A,Victorian mahogany armchair,B-46114,S-6720,"$1,462.75",$219.41,$75.24,$123.02,"$1,880.42",USD
+10272,SALE,10/15/2026,Marketplace,"Charles Levier (French,NY,CA,1920-2003) oil painting",B-43015,S-3096,"$3,000.00",$450.00,$84.95,$362.33,"$3,897.28",USD
+10273,SALE,10/15/2026,Marketplace,Vintage White Furniture Company Mahogany Dining Table,B-44833,S-7616,"$1,400.00",$210.00,$71.52,$172.36,"$1,853.88",USD
+10274,SALE,10/15/2026,Marketplace,1889 $20 Liberty Head Gold Coin PCGS MS62,B-95019,S-7914,"$5,000.00",$750.00,$32.13,$361.38,"$6,143.51",USD
+10275,SALE,10/15/2026,Marketplace,14 Karat Gold Lady's Pocket Watch,B-61558,S-4611,$800.00,$120.00,$77.33,$102.23,"$1,099.56",USD
+10276,SALE,10/15/2026,Marketplace,Mid 19th Century Antique Ginori Capodimonte Urns - a Pair,B-10411,S-5731,"$1,700.00",$255.00,$72.71,$178.64,"$2,206.35",USD
+10277,SALE,10/15/2026,Marketplace,David Leffel Painting,B-12768,S-1815,"$4,050.00",$607.50,$61.76,$483.72,"$5,202.98",USD
+10278,SALE,10/15/2026,Marketplace,"Charles Levier (French,NY,CA,1920-2003) oil painting",B-47859,S-9679,"$3,500.00",$525.00,$37.08,$360.51,"$4,422.59",USD
+10279,SALE,10/15/2026,Marketplace,Marisol Escobar Gold 'Self Portrait' Ring,B-94087,S-7836,"$6,000.00",$900.00,$37.24,$485.61,"$7,422.85",USD
+10280,SALE,10/15/2026,Marketplace,Antique Rat Netsuke,B-57140,S-4611,$200.00,$30.00,$14.78,$21.57,$266.35,USD
+10282,SALE,10/15/2026,Marketplace,"Antique sword, French model 1822 light cavalry sword, brass guard, wood grip, Chatellerault 1853",B-70026,S-8258,$780.00,$117.00,$70.40,$85.86,"$1,053.26",USD
+10283,SALE,10/15/2026,Marketplace,Early Italian Capriccio Painting,B-91163,S-2020,"$4,650.00",$697.50,$30.87,$336.15,"$5,714.52",USD
+10285,SALE,10/15/2026,Marketplace,William Trost Richards Painting,B-24487,S-5731,"$7,000.00","$1,050.00",$55.57,$668.71,"$8,774.28",USD
+10286,SALE,10/15/2026,Marketplace,Antique Rat Netsuke,B-72267,S-1973,$60.00,$9.00,$67.97,$14.04,$151.01,USD
+10287,SALE,10/15/2026,Marketplace,1920s Art Nouveau Double Pearl Diamond and Enamel Ring,B-48756,S-3170,$940.00,$141.00,$76.72,$118.67,"$1,276.39",USD
+10288,SALE,10/15/2026,Marketplace,10 Rouble Gold Coin Russia,B-62466,S-1107,"$1,300.00",$195.00,$17.11,$154.99,"$1,667.10",USD
+10289,SALE,10/15/2026,Marketplace,1915-S $2.5 Panama-Pacific Gold Coin PCGS MS66,B-89456,S-9679,"$5,700.00",$855.00,$36.22,$461.39,"$7,052.61",USD
+10290,SALE,10/15/2026,Marketplace,Marisol Escobar Gold 'Self Portrait' Ring,B-42389,S-6028,"$5,300.00",$795.00,$65.96,$508.28,"$6,669.24",USD
+10291,SALE,10/15/2026,Marketplace,A Pair of Chinese Famille Verte Porcelain Plaques,B-50076,S-8081,$360.00,$54.00,$47.02,$40.92,$501.94,USD
+10284,SALE,10/15/2026,Marketplace,Marc Newson Orgone Coffee Table for Capellini Furniture,B-63904,S-5162,"$1,750.00",$262.50,$56.44,$212.07,"$2,281.01",USD
+10281,SALE,10/15/2026,Marketplace,Antique Chinese rosewood tray,B-59545,S-3170,$250.00,$37.50,$45.04,$23.28,$355.82,USD

@@ -1,24 +1,27 @@
 Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
-10053,SALE,10/03/2026,Marketplace A,Georgian bronze brooch,B-53457,S-2819,"$1,110.66",$166.60,$76.46,$138.76,"$1,492.48",USD
-10060,SALE,10/04/2026,Marketplace A,"Baroque camera, rosewood",B-27047,S-8258,"$3,417.43",$512.61,$32.43,$376.43,"$4,338.90",USD
-10061,SALE,10/04/2026,Marketplace A,Georgian sterling silver teapot,B-70357,S-1374,"€1,427.49",€214.12,€27.96,€317.22,"€1,986.79",EUR
-10062,SALE,10/04/2026,Marketplace B,"Edwardian decanter, mahogany",B-68436,S-4193,"$2,977.93",$446.69,$46.63,$355.80,"$3,827.05",USD
-10063,SALE,10/04/2026,Marketplace B,"Mid-century tapestry, walnut",B-18837,S-6472,$306.11,$45.92,$25.17,$33.23,$410.43,USD
-10064,SALE,10/04/2026,Marketplace B,Arts & Crafts sterling silver camera,B-26274,S-9292,$187.32,$28.10,$44.42,$26.63,$286.47,USD
-10065,SALE,10/04/2026,Marketplace A,Georgian rosewood music box,B-66557,S-8217,"$2,422.75",$363.41,$48.66,$269.31,"$3,104.13",USD
-10067,SALE,10/04/2026,Marketplace B,"27"" sterling silver music box (georgian style)",B-75557,S-8928,"$3,849.93",$577.49,$87.16,$400.67,"$4,915.25",USD
-10068,SALE,10/04/2026,Marketplace B,"Federal ""Sunrise"" teapot, bronze, c. 1933",B-19541,S-8081,"$1,221.99",$183.30,$56.94,$149.88,"$1,612.11",USD
-10069,SALE,10/04/2026,Marketplace B,Baroque enamel vase,B-95019,S-5282,"$3,276.63",$491.49,$44.07,$338.33,"$4,150.52",USD
-10072,SALE,10/04/2026,Marketplace A,Mid-century bronze pocket watch,B-85139,S-6633,"$3,376.47",$506.47,$28.34,$244.46,"$4,155.74",USD
-10074,SALE,10/04/2026,Marketplace A,Baroque sterling silver silver candelabra,B-96628,S-7513,"$3,098.46",$464.77,$6.22,$365.87,"$3,935.32",USD
-10075,SALE,10/04/2026,Marketplace A,"12"" oak pocket watch (victorian style)",B-82047,S-6720,"$2,283.66",$342.55,$71.62,$256.29,"$2,954.12",USD
-10076,SALE,10/04/2026,Marketplace A,"Arts & Crafts chess set, sterling silver",B-94087,S-1815,$463.05,$69.46,$76.47,$42.63,$651.61,USD
-10078,SALE,10/04/2026,Marketplace A,Mid-century cut glass mantel clock,B-16031,S-7194,"$2,068.18",$310.23,$40.66,$214.69,"$2,633.76",USD
-10066,SALE,10/04/2026,Marketplace A,"Regency oil painting, enamel",B-53149,S-7194,$793.07,$118.96,$6.12,$57.38,$975.53,USD
-10073,SALE,10/04/2026,Marketplace B,"Colonial silver candelabra, oak",B-23638,S-3469,"$2,973.52",$446.03,$18.50,$214.88,"$3,652.93",USD
-10071,SALE,10/04/2026,Marketplace B,Bauhaus cut glass silver candelabra,B-24426,S-5282,"$2,699.52",$404.93,$29.29,$219.36,"$3,353.10",USD
-10028,PARTIAL_REFUND,10/04/2026,Marketplace B,Edwardian brass camera,B-90088,S-2373,-$505.43,$0.00,$0.00,-$48.02,-$553.45,USD
-10029,CANCEL,10/04/2026,Marketplace B,"Mid-century teapot, enamel",B-41973,S-3170,-$450.11,-$67.52,-$57.72,-$50.69,-$626.04,USD
-10053,CANCEL,10/04/2026,Marketplace A,Georgian bronze brooch,B-53457,S-2819,"-$1,110.66",-$166.60,-$76.46,-$138.76,"-$1,492.48",USD
-10077,SALE,10/04/2026,Marketplace A,Nouveau rosewood bookcase,B-78181,S-1973,$373.47,$56.02,$52.48,$30.12,$512.09,USD
-10070,SALE,10/04/2026,Marketplace A,Edwardian walnut decanter,B-78720,S-8928,"$3,469.78",$520.47,$84.20,$387.07,"$4,461.52",USD
+10041,SALE,10/03/2026,Marketplace,1920s Art Nouveau Double Pearl Diamond and Enamel Ring,B-50076,S-4611,"$1,400.00",$210.00,$49.76,$146.22,"$1,805.98",USD
+10053,SALE,10/03/2026,Marketplace,Antique Rat Netsuke,B-43327,S-1105,$210.00,$31.50,$62.82,$28.91,$333.23,USD
+10039,REFUND,10/03/2026,Marketplace,"Roger Capron, Oval Ceramic Coffee Table",B-65092,S-7125,"-$1,700.00",-$255.00,-$72.52,-$141.93,"-$2,169.45",USD
+10060,SALE,10/04/2026,Marketplace,20th C Pair of Swedish Giltwood Side Chairs,B-75805,S-3469,"$3,550.00",$532.50,$48.07,$258.16,"$4,388.73",USD
+10061,SALE,10/04/2026,Marketplace,1920s Art Nouveau Double Pearl Diamond and Enamel Ring,B-77176,S-1105,"$1,500.00",$225.00,$49.34,$124.20,"$1,898.54",USD
+10062,SALE,10/04/2026,Marketplace,"23pc European Painted Porcelain Cabinet Plates, 19th Century",B-42426,S-4611,"$5,300.00",$795.00,$52.00,$430.29,"$6,577.29",USD
+10063,SALE,10/04/2026,Marketplace,Diamond Ring 14Kt.,B-17432,S-2610,$490.00,$73.50,$46.12,$62.49,$672.11,USD
+10064,SALE,10/04/2026,Marketplace,Diamond Ring 14Kt.,B-75350,S-6964,$230.00,$34.50,$47.91,$27.73,$340.14,USD
+10065,SALE,10/04/2026,Marketplace,"23pc European Painted Porcelain Cabinet Plates, 19th Century",B-66986,S-8081,"$7,000.00","$1,050.00",$50.90,$713.69,"$8,814.59",USD
+10069,SALE,10/04/2026,Marketplace,Chinese Kangxi Wucai Porcelain Fish Bowl,B-55159,S-5333,"$1,600.00",$240.00,$27.59,$165.75,"$2,033.34",USD
+10070,SALE,10/04/2026,Marketplace,Vintage White Furniture Company Mahogany Dining Table,B-29633,S-6028,"$1,300.00",$195.00,$48.89,$158.25,"$1,702.14",USD
+10071,SALE,10/04/2026,Marketplace,Louis Vuitton Mid 20th c. Vintage Hard-Sided Suitcase in Red Grained Leather,B-92748,S-3469,"$1,400.00",$210.00,$64.52,$159.08,"$1,833.60",USD
+10075,SALE,10/04/2026,Marketplace,Diamond Ring 14Kt.,B-92748,S-6028,$270.00,$40.50,$40.76,$30.95,$382.21,USD
+10076,SALE,10/04/2026,Marketplace,"Fabio Cipolla (Italy,1852-1935) oil painting antique",B-93324,S-4193,"$4,250.00",$637.50,$53.38,$407.62,"$5,348.50",USD
+10077,SALE,10/04/2026,Marketplace,Great 1920s Gendron Packard Toy Pedal Car,B-99197,S-5661,"$2,050.00",$307.50,$65.81,$248.39,"$2,671.70",USD
+10078,SALE,10/04/2026,Marketplace,Dog with Swiveling Head - American Tin Toy,B-96030,S-1964,"$2,700.00",$405.00,$29.97,$278.23,"$3,413.20",USD
+10068,SALE,10/04/2026,Marketplace,Cartier Santos Galbee Automatic Wrist Watch,B-44878,S-8013,"$1,900.00",$285.00,$61.62,$140.41,"$2,387.03",USD
+10001,PARTIAL_REFUND,10/04/2026,Marketplace,(2) Chinese Export porcelain plaques,B-39242,S-6472,-$90.00,$0.00,$0.00,-$7.99,-$97.99,USD
+10072,SALE,10/04/2026,Marketplace,Antique Victorian Pier Mirror,B-15444,S-4193,$180.00,$27.00,$62.79,$25.63,$295.42,USD
+10074,SALE,10/04/2026,Marketplace,"Rare ""Green Cab Co."" Taxi Toy",B-27047,S-5661,"$5,000.00",$750.00,$8.27,$359.89,"$6,118.16",USD
+10028,PARTIAL_REFUND,10/04/2026,Marketplace,"Rolex Oyster Perpetual Day-Date ""President"" Watch in 18k",B-38808,S-2639,"-$2,100.00",$0.00,$0.00,-$215.25,"-$2,315.25",USD
+10059,SHIPPING_ADJ,10/04/2026,Marketplace,"Antique sword, French model 1822 light cavalry sword, brass guard, wood grip, Chatellerault 1853",B-45682,S-3653,$0.00,$0.00,-$13.00,-$0.81,-$13.81,USD
+10067,SALE,10/04/2026,Marketplace,Fornasetti Milan Folding Screen,B-75176,S-6808,"$2,200.00",$330.00,$14.09,$260.77,"$2,804.86",USD
+10073,SALE,10/04/2026,Marketplace,Mabel Woodward Painting,B-15498,S-8928,"$6,700.00","$1,005.00",$80.60,$642.31,"$8,427.91",USD
+10049,SHIPPING_ADJ,10/04/2026,Marketplace,Scarce Baby Quieter Bell Toy,B-36222,S-1964,$0.00,$0.00,-$16.00,-$1.52,-$17.52,USD
+10066,SALE,10/04/2026,Marketplace,Pair of 3 Drawer Bachelor Chests With Brass Hardware by Century Furniture,B-48338,S-2134,"$9,500.00","$1,425.00",$62.60,$686.73,"$11,674.33",USD

@@ -4,7 +4,9 @@ Seeded and reproducible: running it twice gives byte-identical files.
 
     uv run python scripts/generate_data.py [--out samples] [--seed 20261031]
 
-All data is fictional: two made-up marketplaces, made-up buyer/seller IDs, card last-4 only.
+Orders are online-auction sales on a fictional marketplace. Lot titles and estimates are modelled on
+public auction listings (see AUCTION_LOTS); order IDs, buyers, sellers, prices, payments and tax are
+made up; card last-4 only.
 """
 
 from __future__ import annotations
@@ -37,13 +39,111 @@ TAX_COLS = ["Document Code", "Doc Type", "Doc Date", "Jurisdiction", "Taxable Am
 US_JURISDICTIONS = [("NY-NEW YORK CITY", "0.08875"), ("CA-LOS ANGELES", "0.095"), ("TX-AUSTIN", "0.0825"),
                     ("WA-SEATTLE", "0.1025"), ("FL-MIAMI", "0.07"), ("IL-CHICAGO", "0.1025"),
                     ("MA-BOSTON", "0.0625"), ("CO-DENVER", "0.0881")]
-ADJECTIVES = ["Victorian", "Art Deco", "Mid-century", "Georgian", "Edwardian", "Arts & Crafts", "Regency",
-              "Bauhaus", "Federal", "Colonial", "Baroque", "Nouveau"]
-OBJECTS = ["teapot", "writing desk", "pocket watch", "oil painting", "silver candelabra", "armchair",
-           "brooch", "mantel clock", "tapestry", "vase", "chess set", "lithograph", "bookcase", "sextant",
-           "music box", "decanter", "side table", "fountain pen", "camera", "globe"]
-MATERIALS = ["porcelain", "mahogany", "walnut", "sterling silver", "brass", "oak", "cut glass", "bronze",
-             "enamel", "rosewood"]
+# Lot titles and pre-sale estimates (USD low, high) modelled on public online-auction listings
+# seen in November 2026. Auction houses are left out; buyers, sellers, order IDs and all
+# amounts in the generated files are synthetic. Hammer prices are drawn around each lot's estimate.
+AUCTION_LOTS = [
+    # Fine art
+    ("Paul Emile Chabas (French 1869-1937) Oil on Canvas, September Morn, Signed", 2000, 3000),
+    ('Robert Natkin (1930-2010) "Redding View" Acrylic On Canvas Painting', 8000, 12000),
+    ("William Trost Richards Painting", 5000, 10000),
+    ("Early Italian Capriccio Painting", 3000, 5000),
+    ("Mid-Century Modern Circa 1960s Abstract Expressionist Gestural Oil Painting on Canvas, Signed", 300, 500),
+    ("Oil painting Floral Still Life Victor Konotopsky", 420, 600),
+    ("David Leffel Painting", 3000, 5000),
+    ("George Albert Frost Painting", 7000, 12000),
+    ("Mabel Woodward Painting", 4000, 8000),
+    ("Fabio Cipolla (Italy,1852-1935) oil painting antique", 4000, 5250),
+    ("Charles Levier (French,NY,CA,1920-2003) oil painting", 3000, 3900),
+    ("1970's Nicaraguan School Impasto Painting on Panel, Abstracted Group in Ochre & Terracotta", 300, 500),
+    ("John Whorf Gouache Winter Landscape with Hunter 1950s", 800, 1200),
+    ("Alyce Frank painting, The Kasbah", 12000, 18000),
+    ("Antique Japanese Woodblock Print", 150, 400),
+    ('Bronze Sculpture signed E.C. Wynne, 12 1/2 x 13 1/2 x 10", "Woodland Waltz" #34/50', 250, 600),
+    # Furniture and design
+    ("Pair of Thayer Coggin Vintage Swivel/Rocker Lounge Chairs, Brass-Wrapped Bases", 1800, 3000),
+    ("Roger Capron, Oval Ceramic Coffee Table", 1600, 2400),
+    ("Vintage Baker Furniture Company Walnut Georgian Style Bureau Bookcase/Secretary", 4000, 6000),
+    ("Marc Newson Orgone Coffee Table for Capellini Furniture", 1200, 1800),
+    ("Baker Furniture Velvet Easy Armchairs, Pair", 600, 800),
+    ("Brown Jordan Patio Furniture Set, 4 Pcs.", 300, 500),
+    ("12pc French Ormolu-Mounted Empire Style Armchairs and French Empire Style Side Chairs, Late 19th C.", 3000, 5000),
+    ("MCM Cal-Style Furniture Mfg Chrome & Vinyl Chairs", 400, 600),
+    ("Pair of 3 Drawer Bachelor Chests With Brass Hardware by Century Furniture", 8900, 9800),
+    ("Vintage White Furniture Company Mahogany Dining Table", 1200, 1800),
+    ("20th C Pair of Swedish Giltwood Side Chairs", 800, 5000),
+    ("Milo Baughman Chairs Mid Century Modern Set 2", 4000, 6500),
+    ("Chinese Hardstone-Inlaid and Lacquered Wood Low Table, Qing Dynasty (19th Century)", 800, 2000),
+    ("Warren Platner for Knoll International Wire Base Coffee Table", 800, 1000),
+    ("FINE ANTIQUE 10' x 13' TABRIZ CARPET", 2500, 5000),
+    ("Fornasetti Milan Folding Screen", 1500, 3000),
+    ("Antique Victorian Pier Mirror", 200, 600),
+    ("ANTIQUE FRENCH KITCHEN TABLE", 300, 700),
+    ("Giovanni Cenedese Modern Murano Multicolored Blown Glass Floral Chandelier", 200, 800),
+    ("Antique Victor Victrola Wind-Up Phonograph Housed In An Oak Cabinet", 150, 400),
+    # Watches
+    ("Rolex Submariner 18K Yellow Gold and Stainless Steel Watch Ref. 16613, 1996", 10500, 14000),
+    ("Patek Philippe Calatrava Oversized in 18K Gold, with Box", 9000, 12000),
+    ("Rolex Oyster Perpetual Air-King Wristwatch", 4000, 6000),
+    ("18K Tri-Tone Pocket Watch", 4000, 6000),
+    ("SWISS 18K YELLOW GOLD-CASED KEY-WIND POCKET WATCH", 2000, 3000),
+    ("Lucien Piccard 14K Gold Dress Watch", 3000, 4000),
+    ("Cartier Santos Galbee Automatic Wrist Watch", 1500, 2500),
+    ('Rolex Oyster Perpetual Day-Date "President" Watch in 18k', 6000, 8000),
+    ("Men's Cartier 18k Louis Cartier Tank Wrist Watch Ref.2441 with Box", 2000, 4000),
+    ("Breitling Bentley Motors A44362 Chronograph Watch", 2000, 4000),
+    ("Movado 14k Yellow Gold Mesh Covered Womens Watch", 2500, 3500),
+    ("Rolex Tudor Prince Oyster Submariner watch", 2000, 4000),
+    ("14 Karat Gold Lady's Pocket Watch", 1000, 1600),
+    ("Antique Open-Face Pocket Watch Made By Elgin National Watch Company With Leather Strap", 100, 300),
+    # Jewelry
+    ("A Sapphire and Diamond Flower Ring", 5000, 8000),
+    ("1920s Art Nouveau Double Pearl Diamond and Enamel Ring", 1200, 2480),
+    ("Platinum, 18K Yellow Gold, Sapphire, and Diamond Ring", 8250, 11000),
+    ("Marisol Escobar Gold 'Self Portrait' Ring", 4000, 6000),
+    ("18k Sugarloaf Cabochon Aquamarine Sapphire Ring", 4000, 6000),
+    ("18K Yellow Gold Emerald and Diamond Ring, Size 6", 7000, 9400),
+    ("Moonstone 3 Stone Ring With Emeralds Size 6.5", 1000, 2400),
+    ("Navajo Sterling Turquoise Cluster Adjustable Ring", 350, 700),
+    ("Diamond Ring 14Kt.", 300, 900),
+    # Coins and currency
+    ("1934 US $1000 Green Seal Federal Reserve Note", 2000, 3000),
+    ("1893-CC Morgan Dollar UNC", 1500, 2500),
+    ("1916-1945 Mercury Dime Complete Date & Mint Set (Including 1916-D), Total of 81 coins", 1500, 2000),
+    ("1915-S $2.5 Panama-Pacific Gold Coin PCGS MS66", 5000, 7000),
+    ("1927 US $20 Saint Gaudens Gold Coin MS67+", 4000, 6000),
+    ("1889 $20 Liberty Head Gold Coin PCGS MS62", 5000, 8000),
+    ("1926 $2.5 American Sesquicentennial Gold Coin NGC MS65", 1000, 1500),
+    ("NEAR COMPLETE SET of 94 US Morgan Silver Dollars in 3 Whitman Albums", 6000, 8000),
+    ("1877 Shield Nickel UNC-BU", 1500, 4000),
+    ("10 Rouble Gold Coin Russia", 700, 1000),
+    ("1982 Gold Krugerrand South African Coin", 800, 1200),
+    # Porcelain and Asian art
+    ("A Pair of Chinese Famille Verte Porcelain Plaques", 300, 500),
+    ("A Russian Porcelain Tea Service for Six Gardner", 4000, 6000),
+    ("Chinese Kangxi Blue & White Porcelain Vases, Pair", 4000, 6000),
+    ("A Pair of Worcester (Barr, Flight, and Barr) Turquoise-Ground Porcelain Vases and Covers", 2000, 4000),
+    ("23pc European Painted Porcelain Cabinet Plates, 19th Century", 5000, 8000),
+    ("Mid 19th Century Antique Ginori Capodimonte Urns - a Pair", 1100, 2700),
+    ("(2) Chinese Export porcelain plaques", 1000, 1500),
+    ("Chinese Kangxi Wucai Porcelain Fish Bowl", 1500, 2500),
+    ("Huanghuali Wood Brush Pot", 700, 1500),
+    ("Antique Rat Netsuke", 100, 300),
+    ("Antique Chinese rosewood tray", 100, 250),
+    # Toys and collectibles
+    ("Scarce Baby Quieter Bell Toy", 2500, 3000),
+    ("Rabbit Chariot - Very Rare - Cast Iron Toy", 2500, 3500),
+    ("Dog with Swiveling Head - American Tin Toy", 2500, 3500),
+    ("Trick Pony Bell Ringer - Iron Toy", 900, 1200),
+    ("Late-19th C. French Mechanical Racing Cyclists Toy", 900, 1200),
+    ('Rare "Green Cab Co." Taxi Toy', 4500, 5500),
+    ("Noah's Ark Sunday Toy with Carved Hull", 3000, 4000),
+    ("Hey Hey - The Chicken Snatcher Windup Toy - Scarce", 550, 750),
+    ("Great 1920s Gendron Packard Toy Pedal Car", 700, 1000),
+    ("Early 1900s Reuge French Musical Coquette Automaton Doll, Mechanical Music Box", 800, 1500),
+    ("Louis Vuitton Mid 20th c. Vintage Hard-Sided Suitcase in Red Grained Leather", 600, 1500),
+    ("Antique sword, French model 1822 light cavalry sword, brass guard, wood grip, Chatellerault 1853", 400, 800),
+]
 
 
 def money(v) -> Decimal:
@@ -123,18 +223,19 @@ class Generator:
                 self.txn_ids.add(t)
                 return t
 
-    def title(self) -> str:
+    def lot(self) -> tuple[str, Decimal]:
+        """Pick a lot and a hammer price around its estimate, rounded to a typical bid increment."""
         r = self.rng
-        adj, obj, mat = r.choice(ADJECTIVES), r.choice(OBJECTS), r.choice(MATERIALS)
+        title, low, high = r.choice(AUCTION_LOTS)
         roll = r.random()
-        if roll < 0.12:
-            nick = r.choice(["Rose", "Duchess", "Admiral", "Blue Bird", "Sunrise", "Old Tom"])
-            return f'{adj} "{nick}" {obj}, {mat}, c. {r.randint(1820, 1960)}'
-        if roll < 0.35:
-            return f"{adj} {obj}, {mat}"
-        if roll < 0.42:
-            return f'{r.randint(8, 30)}" {mat} {obj} ({adj.lower()} style)'
-        return f"{adj} {mat} {obj}"
+        if roll < 0.15:      # passed the low estimate only just, or sold under it
+            raw = r.uniform(low * 0.6, low)
+        elif roll < 0.90:    # within the estimate
+            raw = r.uniform(low, high)
+        else:                # bidding war
+            raw = r.uniform(high, high * 2.2)
+        step = 10 if raw < 1000 else 50 if raw < 5000 else 100 if raw < 10000 else 250
+        return title, money(max(step, round(raw / step) * step))
 
     def ref(self, order_id: str) -> str:
         roll = self.rng.random()
@@ -195,12 +296,10 @@ class Generator:
             hour = r.randint(8, 19)
             sale_dt = datetime.combine(day, time(hour, r.randint(0, 59), r.randint(0, 59)), TZ)
             jur, rate = r.choice(US_JURISDICTIONS)
-            hammer = money(Decimal(r.randint(2000, 400000)) / 100)
-            if r.random() < 0.1:
-                hammer = money(Decimal(r.randint(5000, 1500000)) / 10)
+            title, hammer = self.lot()
             self.orders.append(Order(
-                id=oid, marketplace=r.choice(["Marketplace A", "Marketplace B"]), buyer=r.choice(buyers),
-                seller=r.choice(sellers), title=self.title(), currency="USD", jurisdiction=jur, rate=Decimal(rate),
+                id=oid, marketplace="Marketplace", buyer=r.choice(buyers),
+                seller=r.choice(sellers), title=title, currency="USD", jurisdiction=jur, rate=Decimal(rate),
                 hammer=hammer, premium=money(hammer * Decimal("0.15")),
                 shipping=money(Decimal(r.randint(500, 9000)) / 100), sale_dt=sale_dt,
             ))
@@ -324,7 +423,6 @@ class Generator:
         # GBP and EUR orders (clean).
         for o, cur, jur, rate in [(next(pool), "GBP", "UK-VAT", "0.20"), (next(pool), "EUR", "DE-VAT", "0.19")]:
             o.case, o.currency, o.jurisdiction, o.rate = f"currency_{cur.lower()}", cur, jur, Decimal(rate)
-            o.marketplace = "Marketplace B" if cur == "GBP" else "Marketplace A"
 
         # Timing differences: sold late on Oct 31; one leg lands in November.
         late = by_day[MONTH_END]

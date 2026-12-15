@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% block title %}Recon{% endblock %} · Recon</title>
+<title>{% block title %}Three-Way Sales Recon{% endblock %} · Three-Way Sales Recon</title>
 <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
 {% if user %}
 {% set path = request.url.path %}
 <header class="topbar">
-  <a class="brand" href="/dashboard">RE<span>CON</span></a>
+  <a class="brand" href="/dashboard">Three-Way Sales <span>Recon</span></a>
   <nav class="nav">
     <a href="/dashboard" class="{{ 'active' if path.startswith('/dashboard') }}">Dashboard</a>
     {% if user.role == 'finance' %}<a href="/exceptions" class="{{ 'active' if path.startswith('/exceptions') }}">Exceptions</a>{% endif %}

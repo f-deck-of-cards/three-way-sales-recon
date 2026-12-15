@@ -15,7 +15,7 @@ class ReconSettings:
     tolerance: Decimal = Decimal("0.01")
     refund_window_days: int = 5  # refunds and shipping changes must appear downstream within this
     amount_match_window_days: int = 2  # secondary match for processor rows with no merchant_ref
-    baseline_hours: Decimal = Decimal("40")  # manual Finance hours per month before Recon
+    baseline_hours: Decimal = Decimal("40")  # manual Finance hours per month before this tool
 
 
 _TYPES = {"tolerance": Decimal, "refund_window_days": int, "amount_match_window_days": int, "baseline_hours": Decimal}

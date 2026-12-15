@@ -1,23 +1,21 @@
 Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
-10507,SALE,10/27/2026,Marketplace B,Georgian bronze camera,B-29854,S-6720,"$1,380.16",$207.02,$74.88,$103.88,"$1,765.94",USD
-10510,SALE,10/27/2026,Marketplace B,"9"" mahogany armchair (georgian style)",B-91686,S-8217,"$3,618.73",$542.81,$47.73,$347.26,"$4,556.53",USD
-10515,SALE,10/27/2026,Marketplace B,"Art Deco ""Sunrise"" decanter, bronze, c. 1829",B-11273,S-2020,$404.58,$60.69,$6.92,$41.91,$514.10,USD
-10524,SALE,10/28/2026,Marketplace B,Regency sterling silver vase,B-91047,S-2020,"$1,464.34",$219.65,$35.63,$152.62,"$1,872.24",USD
-10525,SALE,10/28/2026,Marketplace A,"29"" rosewood music box (art deco style)",B-53410,S-1815,$73.16,$10.97,$43.76,$8.95,$136.84,USD
-10526,SALE,10/28/2026,Marketplace B,Federal bronze decanter,B-40416,S-1964,"$138,092.90","$20,713.94",$34.42,"$16,281.23","$175,122.49",USD
-10527,SALE,10/28/2026,Marketplace A,Edwardian enamel pocket watch,B-62707,S-3653,"$1,268.15",$190.22,$37.34,$123.40,"$1,619.11",USD
-10528,SALE,10/28/2026,Marketplace B,"Bauhaus decanter, rosewood",B-53410,S-2020,"$2,805.19",$420.78,$16.40,$226.97,"$3,469.34",USD
-10529,SALE,10/28/2026,Marketplace A,"Baroque side table, bronze",B-42426,S-4388,"$3,861.61",$579.24,$85.26,$463.93,"$4,990.04",USD
-10530,SALE,10/28/2026,Marketplace A,Colonial cut glass chess set,B-89550,S-4388,"$3,108.20",$466.23,$39.19,$370.40,"$3,984.02",USD
-10531,SALE,10/28/2026,Marketplace A,"20"" oak writing desk (colonial style)",B-48699,S-7513,$970.19,$145.53,$14.54,$79.12,"$1,209.38",USD
-10532,SALE,10/28/2026,Marketplace A,"Baroque lithograph, bronze",B-18151,S-5661,"$1,480.43",$222.06,$45.12,$144.18,"$1,891.79",USD
-10533,SALE,10/28/2026,Marketplace A,"Colonial ""Rose"" oil painting, enamel, c. 1916",B-90088,S-7914,"$3,373.09",$505.96,$42.73,$348.06,"$4,269.84",USD
-10534,SALE,10/28/2026,Marketplace B,"Art Deco ""Admiral"" sextant, rosewood, c. 1852",B-37962,S-9292,"$3,974.78",$596.22,$86.94,$326.06,"$4,984.00",USD
-10535,SALE,10/28/2026,Marketplace B,Bauhaus cut glass mantel clock,B-44579,S-5282,$308.27,$46.24,$45.13,$35.21,$434.85,USD
-10536,SALE,10/28/2026,Marketplace B,"17"" sterling silver chess set (art deco style)",B-45682,S-4975,"$3,972.39",$595.86,$7.36,$377.49,"$4,953.10",USD
-10537,SALE,10/28/2026,Marketplace A,Federal walnut mantel clock,B-68436,S-5661,"$1,445.15",$216.77,$74.26,$164.94,"$1,901.12",USD
-10538,SALE,10/28/2026,Marketplace A,Bauhaus walnut bookcase,B-67638,S-1374,"$1,675.45",$251.32,$80.53,$125.46,"$2,132.76",USD
-10539,SALE,10/28/2026,Marketplace B,"Nouveau fountain pen, oak",B-92748,S-4975,$189.74,$28.46,$81.05,$26.36,$325.61,USD
-10540,SALE,10/28/2026,Marketplace B,Regency brass sextant,B-89765,S-5333,"$96,576.70","$14,486.51",$39.07,"$7,777.16","$118,879.44",USD
-10541,SALE,10/28/2026,Marketplace A,"Colonial ""Blue Bird"" oil painting, enamel, c. 1908",B-89557,S-6808,"$1,878.68",$281.80,$9.06,$178.99,"$2,348.53",USD
-10542,SALE,10/28/2026,Marketplace A,"Edwardian armchair, enamel",B-92847,S-3691,"$2,988.73",$448.31,$11.26,$327.59,"$3,775.89",USD
+10513,SALE,10/27/2026,Marketplace,1926 $2.5 American Sesquicentennial Gold Coin NGC MS65,B-48756,S-8081,"$1,450.00",$217.50,$49.75,$152.41,"$1,869.66",USD
+10524,SALE,10/28/2026,Marketplace,"Paul Emile Chabas (French 1869-1937) Oil on Canvas, September Morn, Signed",B-97639,S-3439,"$2,950.00",$442.50,$85.12,$286.90,"$3,764.52",USD
+10525,SALE,10/28/2026,Marketplace,"Baker Furniture Velvet Easy Armchairs, Pair",B-97639,S-3096,$710.00,$106.50,$80.88,$56.09,$953.47,USD
+10526,SALE,10/28/2026,Marketplace,Antique Chinese rosewood tray,B-44263,S-1452,$120.00,$18.00,$41.38,$14.80,$194.18,USD
+10527,SALE,10/28/2026,Marketplace,"Rolex Oyster Perpetual Day-Date ""President"" Watch in 18k",B-39871,S-8258,"$7,700.00","$1,155.00",$81.83,$793.14,"$9,729.97",USD
+10528,SALE,10/28/2026,Marketplace,20th C Pair of Swedish Giltwood Side Chairs,B-90099,S-1325,"$4,550.00",$682.50,$42.20,$329.67,"$5,604.37",USD
+10529,SALE,10/28/2026,Marketplace,Antique Victor Victrola Wind-Up Phonograph Housed In An Oak Cabinet,B-91432,S-9292,$160.00,$24.00,$37.40,$19.51,$240.91,USD
+10530,SALE,10/28/2026,Marketplace,Trick Pony Bell Ringer - Iron Toy,B-73387,S-1107,"$1,100.00",$165.00,$14.87,$113.59,"$1,393.46",USD
+10531,SALE,10/28/2026,Marketplace,Huanghuali Wood Brush Pot,B-43025,S-3869,"$1,400.00",$210.00,$45.83,$103.49,"$1,759.32",USD
+10532,SALE,10/28/2026,Marketplace,Louis Vuitton Mid 20th c. Vintage Hard-Sided Suitcase in Red Grained Leather,B-53457,S-4193,$430.00,$64.50,$58.94,$38.74,$592.18,USD
+10533,SALE,10/28/2026,Marketplace,"Chinese Hardstone-Inlaid and Lacquered Wood Low Table, Qing Dynasty (19th Century)",B-92935,S-1973,"$1,600.00",$240.00,$81.38,$196.94,"$2,118.32",USD
+10534,SALE,10/28/2026,Marketplace,Huanghuali Wood Brush Pot,B-85137,S-2690,"$1,250.00",$187.50,$65.59,$93.94,"$1,597.03",USD
+10535,SALE,10/28/2026,Marketplace,"Baker Furniture Velvet Easy Armchairs, Pair",B-16716,S-5661,$830.00,$124.50,$46.67,$88.85,"$1,090.02",USD
+10536,SALE,10/28/2026,Marketplace,Movado 14k Yellow Gold Mesh Covered Womens Watch,B-55663,S-3653,"$3,150.00",$472.50,$73.81,$304.95,"$4,001.26",USD
+10537,SALE,10/28/2026,Marketplace,1877 Shield Nickel UNC-BU,B-99197,S-3880,"$1,100.00",$165.00,$11.42,$89.35,"$1,365.77",USD
+10538,SALE,10/28/2026,Marketplace,Noah's Ark Sunday Toy with Carved Hull,B-50076,S-1107,"$3,700.00",$555.00,$70.28,$410.90,"$4,736.18",USD
+10539,SALE,10/28/2026,Marketplace,Vintage Baker Furniture Company Walnut Georgian Style Bureau Bookcase/Secretary,B-12949,S-6964,"$5,900.00",$885.00,$22.22,$425.45,"$7,232.67",USD
+10540,SALE,10/28/2026,Marketplace,1926 $2.5 American Sesquicentennial Gold Coin NGC MS65,B-83827,S-5333,"$3,100.00",$465.00,$34.82,$224.99,"$3,824.81",USD
+10541,SALE,10/28/2026,Marketplace,Trick Pony Bell Ringer - Iron Toy,B-34596,S-1105,"$1,100.00",$165.00,$33.72,$133.12,"$1,431.84",USD
+10542,SALE,10/28/2026,Marketplace,Trick Pony Bell Ringer - Iron Toy,B-16031,S-2373,"$1,050.00",$157.50,$17.94,$107.96,"$1,333.40",USD

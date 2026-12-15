@@ -56,7 +56,7 @@ def create_app(session_factory: sessionmaker | None = None, paths: Paths | None 
         session_factory = make_session_factory(engine)
     paths = paths or get_paths()
 
-    app = FastAPI(title="Recon", docs_url=None, redoc_url=None, openapi_url=None)
+    app = FastAPI(title="Three-Way Sales Recon", docs_url=None, redoc_url=None, openapi_url=None)
     app.mount("/static", StaticFiles(directory=HERE / "static"), name="static")
     templates = Jinja2Templates(directory=HERE / "templates")
     env = templates.env

@@ -1,21 +1,21 @@
 Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
-10565,SALE,10/30/2026,Marketplace B,Edwardian sterling silver silver candelabra,B-98072,S-9679,"$2,555.61",$383.34,$80.69,$286.87,"$3,306.51",USD
-10582,SALE,10/31/2026,Marketplace B,"Colonial chess set, enamel",B-47980,S-6633,"$2,112.59",$316.89,$42.96,$253.43,"$2,725.87",USD
-10583,SALE,10/31/2026,Marketplace A,"Baroque chess set, brass",B-74129,S-5661,"$84,268.90","$12,640.34",$12.82,"$9,207.60","$106,129.66",USD
-10584,SALE,10/31/2026,Marketplace B,"20"" bronze sextant (edwardian style)",B-20546,S-1815,"$1,938.30",$290.75,$40.45,$215.60,"$2,485.10",USD
-10585,SALE,10/31/2026,Marketplace B,Georgian brass decanter,B-41296,S-7616,$419.12,$62.87,$5.89,$42.98,$530.86,USD
-10586,SALE,10/31/2026,Marketplace B,"Regency fountain pen, bronze",B-50076,S-2373,$373.85,$56.08,$74.95,$35.34,$540.22,USD
-10587,SALE,10/31/2026,Marketplace B,"21"" enamel mantel clock (georgian style)",B-66557,S-4193,"$1,680.98",$252.15,$42.56,$187.69,"$2,163.38",USD
-10588,SALE,10/31/2026,Marketplace B,Mid-century enamel pocket watch,B-18151,S-9292,$834.19,$125.13,$23.90,$100.78,"$1,084.00",USD
-10589,SALE,10/31/2026,Marketplace A,"Baroque pocket watch, mahogany",B-89645,S-5162,$662.98,$99.45,$13.98,$73.76,$850.17,USD
-10590,SALE,10/31/2026,Marketplace A,"Nouveau ""Rose"" tapestry, enamel, c. 1849",B-98839,S-1815,$54.20,$8.13,$78.66,$12.42,$153.41,USD
-10591,SALE,10/31/2026,Marketplace A,"Georgian brooch, brass",B-58366,S-8217,"$3,934.37",$590.16,$25.39,$400.85,"$4,950.77",USD
-10592,SALE,10/31/2026,Marketplace B,Art Deco enamel writing desk,B-91163,S-4388,"$1,273.27",$190.99,$24.42,$152.59,"$1,641.27",USD
-10593,SALE,10/31/2026,Marketplace B,"Art Deco ""Old Tom"" brooch, brass, c. 1822",B-66856,S-8081,"$1,168.53",$175.28,$29.92,$121.92,"$1,495.65",USD
-10594,SALE,10/31/2026,Marketplace B,"28"" walnut armchair (federal style)",B-65092,S-7914,"$2,585.14",$387.77,$56.13,$212.03,"$3,241.07",USD
-10595,SALE,10/31/2026,Marketplace B,Bauhaus porcelain camera,B-63904,S-8013,"$3,456.18",$518.43,$36.23,$353.36,"$4,364.20",USD
-10596,SALE,10/31/2026,Marketplace A,Georgian oak fountain pen,B-15066,S-3880,"$1,521.58",$228.24,$42.79,$183.74,"$1,976.35",USD
-10597,SALE,10/31/2026,Marketplace B,Nouveau rosewood brooch,B-69636,S-6028,$837.00,$125.55,$58.83,$90.65,"$1,112.03",USD
-10598,SALE,10/31/2026,Marketplace A,Regency brass writing desk,B-30004,S-7616,"$1,092.67",$163.90,$64.54,$117.25,"$1,438.36",USD
-10599,SALE,10/31/2026,Marketplace A,Georgian cut glass camera,B-29633,S-7513,"$3,026.22",$453.93,$48.69,$310.89,"$3,839.73",USD
-10600,SALE,10/31/2026,Marketplace A,"Regency tapestry, mahogany",B-29854,S-8928,$757.78,$113.67,$48.36,$64.39,$984.20,USD
+10578,SALE,10/30/2026,Marketplace,Antique Open-Face Pocket Watch Made By Elgin National Watch Company With Leather Strap,B-32417,S-2610,$80.00,$12.00,$46.87,$14.23,$153.10,USD
+10582,SALE,10/31/2026,Marketplace,18k Sugarloaf Cabochon Aquamarine Sapphire Ring,B-58433,S-2134,"$5,700.00",$855.00,$24.37,$579.64,"$7,159.01",USD
+10583,SALE,10/31/2026,Marketplace,1982 Gold Krugerrand South African Coin,B-20546,S-3469,$880.00,$132.00,$15.62,$91.20,"$1,118.82",USD
+10584,SALE,10/31/2026,Marketplace,Great 1920s Gendron Packard Toy Pedal Car,B-41711,S-4193,$920.00,$138.00,$21.43,$95.10,"$1,174.53",USD
+10585,SALE,10/31/2026,Marketplace,"Pair of Thayer Coggin Vintage Swivel/Rocker Lounge Chairs, Brass-Wrapped Bases",B-48723,S-3869,"$2,100.00",$315.00,$27.53,$232.04,"$2,674.57",USD
+10586,SALE,10/31/2026,Marketplace,Navajo Sterling Turquoise Cluster Adjustable Ring,B-85606,S-1372,$730.00,$109.50,$12.03,$53.22,$904.75,USD
+10587,SALE,10/31/2026,Marketplace,Louis Vuitton Mid 20th c. Vintage Hard-Sided Suitcase in Red Grained Leather,B-23638,S-4388,$800.00,$120.00,$18.98,$89.20,"$1,028.18",USD
+10588,SALE,10/31/2026,Marketplace,Dog with Swiveling Head - American Tin Toy,B-71581,S-4388,"$3,500.00",$525.00,$52.65,$361.89,"$4,439.54",USD
+10589,SALE,10/31/2026,Marketplace,Milo Baughman Chairs Mid Century Modern Set 2,B-25698,S-7914,"$5,500.00",$825.00,$23.32,$563.41,"$6,911.73",USD
+10590,SALE,10/31/2026,Marketplace,Dog with Swiveling Head - American Tin Toy,B-48699,S-9076,"$3,100.00",$465.00,$74.43,$300.25,"$3,939.68",USD
+10591,SALE,10/31/2026,Marketplace,"Paul Emile Chabas (French 1869-1937) Oil on Canvas, September Morn, Signed",B-89197,S-4388,"$1,600.00",$240.00,$63.80,$168.96,"$2,072.76",USD
+10592,SALE,10/31/2026,Marketplace,Men's Cartier 18k Louis Cartier Tank Wrist Watch Ref.2441 with Box,B-89550,S-7125,"$2,700.00",$405.00,$38.30,$298.61,"$3,441.91",USD
+10593,SALE,10/31/2026,Marketplace,George Albert Frost Painting,B-43327,S-3170,"$10,750.00","$1,612.50",$39.56,"$1,092.62","$13,494.68",USD
+10594,SALE,10/31/2026,Marketplace,"1916-1945 Mercury Dime Complete Date & Mint Set (Including 1916-D), Total of 81 coins",B-93674,S-6633,"$1,550.00",$232.50,$82.53,$165.52,"$2,030.55",USD
+10595,SALE,10/31/2026,Marketplace,1889 $20 Liberty Head Gold Coin PCGS MS62,B-40380,S-2639,"$7,000.00","$1,050.00",$26.77,$504.80,"$8,581.57",USD
+10596,SALE,10/31/2026,Marketplace,1920s Art Nouveau Double Pearl Diamond and Enamel Ring,B-84134,S-1815,"$2,350.00",$352.50,$15.13,$258.17,"$2,975.80",USD
+10597,SALE,10/31/2026,Marketplace,Warren Platner for Knoll International Wire Base Coffee Table,B-44263,S-8258,$960.00,$144.00,$16.91,$106.49,"$1,227.40",USD
+10598,SALE,10/31/2026,Marketplace,Warren Platner for Knoll International Wire Base Coffee Table,B-82432,S-4975,$930.00,$139.50,$30.75,$96.93,"$1,197.18",USD
+10599,SALE,10/31/2026,Marketplace,"Pair of Thayer Coggin Vintage Swivel/Rocker Lounge Chairs, Brass-Wrapped Bases",B-56207,S-3691,"$2,050.00",$307.50,$72.04,$230.81,"$2,660.35",USD
+10600,SALE,10/31/2026,Marketplace,"Baker Furniture Velvet Easy Armchairs, Pair",B-94622,S-5358,$710.00,$106.50,$28.70,$59.16,$904.36,USD

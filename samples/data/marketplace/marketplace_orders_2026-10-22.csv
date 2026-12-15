@@ -1,25 +1,21 @@
 Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
-10397,SALE,10/21/2026,Marketplace B,Regency walnut tapestry,B-99972,S-3096,"$3,695.45",$554.32,$12.36,$436.87,"$4,699.00",USD
-10401,SALE,10/21/2026,Marketplace A,Arts & Crafts cut glass mantel clock,B-58211,S-2020,"$2,246.17",$336.93,$70.85,$165.87,"$2,819.82",USD
-10406,SALE,10/21/2026,Marketplace A,Regency porcelain vase,B-43025,S-1841,"$3,431.35",$514.70,$40.03,$353.76,"$4,339.84",USD
-10408,SALE,10/22/2026,Marketplace A,"23"" mahogany side table (mid-century style)",B-41711,S-3653,"$2,211.93",$331.79,$86.00,$231.68,"$2,861.40",USD
-10409,SALE,10/22/2026,Marketplace B,Nouveau walnut lithograph,B-39242,S-5333,"$1,841.31",$276.20,$82.57,$209.01,"$2,409.09",USD
-10410,SALE,10/22/2026,Marketplace A,"Regency writing desk, bronze",B-84083,S-1107,"$1,113.08",$166.96,$17.74,$115.18,"$1,412.96",USD
-10411,SALE,10/22/2026,Marketplace B,Art Deco oak bookcase,B-51707,S-3691,$152.95,$22.94,$26.77,$17.85,$220.51,USD
-10412,SALE,10/22/2026,Marketplace B,Victorian sterling silver oil painting,B-30883,S-6808,"$2,137.86",$320.68,$5.28,$234.06,"$2,697.88",USD
-10413,SALE,10/22/2026,Marketplace B,"Baroque lithograph, enamel",B-33021,S-1973,"$3,071.55",$460.73,$66.79,$341.91,"$3,940.98",USD
-10414,SALE,10/22/2026,Marketplace B,"Nouveau vase, walnut",B-67638,S-6633,"$2,691.00",$403.65,$74.26,$324.81,"$3,493.72",USD
-10415,SALE,10/22/2026,Marketplace B,"Baroque armchair, bronze",B-36229,S-3439,"$2,969.69",$445.45,$20.91,$352.20,"$3,788.25",USD
-10416,SALE,10/22/2026,Marketplace A,"Colonial brooch, bronze",B-56656,S-1452,"$1,950.94",$292.64,$10.57,$140.88,"$2,395.03",USD
-10417,SALE,10/22/2026,Marketplace A,"Colonial oil painting, rosewood",B-75176,S-5661,"$3,852.63",$577.89,$67.71,$281.14,"$4,779.37",USD
-10418,SALE,10/22/2026,Marketplace A,"20"" mahogany pocket watch (colonial style)",B-72369,S-2690,"$3,167.95",$475.19,$62.58,$326.47,"$4,032.19",USD
-10419,SALE,10/22/2026,Marketplace B,"13"" oak teapot (baroque style)",B-21036,S-8928,"$3,689.48",$553.42,$20.79,$378.40,"$4,642.09",USD
-10420,SALE,10/22/2026,Marketplace B,Edwardian mahogany armchair,B-98072,S-7173,"$3,965.30",$594.80,$53.00,$322.92,"$4,936.02",USD
-10421,SALE,10/22/2026,Marketplace A,"Victorian ""Duchess"" vase, oak, c. 1959",B-86326,S-2134,"$2,637.04",$395.56,$75.41,$275.84,"$3,383.85",USD
-10422,SALE,10/22/2026,Marketplace B,"Edwardian armchair, mahogany",B-15712,S-9292,$387.91,$58.19,$28.84,$42.15,$517.09,USD
-10423,SALE,10/22/2026,Marketplace B,"17"" sterling silver sextant (arts & crafts style)",B-52172,S-3170,$62.16,$9.32,$27.25,$8.76,$107.49,USD
-10424,SALE,10/22/2026,Marketplace A,Federal brass music box,B-42426,S-2010,"$3,089.69",$463.45,$57.10,$370.05,"$3,980.29",USD
-10425,SALE,10/22/2026,Marketplace A,Bauhaus cut glass music box,B-36222,S-3954,$878.94,$131.84,$79.80,$111.78,"$1,202.36",USD
-10426,SALE,10/22/2026,Marketplace A,Art Deco mahogany chess set,B-43015,S-4193,"$3,560.40",$534.06,$68.42,$395.47,"$4,558.35",USD
-10335,REFUND,10/22/2026,Marketplace B,"Colonial silver candelabra, bronze",B-42426,S-1105,"-$2,865.14",-$429.77,-$24.73,-$273.87,"-$3,593.51",USD
-10354,SHIPPING_ADJ,10/22/2026,Marketplace B,"Colonial globe, mahogany",B-40416,S-8928,$0.00,$0.00,-$18.00,-$1.85,-$19.85,USD
+10334,PARTIAL_REFUND,10/21/2026,Marketplace,"Bronze Sculpture signed E.C. Wynne, 12 1/2 x 13 1/2 x 10"", ""Woodland Waltz"" #34/50",B-55096,S-4975,-$95.00,$0.00,$0.00,-$9.74,-$104.74,USD
+10408,SALE,10/22/2026,Marketplace,Breitling Bentley Motors A44362 Chronograph Watch,B-47960,S-8217,"$6,500.00",$975.00,$72.16,$471.70,"$8,018.86",USD
+10409,SALE,10/22/2026,Marketplace,Marc Newson Orgone Coffee Table for Capellini Furniture,B-84701,S-3439,"$1,700.00",$255.00,$54.28,$165.77,"$2,175.05",USD
+10410,SALE,10/22/2026,Marketplace,Noah's Ark Sunday Toy with Carved Hull,B-11424,S-1841,"$4,000.00",$600.00,$52.14,$476.84,"$5,128.98",USD
+10411,SALE,10/22/2026,Marketplace,"12pc French Ormolu-Mounted Empire Style Armchairs and French Empire Style Side Chairs, Late 19th C.",B-94087,S-5661,"$3,650.00",$547.50,$46.61,$265.26,"$4,509.37",USD
+10412,SALE,10/22/2026,Marketplace,A Pair of Chinese Famille Verte Porcelain Plaques,B-58946,S-9292,$450.00,$67.50,$28.60,$34.13,$580.23,USD
+10413,SALE,10/22/2026,Marketplace,Rolex Oyster Perpetual Air-King Wristwatch,B-91999,S-8081,"$4,350.00",$652.50,$6.56,$513.43,"$5,522.49",USD
+10414,SALE,10/22/2026,Marketplace,Pair of 3 Drawer Bachelor Chests With Brass Hardware by Century Furniture,B-19858,S-5162,"$7,900.00","$1,185.00",$10.56,$807.23,"$9,902.79",USD
+10415,SALE,10/22/2026,Marketplace,John Whorf Gouache Winter Landscape with Hunter 1950s,B-33887,S-2639,$500.00,$75.00,$6.14,$59.57,$640.71,USD
+10416,SALE,10/22/2026,Marketplace,Trick Pony Bell Ringer - Iron Toy,B-50887,S-7125,$960.00,$144.00,$84.45,$121.82,"$1,310.27",USD
+10417,SALE,10/22/2026,Marketplace,"Chinese Hardstone-Inlaid and Lacquered Wood Low Table, Qing Dynasty (19th Century)",B-43015,S-3954,"$1,950.00",$292.50,$86.15,$238.69,"$2,567.34",USD
+10418,SALE,10/22/2026,Marketplace,A Russian Porcelain Tea Service for Six Gardner,B-82454,S-1964,"$5,200.00",$780.00,$59.54,$422.77,"$6,462.31",USD
+10419,SALE,10/22/2026,Marketplace,1926 $2.5 American Sesquicentennial Gold Coin NGC MS65,B-55131,S-5358,"$1,300.00",$195.00,$10.78,$124.23,"$1,630.01",USD
+10420,SALE,10/22/2026,Marketplace,1893-CC Morgan Dollar UNC,B-35444,S-5162,"$1,950.00",$292.50,$8.55,$198.32,"$2,449.37",USD
+10421,SALE,10/22/2026,Marketplace,Lucien Piccard 14K Gold Dress Watch,B-27047,S-3469,"$3,700.00",$555.00,$83.96,$444.74,"$4,783.70",USD
+10422,SALE,10/22/2026,Marketplace,FINE ANTIQUE 10' x 13' TABRIZ CARPET,B-73617,S-7914,"$3,250.00",$487.50,$11.28,$384.25,"$4,133.03",USD
+10423,SALE,10/22/2026,Marketplace,1982 Gold Krugerrand South African Coin,B-82904,S-8081,"$1,150.00",$172.50,$78.62,$124.35,"$1,525.47",USD
+10424,SALE,10/22/2026,Marketplace,FINE ANTIQUE 10' x 13' TABRIZ CARPET,B-47897,S-3439,"$4,100.00",$615.00,$71.35,$394.87,"$5,181.22",USD
+10425,SALE,10/22/2026,Marketplace,Mid 19th Century Antique Ginori Capodimonte Urns - a Pair,B-92935,S-7173,"$1,200.00",$180.00,$17.37,$87.34,"$1,484.71",USD
+10426,SALE,10/22/2026,Marketplace,Warren Platner for Knoll International Wire Base Coffee Table,B-16715,S-8217,$750.00,$112.50,$36.08,$62.90,$961.48,USD

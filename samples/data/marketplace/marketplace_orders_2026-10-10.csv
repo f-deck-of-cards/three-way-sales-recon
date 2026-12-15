@@ -1,21 +1,27 @@
 Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
-10176,SALE,10/10/2026,Marketplace B,"Colonial bookcase, oak",B-81757,S-5282,$501.33,$75.20,$50.01,$55.20,$681.74,USD
-10178,SALE,10/10/2026,Marketplace B,Georgian enamel armchair,B-67826,S-2020,"$1,297.98",$194.70,$88.08,$139.26,"$1,720.02",USD
-10179,SALE,10/10/2026,Marketplace B,Federal brass bookcase,B-52868,S-9076,"$3,846.72",$577.01,$64.29,$370.26,"$4,858.28",USD
-10180,SALE,10/10/2026,Marketplace A,Baroque brass globe,B-21943,S-4975,"$3,539.29",$530.89,$24.66,$337.82,"$4,432.66",USD
-10181,SALE,10/10/2026,Marketplace B,Edwardian walnut pocket watch,B-39957,S-1964,$920.78,$138.12,$31.18,$103.56,"$1,193.64",USD
-10183,SALE,10/10/2026,Marketplace B,Arts & Crafts walnut silver candelabra,B-20366,S-1374,$154.00,$23.10,$15.75,$16.99,$209.84,USD
-10184,SALE,10/10/2026,Marketplace B,"Art Deco mantel clock, brass",B-48338,S-2639,"$3,227.34",$484.10,$66.33,$236.11,"$4,013.88",USD
-10185,SALE,10/10/2026,Marketplace B,"Regency mantel clock, rosewood",B-22561,S-7914,"$39,835.20","$5,975.28",$48.14,"$3,783.34","$49,641.96",USD
-10186,SALE,10/10/2026,Marketplace A,Victorian sterling silver music box,B-20546,S-1973,"$3,747.49",$562.12,$23.86,$357.51,"$4,690.98",USD
-10187,SALE,10/10/2026,Marketplace A,"Georgian music box, sterling silver",B-59444,S-2690,"$1,621.38",$243.21,$18.00,$167.08,"$2,049.67",USD
-10188,SALE,10/10/2026,Marketplace A,Nouveau rosewood tapestry,B-30372,S-1841,"$2,627.79",$394.17,$67.70,$272.20,"$3,361.86",USD
-10189,SALE,10/10/2026,Marketplace B,Mid-century bronze vase,B-85137,S-5282,"$1,698.81",$254.82,$34.51,$176.45,"$2,164.59",USD
-10190,SALE,10/10/2026,Marketplace B,"20"" brass bookcase (georgian style)",B-97386,S-7173,"$1,077.78",$161.67,$87.82,$136.05,"$1,463.32",USD
-10191,SALE,10/10/2026,Marketplace A,"Georgian ""Blue Bird"" lithograph, cut glass, c. 1923",B-72267,S-2610,$449.66,$67.45,$86.37,$37.72,$641.20,USD
-10192,SALE,10/10/2026,Marketplace B,Baroque mahogany sextant,B-94567,S-1841,"$104,778.10","$15,716.72",$62.17,"$12,357.09","$132,914.08",USD
-10193,SALE,10/10/2026,Marketplace B,"Arts & Crafts ""Sunrise"" fountain pen, porcelain, c. 1844",B-64387,S-1964,"$3,559.80",$533.97,$69.90,$291.46,"$4,455.13",USD
-10194,SALE,10/10/2026,Marketplace B,Georgian walnut writing desk,B-84134,S-3653,$286.81,$43.02,$55.33,$36.59,$421.75,USD
-10135,REFUND,10/10/2026,Marketplace B,Nouveau sterling silver pocket watch,B-91163,S-4388,"-$2,408.03",-$361.20,-$30.33,-$248.46,"-$3,048.02",USD
-10118,PARTIAL_REFUND,10/10/2026,Marketplace A,Regency mahogany chess set,B-15498,S-7015,-$625.52,$0.00,$0.00,-$39.10,-$664.62,USD
-10177,SALE,10/10/2026,Marketplace A,Federal enamel teapot,B-79196,S-9771,"$2,146.90",$322.04,$62.04,$259.43,"$2,790.41",USD
+10158,SALE,10/09/2026,Marketplace,"Robert Natkin (1930-2010) ""Redding View"" Acrylic On Canvas Painting",B-64387,S-9292,"$9,700.00","$1,455.00",$9.90,"$1,144.40","$12,309.30",USD
+10159,SALE,10/09/2026,Marketplace,Early Italian Capriccio Painting,B-24142,S-3170,"$9,700.00","$1,455.00",$14.29,"$1,144.85","$12,314.14",USD
+10166,SALE,10/09/2026,Marketplace,"Chinese Kangxi Blue & White Porcelain Vases, Pair",B-99368,S-5661,"$4,950.00",$742.50,$74.86,$511.85,"$6,279.21",USD
+10156,SALE,10/09/2026,Marketplace,Oil painting Floral Still Life Victor Konotopsky,B-42999,S-5162,$360.00,$54.00,$83.02,$43.79,$540.81,USD
+10174,SALE,10/09/2026,Marketplace,Fornasetti Milan Folding Screen,B-30951,S-9679,"$2,550.00",$382.50,$36.95,$261.61,"$3,231.06",USD
+10176,SALE,10/10/2026,Marketplace,"Patek Philippe Calatrava Oversized in 18K Gold, with Box",B-15444,S-2819,"$9,400.00","$1,410.00",$38.75,"$1,112.00","$11,960.75",USD
+10179,SALE,10/10/2026,Marketplace,"Chinese Hardstone-Inlaid and Lacquered Wood Low Table, Qing Dynasty (19th Century)",B-82904,S-4611,"$1,200.00",$180.00,$68.70,$119.52,"$1,568.22",USD
+10180,SALE,10/10/2026,Marketplace,"Roger Capron, Oval Ceramic Coffee Table",B-41408,S-7173,"$1,200.00",$180.00,$72.44,$127.96,"$1,580.40",USD
+10183,SALE,10/10/2026,Marketplace,"1970's Nicaraguan School Impasto Painting on Panel, Abstracted Group in Ochre & Terracotta",B-50887,S-9292,$360.00,$54.00,$18.80,$35.71,$468.51,USD
+10184,SALE,10/10/2026,Marketplace,"Paul Emile Chabas (French 1869-1937) Oil on Canvas, September Morn, Signed",B-68818,S-8081,"$4,550.00",$682.50,$63.09,$469.98,"$5,765.57",USD
+10185,SALE,10/10/2026,Marketplace,Fornasetti Milan Folding Screen,B-39957,S-2134,"$1,100.00",$165.00,$72.88,$83.62,"$1,421.50",USD
+10186,SALE,10/10/2026,Marketplace,Warren Platner for Knoll International Wire Base Coffee Table,B-30004,S-7194,$880.00,$132.00,$70.50,$67.66,"$1,150.16",USD
+10187,SALE,10/10/2026,Marketplace,1982 Gold Krugerrand South African Coin,B-46894,S-1964,"$1,100.00",$165.00,$53.00,$116.12,"$1,434.12",USD
+10188,SALE,10/10/2026,Marketplace,Early Italian Capriccio Painting,B-86552,S-2690,"$3,950.00",$592.50,$77.37,$407.01,"$5,026.88",USD
+10189,SALE,10/10/2026,Marketplace,10 Rouble Gold Coin Russia,B-16716,S-7914,$980.00,$147.00,$5.07,$107.55,"$1,239.62",USD
+10191,SALE,10/10/2026,Marketplace,"Robert Natkin (1930-2010) ""Redding View"" Acrylic On Canvas Painting",B-55131,S-7173,"$9,500.00","$1,425.00",$18.91,$683.99,"$11,627.90",USD
+10192,SALE,10/10/2026,Marketplace,Antique Chinese rosewood tray,B-35444,S-9292,$110.00,$16.50,$72.16,$20.36,$219.02,USD
+10193,SALE,10/10/2026,Marketplace,"Pair of Thayer Coggin Vintage Swivel/Rocker Lounge Chairs, Brass-Wrapped Bases",B-80373,S-5358,"$2,350.00",$352.50,$54.43,$261.91,"$3,018.84",USD
+10194,SALE,10/10/2026,Marketplace,David Leffel Painting,B-86735,S-5731,"$3,850.00",$577.50,$23.99,$456.28,"$4,907.77",USD
+10190,SALE,10/10/2026,Marketplace,Oil painting Floral Still Life Victor Konotopsky,B-31981,S-1107,$480.00,$72.00,$66.68,$51.04,$669.72,USD
+10095,PARTIAL_REFUND,10/10/2026,Marketplace,Diamond Ring 14Kt.,B-18151,S-1815,-$88.00,$0.00,$0.00,-$7.81,-$95.81,USD
+10182,SALE,10/10/2026,Marketplace,"Robert Natkin (1930-2010) ""Redding View"" Acrylic On Canvas Painting",B-18048,S-1452,"$9,600.00","$1,440.00",$81.46,"$1,139.95","$12,261.41",USD
+10181,SALE,10/10/2026,Marketplace,Cartier Santos Galbee Automatic Wrist Watch,B-30779,S-5661,$930.00,$139.50,$37.14,$105.13,"$1,211.77",USD
+10178,SALE,10/10/2026,Marketplace,"Fabio Cipolla (Italy,1852-1935) oil painting antique",B-74129,S-1964,"$4,200.00",$630.00,$16.20,$496.74,"$5,342.94",USD
+10177,SALE,10/10/2026,Marketplace,John Whorf Gouache Winter Landscape with Hunter 1950s,B-37962,S-4611,"$1,850.00",$277.50,$63.61,$224.59,"$2,415.70",USD
+10249,SALE,10/10/2026,Marketplace,"1916-1945 Mercury Dime Complete Date & Mint Set (Including 1916-D), Total of 81 coins",B-89557,S-8928,"$3,000.00",$450.00,$48.46,$244.89,"$3,743.35",USD

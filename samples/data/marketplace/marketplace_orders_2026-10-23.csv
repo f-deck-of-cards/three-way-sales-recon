@@ -1,23 +1,23 @@
 Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
-10354,SHIPPING_ADJ,10/22/2026,Marketplace B,"Colonial globe, mahogany",B-40416,S-8928,$0.00,$0.00,-$18.00,-$1.85,-$19.85,USD
-10427,SALE,10/23/2026,Marketplace A,"Baroque fountain pen, rosewood",B-77176,S-2690,"$3,814.93",$572.24,$44.67,$393.33,"$4,825.17",USD
-10428,SALE,10/23/2026,Marketplace A,Regency rosewood mantel clock,B-61735,S-4611,"$5,260.50",$789.08,$15.67,$538.29,"$6,603.54",USD
-10429,SALE,10/23/2026,Marketplace A,Regency rosewood mantel clock,B-41359,S-8081,$717.03,$107.55,$24.97,$53.10,$902.65,USD
-10430,SALE,10/23/2026,Marketplace A,Baroque mahogany lithograph,B-63291,S-2010,"$2,491.29",$373.69,$54.86,$257.24,"$3,177.08",USD
-10431,SALE,10/23/2026,Marketplace B,"Victorian writing desk, cut glass",B-86915,S-4193,"$2,210.29",$331.54,$85.30,$269.28,"$2,896.41",USD
-10432,SALE,10/23/2026,Marketplace B,Baroque porcelain tapestry,B-41296,S-5358,"$2,916.77",$437.52,$31.33,$298.27,"$3,683.89",USD
-10433,SALE,10/23/2026,Marketplace B,Art Deco sterling silver camera,B-85139,S-8217,"$1,009.18",$151.38,$70.00,$86.14,"$1,316.70",USD
-10434,SALE,10/23/2026,Marketplace B,Edwardian bronze globe,B-58211,S-8928,"$3,328.79",$499.32,$30.74,$339.96,"$4,198.81",USD
-10435,SALE,10/23/2026,Marketplace B,"Regency mantel clock, oak",B-97639,S-3880,"$1,541.15",$231.17,$46.91,$127.35,"$1,946.58",USD
-10436,SALE,10/23/2026,Marketplace A,Nouveau bronze armchair,B-46114,S-1107,$419.06,$62.86,$81.77,$50.03,$613.72,USD
-10437,SALE,10/23/2026,Marketplace A,Federal rosewood lithograph,B-31981,S-7513,"$72,527.60","$10,879.14",$66.70,"$5,843.14","$89,316.58",USD
-10438,SALE,10/23/2026,Marketplace B,Regency cut glass oil painting,B-33941,S-4611,"$1,352.48",$202.87,$14.20,$139.30,"$1,708.85",USD
-10439,SALE,10/23/2026,Marketplace A,"Regency ""Admiral"" sextant, brass, c. 1839",B-42827,S-1374,"$1,097.47",$164.62,$74.55,$118.63,"$1,455.27",USD
-10440,SALE,10/23/2026,Marketplace A,Regency cut glass chess set,B-35966,S-1107,"$1,951.48",$292.72,$38.93,$142.70,"$2,425.83",USD
-10441,SALE,10/23/2026,Marketplace A,Bauhaus cut glass chess set,B-34596,S-6472,"$3,612.27",$541.84,$5.98,$395.21,"$4,555.30",USD
-10442,SALE,10/23/2026,Marketplace B,Art Deco sterling silver brooch,B-39656,S-7914,$519.40,$77.91,$64.89,$67.88,$730.08,USD
-10443,SALE,10/23/2026,Marketplace A,Arts & Crafts rosewood oil painting,B-43025,S-8928,"$3,600.01",$540.00,$23.92,$343.52,"$4,507.45",USD
-10444,SALE,10/23/2026,Marketplace A,"Baroque oil painting, rosewood",B-19498,S-1964,"$1,755.48",$263.32,$10.95,$208.05,"$2,237.80",USD
-10445,SALE,10/23/2026,Marketplace A,"Bauhaus ""Rose"" sextant, enamel, c. 1825",B-33021,S-1452,$485.77,$72.87,$83.35,$65.80,$707.79,USD
-10446,SALE,10/23/2026,Marketplace A,Art Deco porcelain brooch,B-23900,S-5282,"$1,590.08",$238.51,$74.56,$133.22,"$2,036.37",USD
-10334,PARTIAL_REFUND,10/23/2026,Marketplace A,Bauhaus sterling silver decanter,B-48699,S-3170,"-$14,048.57",$0.00,$0.00,"-$1,237.68","-$15,286.25",USD
+10413,SALE,10/22/2026,Marketplace,Rolex Oyster Perpetual Air-King Wristwatch,B-91999,S-8081,"$4,350.00",$652.50,$6.56,$513.43,"$5,522.49",USD
+10423,SALE,10/22/2026,Marketplace,1982 Gold Krugerrand South African Coin,B-82904,S-8081,"$1,150.00",$172.50,$78.62,$124.35,"$1,525.47",USD
+10427,SALE,10/23/2026,Marketplace,Navajo Sterling Turquoise Cluster Adjustable Ring,B-97622,S-5282,$270.00,$40.50,$23.43,$29.64,$363.57,USD
+10428,SALE,10/23/2026,Marketplace,Giovanni Cenedese Modern Murano Multicolored Blown Glass Floral Chandelier,B-55159,S-1107,"$1,500.00",$225.00,$87.88,$185.82,"$1,998.70",USD
+10429,SALE,10/23/2026,Marketplace,Mid 19th Century Antique Ginori Capodimonte Urns - a Pair,B-48699,S-6964,"$1,300.00",$195.00,$67.86,$128.94,"$1,691.80",USD
+10430,SALE,10/23/2026,Marketplace,"Chinese Kangxi Blue & White Porcelain Vases, Pair",B-84601,S-1105,"$5,000.00",$750.00,$22.34,$548.37,"$6,320.71",USD
+10431,SALE,10/23/2026,Marketplace,Giovanni Cenedese Modern Murano Multicolored Blown Glass Floral Chandelier,B-42483,S-4193,$150.00,$22.50,$85.01,$26.39,$283.90,USD
+10432,SALE,10/23/2026,Marketplace,Navajo Sterling Turquoise Cluster Adjustable Ring,B-82432,S-7914,$310.00,$46.50,$13.64,$30.54,$400.68,USD
+10433,SALE,10/23/2026,Marketplace,A Sapphire and Diamond Flower Ring,B-43025,S-1372,"$7,100.00","$1,065.00",$22.84,$726.67,"$8,914.51",USD
+10434,SALE,10/23/2026,Marketplace,"A Pair of Worcester (Barr, Flight, and Barr) Turquoise-Ground Porcelain Vases and Covers",B-94622,S-1964,"$2,750.00",$412.50,$71.49,$331.48,"$3,565.47",USD
+10435,SALE,10/23/2026,Marketplace,Men's Cartier 18k Louis Cartier Tank Wrist Watch Ref.2441 with Box,B-18700,S-7194,"$2,100.00",$315.00,$51.73,$172.67,"$2,639.40",USD
+10436,SALE,10/23/2026,Marketplace,NEAR COMPLETE SET of 94 US Morgan Silver Dollars in 3 Whitman Albums,B-61040,S-8258,"$5,900.00",$885.00,$38.02,$601.11,"$7,424.13",USD
+10437,SALE,10/23/2026,Marketplace,Moonstone 3 Stone Ring With Emeralds Size 6.5,B-72626,S-1815,"$2,150.00",$322.50,$69.98,$209.75,"$2,752.23",USD
+10438,SALE,10/23/2026,Marketplace,Chinese Kangxi Wucai Porcelain Fish Bowl,B-95019,S-4193,"$1,750.00",$262.50,$61.00,$129.59,"$2,203.09",USD
+10439,SALE,10/23/2026,Marketplace,"Early 1900s Reuge French Musical Coquette Automaton Doll, Mechanical Music Box",B-80373,S-5333,$990.00,$148.50,$58.45,$74.81,"$1,271.76",USD
+10440,SALE,10/23/2026,Marketplace,George Albert Frost Painting,B-84722,S-5333,"$7,600.00","$1,140.00",$27.92,$778.15,"$9,546.07",USD
+10441,SALE,10/23/2026,Marketplace,1893-CC Morgan Dollar UNC,B-82250,S-2639,"$1,900.00",$285.00,$41.89,$196.19,"$2,423.08",USD
+10442,SALE,10/23/2026,Marketplace,Trick Pony Bell Ringer - Iron Toy,B-37962,S-1325,"$1,150.00",$172.50,$83.89,$144.15,"$1,550.54",USD
+10443,SALE,10/23/2026,Marketplace,"Antique sword, French model 1822 light cavalry sword, brass guard, wood grip, Chatellerault 1853",B-29854,S-5162,$600.00,$90.00,$77.80,$78.70,$846.50,USD
+10444,SALE,10/23/2026,Marketplace,Louis Vuitton Mid 20th c. Vintage Hard-Sided Suitcase in Red Grained Leather,B-20366,S-7125,$870.00,$130.50,$49.56,$92.51,"$1,142.57",USD
+10445,SALE,10/23/2026,Marketplace,NEAR COMPLETE SET of 94 US Morgan Silver Dollars in 3 Whitman Albums,B-69986,S-3469,"$5,300.00",$795.00,$52.42,$430.32,"$6,577.74",USD
+10446,SALE,10/23/2026,Marketplace,Warren Platner for Knoll International Wire Base Coffee Table,B-57663,S-1105,$720.00,$108.00,$13.21,$86.22,$927.43,USD

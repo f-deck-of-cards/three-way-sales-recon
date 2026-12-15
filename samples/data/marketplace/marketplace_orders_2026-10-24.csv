@@ -1,22 +1,22 @@
 Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
-10445,SALE,10/23/2026,Marketplace A,"Bauhaus ""Rose"" sextant, enamel, c. 1825",B-33021,S-1452,$485.77,$72.87,$83.35,$65.80,$707.79,USD
-10447,SALE,10/24/2026,Marketplace B,"Georgian ""Rose"" vase, walnut, c. 1890",B-39656,S-4975,$992.80,$148.92,$11.00,$109.51,"$1,262.23",USD
-10448,SALE,10/24/2026,Marketplace B,Victorian bronze pocket watch,B-58366,S-5358,"$2,015.37",$302.31,$31.58,$208.50,"$2,557.76",USD
-10449,SALE,10/24/2026,Marketplace B,Victorian sterling silver sextant,B-17078,S-8217,$102.89,$15.43,$41.44,$16.38,$176.14,USD
-10450,SALE,10/24/2026,Marketplace B,Colonial oak teapot,B-11273,S-4388,"$2,726.69",$409.00,$55.48,$199.45,"$3,390.62",USD
-10451,SALE,10/24/2026,Marketplace B,Victorian walnut chess set,B-98839,S-9679,"$3,084.91",$462.74,$19.23,$222.93,"$3,789.81",USD
-10452,SALE,10/24/2026,Marketplace B,Colonial porcelain decanter,B-11510,S-3469,$401.70,$60.26,$56.37,$53.13,$571.46,USD
-10453,SALE,10/24/2026,Marketplace A,"Art Deco decanter, cut glass",B-58629,S-3170,"$48,268.50","$7,240.28",$72.36,"$3,890.68","$59,471.82",USD
-10454,SALE,10/24/2026,Marketplace A,Victorian oak vase,B-35966,S-3170,"$3,086.27",$462.94,$59.70,$225.56,"$3,834.47",USD
-10455,SALE,10/24/2026,Marketplace A,Mid-century mahogany brooch,B-83827,S-1107,$88.86,$13.33,$14.67,$11.98,$128.84,USD
-10456,SALE,10/24/2026,Marketplace A,"Regency mantel clock, bronze",B-20659,S-3954,$944.77,$141.72,$42.82,$70.58,"$1,199.89",USD
-10457,SALE,10/24/2026,Marketplace A,"Regency pocket watch, mahogany",B-11253,S-8258,$198.43,$29.76,$78.04,$27.18,$333.41,USD
-10458,SALE,10/24/2026,Marketplace B,Arts & Crafts walnut music box,B-97993,S-8928,"$1,412.14",$211.82,$29.82,$103.36,"$1,757.14",USD
-10459,SALE,10/24/2026,Marketplace A,Baroque sterling silver lithograph,B-91047,S-6472,"$3,973.02",$595.95,$20.78,$321.28,"$4,911.03",USD
-10460,SALE,10/24/2026,Marketplace B,"Baroque globe, mahogany",B-71581,S-8013,"$2,662.27",$399.34,$41.56,$275.41,"$3,378.58",USD
-10461,SALE,10/24/2026,Marketplace A,Arts & Crafts mahogany fountain pen,B-11133,S-6472,$870.78,$130.62,$85.65,$76.09,"$1,163.14",USD
-10462,SALE,10/24/2026,Marketplace B,Edwardian rosewood side table,B-72369,S-1374,$126.71,$19.01,$43.03,$15.57,$204.32,USD
-10463,SALE,10/24/2026,Marketplace A,Mid-century cut glass chess set,B-27047,S-1841,"$1,274.76",$191.21,$81.90,$136.37,"$1,684.24",USD
-10464,SALE,10/24/2026,Marketplace A,"Art Deco ""Admiral"" bookcase, brass, c. 1911",B-46849,S-3439,"$1,898.00",$284.70,$32.60,$182.76,"$2,398.06",USD
-10465,SALE,10/24/2026,Marketplace A,Victorian oak bookcase,B-50887,S-3880,$141.12,$21.17,$38.78,$17.84,$218.91,USD
-10343,REFUND,10/24/2026,Marketplace B,"Mid-century ""Sunrise"" vase, mahogany, c. 1872",B-83827,S-1815,"-$3,897.60",-$584.64,-$52.23,-$430.77,"-$4,965.24",USD
+10440,SALE,10/23/2026,Marketplace,George Albert Frost Painting,B-84722,S-5333,"$7,600.00","$1,140.00",$27.92,$778.15,"$9,546.07",USD
+10447,SALE,10/24/2026,Marketplace,SWISS 18K YELLOW GOLD-CASED KEY-WIND POCKET WATCH,B-65092,S-3469,"$2,900.00",$435.00,$46.50,$346.60,"$3,728.10",USD
+10448,SALE,10/24/2026,Marketplace,"Brown Jordan Patio Furniture Set, 4 Pcs.",B-52868,S-5358,$320.00,$48.00,$88.42,$40.21,$496.63,USD
+10449,SALE,10/24/2026,Marketplace,Trick Pony Bell Ringer - Iron Toy,B-88170,S-3880,$990.00,$148.50,$68.12,$123.68,"$1,330.30",USD
+10450,SALE,10/24/2026,Marketplace,Giovanni Cenedese Modern Murano Multicolored Blown Glass Floral Chandelier,B-35598,S-2610,"$1,200.00",$180.00,$24.98,$133.47,"$1,538.45",USD
+10451,SALE,10/24/2026,Marketplace,14 Karat Gold Lady's Pocket Watch,B-55131,S-7513,"$1,100.00",$165.00,$17.91,$80.18,"$1,363.09",USD
+10452,SALE,10/24/2026,Marketplace,"Antique sword, French model 1822 light cavalry sword, brass guard, wood grip, Chatellerault 1853",B-93324,S-1325,$810.00,$121.50,$85.35,$90.25,"$1,107.10",USD
+10453,SALE,10/24/2026,Marketplace,1915-S $2.5 Panama-Pacific Gold Coin PCGS MS66,B-24426,S-5661,"$6,000.00",$900.00,$18.78,$709.17,"$7,627.95",USD
+10454,SALE,10/24/2026,Marketplace,Lucien Piccard 14K Gold Dress Watch,B-45965,S-7125,"$3,300.00",$495.00,$53.54,$269.40,"$4,117.94",USD
+10455,SALE,10/24/2026,Marketplace,"Early 1900s Reuge French Musical Coquette Automaton Doll, Mechanical Music Box",B-86735,S-2020,"$1,400.00",$210.00,$31.96,$135.46,"$1,777.42",USD
+10456,SALE,10/24/2026,Marketplace,Fornasetti Milan Folding Screen,B-20641,S-3880,"$1,600.00",$240.00,$86.92,$120.43,"$2,047.35",USD
+10457,SALE,10/24/2026,Marketplace,Antique Japanese Woodblock Print,B-89557,S-3691,$250.00,$37.50,$89.77,$31.12,$408.39,USD
+10458,SALE,10/24/2026,Marketplace,"Pair of Thayer Coggin Vintage Swivel/Rocker Lounge Chairs, Brass-Wrapped Bases",B-55131,S-3469,"$3,000.00",$450.00,$52.39,$308.56,"$3,810.95",USD
+10459,SALE,10/24/2026,Marketplace,Men's Cartier 18k Louis Cartier Tank Wrist Watch Ref.2441 with Box,B-82454,S-3096,"$1,800.00",$270.00,$11.33,$213.34,"$2,294.67",USD
+10460,SALE,10/24/2026,Marketplace,Antique Open-Face Pocket Watch Made By Elgin National Watch Company With Leather Strap,B-69986,S-1964,$160.00,$24.00,$24.96,$19.85,$228.81,USD
+10461,SALE,10/24/2026,Marketplace,Mabel Woodward Painting,B-72369,S-6808,"$5,300.00",$795.00,$42.96,$429.66,"$6,567.62",USD
+10462,SALE,10/24/2026,Marketplace,"Bronze Sculpture signed E.C. Wynne, 12 1/2 x 13 1/2 x 10"", ""Woodland Waltz"" #34/50",B-58946,S-7616,$410.00,$61.50,$50.33,$49.57,$571.40,USD
+10463,SALE,10/24/2026,Marketplace,George Albert Frost Painting,B-59545,S-4611,"$7,300.00","$1,095.00",$63.53,$697.83,"$9,156.36",USD
+10464,SALE,10/24/2026,Marketplace,Movado 14k Yellow Gold Mesh Covered Womens Watch,B-40416,S-1325,"$3,050.00",$457.50,$18.06,$310.60,"$3,836.16",USD
+10465,SALE,10/24/2026,Marketplace,David Leffel Painting,B-79529,S-3096,"$3,750.00",$562.50,$89.97,$363.20,"$4,765.67",USD
+10376,PARTIAL_REFUND,10/24/2026,Marketplace,1920s Art Nouveau Double Pearl Diamond and Enamel Ring,B-30951,S-4388,-$310.00,$0.00,$0.00,-$29.45,-$339.45,USD

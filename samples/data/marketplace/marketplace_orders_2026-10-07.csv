@@ -1,26 +1,22 @@
 ﻿Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
-10102,SALE,10/06/2026,Marketplace B,Georgian oak globe,B-38871,S-5731,"$2,545.25",$381.79,$7.06,$300.75,"$3,234.85",USD
-10109,SALE,10/06/2026,Marketplace B,"Victorian pocket watch, bronze",B-83827,S-8013,"$1,187.60",$178.14,$34.46,$115.52,"$1,515.72",USD
-10119,SALE,10/07/2026,Marketplace B,Federal enamel brooch,B-59545,S-7836,"$1,718.41",$257.76,$60.65,$208.77,"$2,245.59",USD
-10120,SALE,10/07/2026,Marketplace A,Arts & Crafts cut glass silver candelabra,B-39957,S-6028,$499.45,$74.92,$82.40,$45.97,$702.74,USD
-10121,SALE,10/07/2026,Marketplace A,"Nouveau sextant, oak",B-56978,S-3439,"$1,335.11",$200.27,$81.25,$143.48,"$1,760.11",USD
-10122,SALE,10/07/2026,Marketplace A,"Edwardian ""Blue Bird"" lithograph, sterling silver, c. 1879",B-25698,S-1372,"$3,546.72",$532.01,$80.97,$366.47,"$4,526.17",USD
-10123,SALE,10/07/2026,Marketplace B,"Mid-century chess set, oak",B-32417,S-7125,"$3,206.36",$480.95,$38.75,$328.27,"$4,054.33",USD
-10125,SALE,10/07/2026,Marketplace A,Regency oak vase,B-27374,S-2134,$375.66,$56.35,$68.70,$41.31,$542.02,USD
-10126,SALE,10/07/2026,Marketplace B,Victorian cut glass vase,B-28033,S-1815,$725.90,$108.89,$31.54,$76.32,$942.65,USD
-10127,SALE,10/07/2026,Marketplace B,Georgian cut glass decanter,B-30779,S-5661,$216.09,$32.41,$44.13,$29.99,$322.62,USD
-10128,SALE,10/07/2026,Marketplace B,"Nouveau armchair, mahogany",B-18700,S-7194,"$3,379.67",$506.95,$56.16,$246.42,"$4,189.20",USD
-10129,SALE,10/07/2026,Marketplace A,"26"" oak decanter (regency style)",B-50076,S-2020,"$104,689.50","$15,703.43",$72.79,"$9,938.42","$130,404.14",USD
-10130,SALE,10/07/2026,Marketplace B,"19"" cut glass decanter (georgian style)",B-84083,S-9076,"$1,237.64",$185.65,$66.32,$132.20,"$1,621.81",USD
-10131,SALE,10/07/2026,Marketplace A,"Edwardian ""Blue Bird"" brooch, bronze, c. 1911",B-36961,S-8081,$243.95,$36.59,$77.37,$29.53,$387.44,USD
-10132,SALE,10/07/2026,Marketplace A,Victorian walnut pocket watch,B-16716,S-7914,"$3,907.42",$586.11,$60.86,$432.67,"$4,987.06",USD
-10133,SALE,10/07/2026,Marketplace B,"Nouveau lithograph, enamel",B-42389,S-6472,"$3,915.69",$587.35,$18.91,$282.62,"$4,804.57",USD
-10134,SALE,10/07/2026,Marketplace A,Mid-century bronze sextant,B-91163,S-2373,"$3,331.51",$499.73,$18.35,$394.58,"$4,244.17",USD
-10136,SALE,10/07/2026,Marketplace B,Art Deco rosewood camera,B-48699,S-3170,"$3,204.82",$480.72,$44.42,$307.72,"$4,037.68",USD
-10094,REFUND,10/07/2026,Marketplace B,Mid-century mahogany brooch,B-35598,S-2010,"-$3,477.34",-$521.60,-$28.84,-$412.85,"-$4,440.63",USD
-10135,SALE,10/07/2026,Marketplace B,Nouveau sterling silver pocket watch,B-91163,S-4388,"$2,408.03",$361.20,$30.33,$248.46,"$3,048.02",USD
-10124,SALE,10/07/2026,Marketplace B,"Arts & Crafts silver candelabra, mahogany",B-37962,S-4611,$533.61,$80.04,$16.94,$64.64,$695.23,USD
-10118,SALE,10/07/2026,Marketplace A,Regency mahogany chess set,B-15498,S-7015,"$2,502.09",$375.31,$77.60,$184.69,"$3,139.69",USD
-10071,REFUND,10/07/2026,Marketplace B,Bauhaus cut glass silver candelabra,B-24426,S-5282,"-$2,699.52",-$404.93,-$29.29,-$219.36,"-$3,353.10",USD
-10077,SHIPPING_ADJ,10/07/2026,Marketplace A,Nouveau rosewood bookcase,B-78181,S-1973,$0.00,$0.00,-$12.00,-$0.75,-$12.75,USD
-10048,SHIPPING_ADJ,10/07/2026,Marketplace A,Bauhaus sterling silver brooch,B-95817,S-3096,$0.00,$0.00,$10.00,$0.95,$10.95,USD
+10112,SALE,10/06/2026,Marketplace,"Platinum, 18K Yellow Gold, Sapphire, and Diamond Ring",B-48197,S-1105,"$10,000.00","$1,500.00",$8.49,"$1,179.62","$12,688.11",USD
+10118,SALE,10/07/2026,Marketplace,NEAR COMPLETE SET of 94 US Morgan Silver Dollars in 3 Whitman Albums,B-43327,S-5358,"$7,600.00","$1,140.00",$50.03,$774.40,"$9,564.43",USD
+10119,SALE,10/07/2026,Marketplace,20th C Pair of Swedish Giltwood Side Chairs,B-89645,S-9771,"$3,300.00",$495.00,$42.84,$393.38,"$4,231.22",USD
+10121,SALE,10/07/2026,Marketplace,Moonstone 3 Stone Ring With Emeralds Size 6.5,B-40687,S-7015,"$1,550.00",$232.50,$47.96,$173.89,"$2,004.35",USD
+10122,SALE,10/07/2026,Marketplace,"Pair of Thayer Coggin Vintage Swivel/Rocker Lounge Chairs, Brass-Wrapped Bases",B-91432,S-7194,"$2,000.00",$300.00,$25.67,$162.80,"$2,488.47",USD
+10124,SALE,10/07/2026,Marketplace,"Paul Emile Chabas (French 1869-1937) Oil on Canvas, September Morn, Signed",B-99197,S-5162,"$2,500.00",$375.00,$36.00,$203.77,"$3,114.77",USD
+10125,SALE,10/07/2026,Marketplace,Antique Rat Netsuke,B-80407,S-1964,$80.00,$12.00,$83.58,$18.00,$193.58,USD
+10126,SALE,10/07/2026,Marketplace,Mid 19th Century Antique Ginori Capodimonte Urns - a Pair,B-92847,S-8928,"$2,650.00",$397.50,$33.59,$254.19,"$3,335.28",USD
+10127,SALE,10/07/2026,Marketplace,Milo Baughman Chairs Mid Century Modern Set 2,B-60792,S-9771,"$4,250.00",$637.50,$75.26,$508.68,"$5,471.44",USD
+10128,SALE,10/07/2026,Marketplace,George Albert Frost Painting,B-35444,S-1105,"$8,900.00","$1,335.00",$73.58,$644.29,"$10,952.87",USD
+10130,SALE,10/07/2026,Marketplace,"Platinum, 18K Yellow Gold, Sapphire, and Diamond Ring",B-41296,S-9679,"$10,250.00","$1,537.50",$38.99,"$1,123.52","$12,950.01",USD
+10131,SALE,10/07/2026,Marketplace,"Roger Capron, Oval Ceramic Coffee Table",B-29854,S-6808,"$2,350.00",$352.50,$80.18,$264.35,"$3,047.03",USD
+10132,SALE,10/07/2026,Marketplace,Chinese Kangxi Wucai Porcelain Fish Bowl,B-60792,S-7513,"$1,650.00",$247.50,$69.75,$173.31,"$2,140.56",USD
+10133,SALE,10/07/2026,Marketplace,18K Tri-Tone Pocket Watch,B-26234,S-6808,"$4,700.00",$705.00,$66.33,$485.58,"$5,956.91",USD
+10134,SALE,10/07/2026,Marketplace,Marc Newson Orgone Coffee Table for Capellini Furniture,B-26853,S-8928,"$1,350.00",$202.50,$28.84,$139.32,"$1,720.66",USD
+10136,SALE,10/07/2026,Marketplace,"Chinese Kangxi Blue & White Porcelain Vases, Pair",B-25174,S-3096,"$5,900.00",$885.00,$71.08,$651.33,"$7,507.41",USD
+10135,SALE,10/07/2026,Marketplace,Pair of 3 Drawer Bachelor Chests With Brass Hardware by Century Furniture,B-42162,S-9679,"$9,400.00","$1,410.00",$7.92,"$1,027.70","$11,845.62",USD
+10074,REFUND,10/07/2026,Marketplace,"Rare ""Green Cab Co."" Taxi Toy",B-27047,S-5661,"-$5,000.00",-$750.00,-$8.27,-$359.89,"-$6,118.16",USD
+10123,SALE,10/07/2026,Marketplace,"Roger Capron, Oval Ceramic Coffee Table",B-25162,S-3954,"$1,650.00",$247.50,$21.77,$158.34,"$2,077.61",USD
+10129,SALE,10/07/2026,Marketplace,Vintage White Furniture Company Mahogany Dining Table,B-41400,S-2010,"$1,250.00",$187.50,$77.67,$125.00,"$1,640.17",USD
+10120,SALE,10/07/2026,Marketplace,Noah's Ark Sunday Toy with Carved Hull,B-91047,S-3653,"$3,900.00",$585.00,$49.86,$317.44,"$4,852.30",USD

@@ -1,23 +1,28 @@
 Order ID,Event,Event Date,Marketplace,Lot Title,Buyer ID,Seller ID,Hammer Price,Buyer Premium,Shipping,Sales Tax,Total,Currency
-10370,SALE,10/20/2026,Marketplace A,Mid-century rosewood tapestry,B-74129,S-3691,$847.19,$127.08,$34.59,$89.54,"$1,098.40",USD
-10389,SALE,10/21/2026,Marketplace A,Bauhaus bronze sextant,B-20659,S-4611,"$1,884.69",$282.70,$88.93,$231.27,"$2,487.59",USD
-10390,SALE,10/21/2026,Marketplace B,"Regency sextant, oak",B-89247,S-2373,"$1,216.14",$182.42,$56.39,$149.13,"$1,604.08",USD
-10391,SALE,10/21/2026,Marketplace A,Mid-century enamel armchair,B-41324,S-9771,"$2,525.66",$378.85,$76.15,$283.16,"$3,263.82",USD
-10392,SALE,10/21/2026,Marketplace A,"Bauhaus brooch, mahogany",B-49068,S-8258,$379.17,$56.88,$53.87,$50.22,$540.14,USD
-10393,SALE,10/21/2026,Marketplace A,Nouveau porcelain camera,B-70026,S-3170,$872.51,$130.88,$48.91,$73.66,"$1,125.96",USD
-10394,SALE,10/21/2026,Marketplace B,Art Deco porcelain silver candelabra,B-59545,S-2610,"$15,936.20","$2,390.43",$77.30,"$1,886.40","$20,290.33",USD
-10395,SALE,10/21/2026,Marketplace B,Bauhaus sterling silver side table,B-83115,S-2134,$948.12,$142.22,$37.54,$78.95,"$1,206.83",USD
-10396,SALE,10/21/2026,Marketplace B,Art Deco bronze globe,B-98652,S-4611,"$2,593.81",$389.07,$80.80,$314.03,"$3,377.71",USD
-10397,SALE,10/21/2026,Marketplace B,Regency walnut tapestry,B-99972,S-3096,"$3,695.45",$554.32,$12.36,$436.87,"$4,699.00",USD
-10398,SALE,10/21/2026,Marketplace A,Arts & Crafts brass silver candelabra,B-66557,S-5162,"$3,458.21",$518.73,$84.46,$253.84,"$4,315.24",USD
-10399,SALE,10/21/2026,Marketplace B,Georgian porcelain globe,B-65145,S-2610,"$3,315.85",$497.38,$46.87,$395.66,"$4,255.76",USD
-10400,SALE,10/21/2026,Marketplace A,"Edwardian oil painting, enamel",B-89645,S-1325,$709.61,$106.44,$76.97,$55.81,$948.83,USD
-10401,SALE,10/21/2026,Marketplace A,Arts & Crafts cut glass mantel clock,B-58211,S-2020,"$2,246.17",$336.93,$70.85,$165.87,"$2,819.82",USD
-10402,SALE,10/21/2026,Marketplace B,"12"" mahogany mantel clock (federal style)",B-78181,S-1973,"$2,645.70",$396.86,$14.44,$191.06,"$3,248.06",USD
-10403,SALE,10/21/2026,Marketplace B,Bauhaus porcelain sextant,B-57140,S-4975,"$1,938.51",$290.78,$21.43,$230.70,"$2,481.42",USD
-10404,SALE,10/21/2026,Marketplace B,Mid-century rosewood teapot,B-26274,S-4193,$714.22,$107.13,$78.19,$85.46,$985.00,USD
-10405,SALE,10/21/2026,Marketplace B,"Art Deco mantel clock, porcelain",B-47859,S-4193,"$2,991.80",$448.77,$61.02,$288.88,"$3,790.47",USD
-10406,SALE,10/21/2026,Marketplace A,Regency porcelain vase,B-43025,S-1841,"$3,431.35",$514.70,$40.03,$353.76,"$4,339.84",USD
-10407,SALE,10/21/2026,Marketplace B,Mid-century rosewood sextant,B-58211,S-1964,$640.82,$96.12,$72.85,$56.69,$866.48,USD
-10327,SHIPPING_ADJ,10/21/2026,Marketplace A,Nouveau oak mantel clock,B-41324,S-4388,$0.00,$0.00,$18.00,$1.26,$19.26,USD
-10182,SALE,10/21/2026,Marketplace A,Georgian walnut mantel clock,B-75939,S-5282,$847.19,$127.08,$34.59,$89.54,"$1,098.40",USD
+10385,SALE,10/20/2026,Marketplace,"23pc European Painted Porcelain Cabinet Plates, 19th Century",B-21943,S-2020,"$5,200.00",$780.00,$30.16,$570.97,"$6,581.13",USD
+10348,REFUND,10/20/2026,Marketplace,"Antique sword, French model 1822 light cavalry sword, brass guard, wood grip, Chatellerault 1853",B-29230,S-1964,-$560.00,-$84.00,-$40.90,-$42.81,-$727.71,USD
+10264,PARTIAL_REFUND,10/20/2026,Marketplace,Huanghuali Wood Brush Pot,B-91686,S-2373,-$280.00,$0.00,$0.00,-$17.50,-$297.50,USD
+10389,SALE,10/21/2026,Marketplace,Lucien Piccard 14K Gold Dress Watch,B-42162,S-3653,"$3,800.00",$570.00,$47.71,$389.20,"$4,806.91",USD
+10390,SALE,10/21/2026,Marketplace,"Brown Jordan Patio Furniture Set, 4 Pcs.",B-46664,S-2639,$480.00,$72.00,$77.10,$64.48,$693.58,USD
+10391,SALE,10/21/2026,Marketplace,Dog with Swiveling Head - American Tin Toy,B-91047,S-7173,"$3,400.00",$510.00,$85.13,$329.60,"$4,324.73",USD
+10392,SALE,10/21/2026,Marketplace,Early Italian Capriccio Painting,B-82047,S-7616,"$3,150.00",$472.50,$48.43,$376.27,"$4,047.20",USD
+10393,SALE,10/21/2026,Marketplace,"23pc European Painted Porcelain Cabinet Plates, 19th Century",B-15444,S-1107,"$5,700.00",$855.00,$58.16,$628.25,"$7,241.41",USD
+10394,SALE,10/21/2026,Marketplace,"Paul Emile Chabas (French 1869-1937) Oil on Canvas, September Morn, Signed",B-51804,S-3170,"$2,800.00",$420.00,$74.28,$230.60,"$3,524.88",USD
+10395,SALE,10/21/2026,Marketplace,Rabbit Chariot - Very Rare - Cast Iron Toy,B-88170,S-3096,"$5,100.00",$765.00,$50.08,$521.12,"$6,436.20",USD
+10396,SALE,10/21/2026,Marketplace,"A Pair of Worcester (Barr, Flight, and Barr) Turquoise-Ground Porcelain Vases and Covers",B-21943,S-2639,"$2,100.00",$315.00,$31.83,$250.80,"$2,697.63",USD
+10397,SALE,10/21/2026,Marketplace,Fornasetti Milan Folding Screen,B-93674,S-8013,"$1,750.00",$262.50,$72.03,$130.28,"$2,214.81",USD
+10398,SALE,10/21/2026,Marketplace,14 Karat Gold Lady's Pocket Watch,B-44180,S-7836,"$1,550.00",$232.50,$24.09,$185.18,"$1,991.77",USD
+10399,SALE,10/21/2026,Marketplace,Navajo Sterling Turquoise Cluster Adjustable Ring,B-55663,S-2610,$420.00,$63.00,$14.88,$44.19,$542.07,USD
+10400,SALE,10/21/2026,Marketplace,Hey Hey - The Chicken Snatcher Windup Toy - Scarce,B-97993,S-7513,$640.00,$96.00,$18.94,$71.72,$826.66,USD
+10401,SALE,10/21/2026,Marketplace,"1970's Nicaraguan School Impasto Painting on Panel, Abstracted Group in Ochre & Terracotta",B-11273,S-5282,$350.00,$52.50,$46.56,$42.66,$491.72,USD
+10402,SALE,10/21/2026,Marketplace,A Russian Porcelain Tea Service for Six Gardner,B-80373,S-7914,"$4,550.00",$682.50,$63.88,$542.88,"$5,839.26",USD
+10403,SALE,10/21/2026,Marketplace,1877 Shield Nickel UNC-BU,B-79196,S-7015,"$2,400.00",$360.00,$26.31,$247.29,"$3,033.60",USD
+10404,SALE,10/21/2026,Marketplace,Early Italian Capriccio Painting,B-43025,S-8081,"$4,900.00",$735.00,$40.41,$354.71,"$6,030.12",USD
+10405,SALE,10/21/2026,Marketplace,Milo Baughman Chairs Mid Century Modern Set 2,B-71581,S-5661,"$4,750.00",$712.50,$79.07,$346.35,"$5,887.92",USD
+10406,SALE,10/21/2026,Marketplace,Rolex Oyster Perpetual Air-King Wristwatch,B-91047,S-3469,"$5,500.00",$825.00,$87.38,$657.27,"$7,069.65",USD
+10407,SALE,10/21/2026,Marketplace,Antique Japanese Woodblock Print,B-91827,S-2020,$320.00,$48.00,$83.79,$28.24,$480.03,USD
+10334,PARTIAL_REFUND,10/21/2026,Marketplace,"Bronze Sculpture signed E.C. Wynne, 12 1/2 x 13 1/2 x 10"", ""Woodland Waltz"" #34/50",B-55096,S-4975,-$95.00,$0.00,$0.00,-$9.74,-$104.74,USD
+10306,PARTIAL_REFUND,10/21/2026,Marketplace,Early Italian Capriccio Painting,B-41359,S-2020,"-$1,170.00",$0.00,$0.00,-$119.93,"-$1,289.93",USD
+10380,PARTIAL_REFUND,10/21/2026,Marketplace,1893-CC Morgan Dollar UNC,B-31981,S-3469,-$247.50,$0.00,$0.00,-$23.51,-$271.01,USD
+10328,SHIPPING_ADJ,10/21/2026,Marketplace,Early Italian Capriccio Painting,B-18048,S-1841,$0.00,$0.00,$13.00,$0.91,$13.91,USD
+10327,SHIPPING_ADJ,10/21/2026,Marketplace,Late-19th C. French Mechanical Racing Cyclists Toy,B-11482,S-2610,$0.00,$0.00,$9.00,$0.56,$9.56,USD
