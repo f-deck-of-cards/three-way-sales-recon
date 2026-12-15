@@ -17,7 +17,7 @@ def test_same_file_twice_does_nothing(env):
     first = imp(env, data, "processor_settlement_20261004.csv")
     assert first.status == "loaded" and first.loaded == 2
     second = imp(env, data, "processor_settlement_20261004.csv")
-    assert second.status == "duplicate" and "Already imported as import #" in second.message
+    assert second.status == "duplicate" and "This file was already imported as import #" in second.message
     assert env.session.query(Record).count() == 2
 
 

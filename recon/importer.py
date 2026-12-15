@@ -95,7 +95,8 @@ def import_bytes(session: Session, data: bytes, file_name: str, user: str, sourc
         select(ImportLog).where(ImportLog.sha256 == digest, ImportLog.status == "loaded").order_by(ImportLog.id)
     ).first()
     if previous is not None:
-        res = finish("duplicate", f"Already imported as import #{previous.id} ({previous.file_name}, "
+        same = "This file was" if previous.file_name == file_name else "A file with identical contents was"
+        res = finish("duplicate", f"{same} already imported as import #{previous.id} ({previous.file_name}, "
                                   f"{previous.started_at:%Y-%m-%d %H:%M} UTC). Nothing was changed.")
         return _log(session, res, digest, user, via, previous.stored_path)
 

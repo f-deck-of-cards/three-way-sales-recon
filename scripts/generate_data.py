@@ -329,7 +329,7 @@ class Generator:
         for i, o in enumerate(late[:4]):
             leg = "processor" if i < 2 else "tax_vendor"
             o.case, o.expected_status, o.expected_detail = f"timing_{leg}", "reconciled_timing_difference", leg
-            o.sale_dt = datetime.combine(MONTH_END, time(23, 30 + i * 5), TZ)
+            o.sale_dt = datetime.combine(MONTH_END, time(22, 30 + i * 5), TZ)
         # Time-zone trap: Oct 31 evening local is Nov 1 in UTC. These must stay clean.
         for o in late[4:10]:
             o.case = "clean_utc_crosses_midnight"
